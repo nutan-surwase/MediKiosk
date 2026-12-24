@@ -1,0 +1,13 @@
+import { Router } from 'express';
+import { randomUUID } from 'node:crypto';
+import rateLimit from 'express-rate-limit';
+import { db } from '../db.js';
+import { requireAuth } from '../middleware/auth.js';
+import { audit } from '../services/audit.js';
+const r=Router(); const limit=rateLimit({windowMs:60000,limit:20});
+const publicBooking=b=>({id:b.id,code:b.code,mobile:b.mobile,testName:b.test_name,slot:b.slot,status:b.status,revision:JSON.parse(b.revision_json||'[]'),createdAt:b.created_at});
+r.post('/',limit,(req,res)=>{const {mobile,testName,slot,patientId}=req.body||{};if(!/^\d{10}$/.test(String(mobile||''))||!testName||!slot)return res.status(400).json({error:'Valid mobile, test name and slot are required'});const id=randomUUID(),code=`MKTEST-${Date.now().toString().slice(-7)}`;db.prepare('INSERT INTO bookings(id,hospital_id,patient_id,code,mobile,test_name,slot,data_json) VALUES(?,?,?,?,?,?,?,?)').run(id,req.body.hospitalId||'H001',patientId||null,code,mobile,testName,slot,JSON.stringify(req.body));res.status(201).json({booking:publicBooking(db.prepare('SELECT * FROM bookings WHERE id=?').get(id))});});
+r.get('/',requireAuth,(req,res)=>{const rows=db.prepare('SELECT b.* FROM bookings b WHERE b.hospital_id=? ORDER BY b.created_at DESC').all(req.user.hospitalId);res.json({bookings:rows.map(publicBooking)});});
+r.patch('/:id/reschedule',requireAuth,(req,res)=>{const b=db.prepare('SELECT * FROM bookings WHERE id=? AND hospital_id=?').get(req.params.id,req.user.hospitalId);if(!b)return res.status(404).json({error:'Booking not found'});if(!req.body?.slot)return res.status(400).json({error:'New slot required'});const history=JSON.parse(b.revision_json||'[]');history.push({slot:b.slot,changedAt:new Date().toISOString(),changedBy:req.user.id});db.prepare('UPDATE bookings SET slot=?,revision_json=? WHERE id=?').run(req.body.slot,JSON.stringify(history),b.id);audit(req.user,'BOOKING_RESCHEDULE','booking',b.id);res.json({booking:publicBooking(db.prepare('SELECT * FROM bookings WHERE id=?').get(b.id))});});
+r.patch('/:id/cancel',requireAuth,(req,res)=>{const b=db.prepare('SELECT * FROM bookings WHERE id=? AND hospital_id=?').get(req.params.id,req.user.hospitalId);if(!b)return res.status(404).json({error:'Booking not found'});db.prepare("UPDATE bookings SET status='CANCELLED' WHERE id=?").run(b.id);audit(req.user,'BOOKING_CANCEL','booking',b.id);res.json({booking:publicBooking(db.prepare('SELECT * FROM bookings WHERE id=?').get(b.id))});});
+export default r;

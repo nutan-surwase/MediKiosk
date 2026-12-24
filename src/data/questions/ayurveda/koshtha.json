@@ -1,0 +1,89 @@
+{
+  "id": "ayush_koshtha",
+  "name": {
+    "en": "Koshtha (Bowel Constitution) Assessment",
+    "hi": "कोष्ठ मूल्यांकन",
+    "mr": "कोष्ठ मूल्यांकन",
+    "te": "Koshtha (Bowel Constitution) Assessment",
+    "ta": "Koshtha (Bowel Constitution) Assessment",
+    "kn": "Koshtha (Bowel Constitution) Assessment",
+    "bn": "Koshtha (Bowel Constitution) Assessment",
+    "gu": "Koshtha (Bowel Constitution) Assessment"
+  },
+  "icon": "🌿",
+  "questions": [
+    {
+      "id": "ko_bowel_tendency",
+      "type": "single_choice",
+      "required": true,
+      "priority": "required",
+      "question": {
+        "en": "What is your general bowel tendency (Koshtha)?",
+        "hi": "आपकी सामान्य मल त्याग प्रवृत्ति (कोष्ठ) क्या है?",
+        "mr": "तुमची सामान्य मलविसर्जन प्रवृत्ती (कोष्ठ) काय आहे?",
+        "te": "What is your general bowel tendency (Koshtha)?",
+        "ta": "What is your general bowel tendency (Koshtha)?",
+        "kn": "What is your general bowel tendency (Koshtha)?",
+        "bn": "What is your general bowel tendency (Koshtha)?",
+        "gu": "What is your general bowel tendency (Koshtha)?"
+      },
+      "options": [
+        {
+          "id": "koshtha_soft",
+          "label": {
+            "en": "Naturally soft / easy (Mridu Koshtha)",
+            "hi": "स्वाभाविक रूप से नरम / आसान (मृदु कोष्ठ)",
+            "mr": "नैसर्गिकरित्या मऊ / सोपे (मृदु कोष्ठ)",
+            "te": "Naturally soft / easy (Mridu Koshtha)",
+            "ta": "Naturally soft / easy (Mridu Koshtha)",
+            "kn": "Naturally soft / easy (Mridu Koshtha)",
+            "bn": "Naturally soft / easy (Mridu Koshtha)",
+            "gu": "Naturally soft / easy (Mridu Koshtha)"
+          }
+        },
+        {
+          "id": "koshtha_hard",
+          "label": {
+            "en": "Tends toward constipation (Krura Koshtha)",
+            "hi": "कब्ज की ओर झुकाव (क्रूर कोष्ठ)",
+            "mr": "बद्धकोष्ठतेकडे झुकाव (क्रूर कोष्ठ)",
+            "te": "Tends toward constipation (Krura Koshtha)",
+            "ta": "Tends toward constipation (Krura Koshtha)",
+            "kn": "Tends toward constipation (Krura Koshtha)",
+            "bn": "Tends toward constipation (Krura Koshtha)",
+            "gu": "Tends toward constipation (Krura Koshtha)"
+          }
+        },
+        {
+          "id": "koshtha_medium",
+          "label": {
+            "en": "Balanced / medium (Madhya Koshtha)",
+            "hi": "संतुलित / मध्यम (मध्य कोष्ठ)",
+            "mr": "संतुलित / मध्यम (मध्य कोष्ठ)",
+            "te": "Balanced / medium (Madhya Koshtha)",
+            "ta": "Balanced / medium (Madhya Koshtha)",
+            "kn": "Balanced / medium (Madhya Koshtha)",
+            "bn": "Balanced / medium (Madhya Koshtha)",
+            "gu": "Balanced / medium (Madhya Koshtha)"
+          }
+        }
+      ]
+    },
+    {
+      "id": "ko_laxative_need",
+      "type": "yes_no",
+      "required": false,
+      "priority": "relevant",
+      "question": {
+        "en": "Do you regularly need something (medicine, food, or drink) to help with bowel movements?",
+        "hi": "क्या आपको मल त्याग में मदद के लिए नियमित रूप से कुछ (दवा, भोजन, या पेय) चाहिए?",
+        "mr": "मलविसर्जनासाठी मदतीसाठी तुम्हाला नियमितपणे काही (औषध, अन्न किंवा पेय) लागते का?",
+        "te": "Do you regularly need something (medicine, food, or drink) to help with bowel movements?",
+        "ta": "Do you regularly need something (medicine, food, or drink) to help with bowel movements?",
+        "kn": "Do you regularly need something (medicine, food, or drink) to help with bowel movements?",
+        "bn": "Do you regularly need something (medicine, food, or drink) to help with bowel movements?",
+        "gu": "Do you regularly need something (medicine, food, or drink) to help with bowel movements?"
+      }
+    }
+  ]
+}

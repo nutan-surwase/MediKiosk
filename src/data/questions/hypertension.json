@@ -1,0 +1,135 @@
+{
+  "id": "hypertension",
+  "name": {
+    "en": "Hypertension Follow-up",
+    "hi": "उच्च रक्तचाप अनुवर्ती",
+    "mr": "उच्च रक्तदाब पाठपुरावा",
+    "te": "Hypertension Follow-up",
+    "ta": "Hypertension Follow-up",
+    "kn": "Hypertension Follow-up",
+    "bn": "Hypertension Follow-up",
+    "gu": "Hypertension Follow-up"
+  },
+  "icon": "❤️",
+  "aliases": [
+    "hypertension",
+    "high bp",
+    "high blood pressure",
+    "bp problem",
+    "उच्च रक्तचाप",
+    "बीपी की समस्या",
+    "उच्च रक्तदाब",
+    "बीपीचा त्रास"
+  ],
+  "commonQuestions": [
+    "common_onset",
+    "common_history",
+    "common_medicines",
+    "common_allergy"
+  ],
+  "questions": [
+    {
+      "id": "ht_known",
+      "type": "yes_no",
+      "required": true,
+      "question": {
+        "en": "Have you been previously diagnosed with high blood pressure?",
+        "hi": "क्या आपको पहले उच्च रक्तचाप का निदान हुआ है?",
+        "mr": "तुम्हाला यापूर्वी उच्च रक्तदाबाचे निदान झाले आहे का?",
+        "te": "మీకు ఇంతకు ముందు అధిక రక్తపోటు ఉన్నట్లు నిర్ధారించారా?",
+        "ta": "உங்களுக்கு முன்பு உயர் இரத்த அழுத்தம் இருப்பதாக கண்டறியப்பட்டதா?",
+        "kn": "ನಿಮಗೆ ಹಿಂದೆ ಹೈ ಬ್ಲಡ್ ಪ್ರೆಷರ್ ಇದೆ ಎಂದು ಪತ್ತೆಯಾಗಿದೆಯೇ?",
+        "bn": "আপনার কি আগে উচ্চ রক্তচাপ ধরা পড়েছে?",
+        "gu": "શું તમને અગાઉ હાઈ બ્લડ પ્રેશર હોવાનું નિદાન થયું છે?"
+      },
+      "priority": "required"
+    },
+    {
+      "id": "ht_symptoms",
+      "type": "multi_choice",
+      "required": true,
+      "question": {
+        "en": "Are you experiencing any of these?",
+        "hi": "क्या आपको इनमें से कुछ हो रहा है?",
+        "mr": "तुम्हाला यापैकी काही होत आहे का?",
+        "te": "Are you experiencing any of these?",
+        "ta": "Are you experiencing any of these?",
+        "kn": "Are you experiencing any of these?",
+        "bn": "Are you experiencing any of these?",
+        "gu": "Are you experiencing any of these?"
+      },
+      "options": [
+        {
+          "id": "headache",
+          "label": {
+            "en": "Headache",
+            "hi": "सिर दर्द",
+            "mr": "डोकेदुखी",
+            "te": "తలనొప్పి",
+            "ta": "தலைவலி",
+            "kn": "ತಲೆನೋವು",
+            "bn": "মাথাব্যথা",
+            "gu": "માથાનો દુખાવો"
+          }
+        },
+        {
+          "id": "vision_change",
+          "label": {
+            "en": "Blurred vision",
+            "hi": "धुंधला दिखना",
+            "mr": "अस्पष्ट दिसणे",
+            "te": "Blurred vision",
+            "ta": "Blurred vision",
+            "kn": "Blurred vision",
+            "bn": "Blurred vision",
+            "gu": "Blurred vision"
+          }
+        },
+        {
+          "id": "chest_pain",
+          "label": {
+            "en": "Chest pain",
+            "hi": "सीने में दर्द",
+            "mr": "छातीत दुखणे",
+            "te": "Chest pain",
+            "ta": "Chest pain",
+            "kn": "Chest pain",
+            "bn": "Chest pain",
+            "gu": "Chest pain"
+          }
+        },
+        {
+          "id": "none",
+          "label": {
+            "en": "None of these",
+            "hi": "इनमें से कोई नहीं",
+            "mr": "यापैकी काहीही नाही",
+            "te": "వీటిలో ఏదీ లేదు",
+            "ta": "இவற்றில் எதுவுமில்லை",
+            "kn": "ಇವುಗಳಲ್ಲಿ ಯಾವುದೂ ಇಲ್ಲ",
+            "bn": "এর কোনোটিই নয়",
+            "gu": "આમાંથી કંઈ નહીં"
+          },
+          "exclusive": true
+        }
+      ],
+      "priority": "required"
+    },
+    {
+      "id": "ht_last_reading",
+      "type": "text",
+      "required": false,
+      "question": {
+        "en": "If known, what was your last blood pressure reading and when?",
+        "hi": "यदि ज्ञात हो, तो आपकी अंतिम रक्तचाप रीडिंग क्या थी और कब?",
+        "mr": "माहीत असल्यास, तुमचे शेवटचे रक्तदाब वाचन किती होते आणि केव्हा?",
+        "te": "If known, what was your last blood pressure reading and when?",
+        "ta": "If known, what was your last blood pressure reading and when?",
+        "kn": "If known, what was your last blood pressure reading and when?",
+        "bn": "If known, what was your last blood pressure reading and when?",
+        "gu": "If known, what was your last blood pressure reading and when?"
+      },
+      "priority": "relevant"
+    }
+  ]
+}

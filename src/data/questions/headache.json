@@ -1,0 +1,287 @@
+{
+  "id": "headache",
+  "name": {
+    "en": "Headache",
+    "hi": "सिर दर्द",
+    "mr": "डोकेदुखी",
+    "te": "తలనొప్పి",
+    "ta": "தலைவலி",
+    "kn": "ತಲೆನೋವು",
+    "bn": "মাথাব্যথা",
+    "gu": "માથાનો દુખાવો"
+  },
+  "icon": "🤕",
+  "aliases": [
+    "headache",
+    "head pain",
+    "head ache",
+    "sir dard",
+    "sar dard",
+    "सिर दर्द",
+    "सिरदर्द",
+    "डोकेदुखी",
+    "डोके दुखणे"
+  ],
+  "commonQuestions": [
+    "common_onset",
+    "common_severity",
+    "common_character",
+    "common_previous_episodes",
+    "common_history",
+    "common_medicines",
+    "common_allergy"
+  ],
+  "questions": [
+    {
+      "id": "hd_location",
+      "type": "single_choice",
+      "required": true,
+      "priority": "required",
+      "question": {
+        "en": "Where is the headache located?",
+        "hi": "सिर दर्द कहाँ है?",
+        "mr": "डोकेदुखी कुठे आहे?",
+        "te": "Where is the headache located?",
+        "ta": "Where is the headache located?",
+        "kn": "Where is the headache located?",
+        "bn": "Where is the headache located?",
+        "gu": "Where is the headache located?"
+      },
+      "options": [
+        {
+          "id": "one_side",
+          "label": {
+            "en": "One side only",
+            "hi": "केवल एक तरफ",
+            "mr": "फक्त एका बाजूला",
+            "te": "One side only",
+            "ta": "One side only",
+            "kn": "One side only",
+            "bn": "One side only",
+            "gu": "One side only"
+          }
+        },
+        {
+          "id": "both_sides",
+          "label": {
+            "en": "Both sides / whole head",
+            "hi": "दोनों तरफ / पूरा सिर",
+            "mr": "दोन्ही बाजूला / संपूर्ण डोके",
+            "te": "Both sides / whole head",
+            "ta": "Both sides / whole head",
+            "kn": "Both sides / whole head",
+            "bn": "Both sides / whole head",
+            "gu": "Both sides / whole head"
+          }
+        },
+        {
+          "id": "back_of_head",
+          "label": {
+            "en": "Back of the head / neck",
+            "hi": "सिर के पीछे / गर्दन",
+            "mr": "डोक्याच्या मागे / मान",
+            "te": "Back of the head / neck",
+            "ta": "Back of the head / neck",
+            "kn": "Back of the head / neck",
+            "bn": "Back of the head / neck",
+            "gu": "Back of the head / neck"
+          }
+        }
+      ]
+    },
+    {
+      "id": "hd_worst_ever",
+      "type": "yes_no",
+      "required": true,
+      "priority": "required",
+      "question": {
+        "en": "Is this the worst headache you have ever had, and did it start suddenly?",
+        "hi": "क्या यह अब तक का सबसे गंभीर सिर दर्द है, और क्या यह अचानक शुरू हुआ?",
+        "mr": "हे आतापर्यंतचे सर्वात तीव्र डोकेदुखी आहे का, आणि ते अचानक सुरू झाले का?",
+        "te": "Is this the worst headache you have ever had, and did it start suddenly?",
+        "ta": "Is this the worst headache you have ever had, and did it start suddenly?",
+        "kn": "Is this the worst headache you have ever had, and did it start suddenly?",
+        "bn": "Is this the worst headache you have ever had, and did it start suddenly?",
+        "gu": "Is this the worst headache you have ever had, and did it start suddenly?"
+      },
+      "branches": {
+        "yes": [
+          "hd_vision_confusion"
+        ]
+      }
+    },
+    {
+      "id": "hd_vision_confusion",
+      "type": "multi_choice",
+      "required": false,
+      "priority": "relevant",
+      "question": {
+        "en": "Are you also having any of these along with the headache?",
+        "hi": "क्या सिर दर्द के साथ आपको इनमें से भी कुछ हो रहा है?",
+        "mr": "डोकेदुखीसोबत तुम्हाला यापैकी काही होत आहे का?",
+        "te": "Are you also having any of these along with the headache?",
+        "ta": "Are you also having any of these along with the headache?",
+        "kn": "Are you also having any of these along with the headache?",
+        "bn": "Are you also having any of these along with the headache?",
+        "gu": "Are you also having any of these along with the headache?"
+      },
+      "options": [
+        {
+          "id": "vision_change",
+          "label": {
+            "en": "Blurred or double vision",
+            "hi": "धुंधला या दोहरा दिखना",
+            "mr": "अस्पष्ट किंवा दुहेरी दिसणे",
+            "te": "Blurred or double vision",
+            "ta": "Blurred or double vision",
+            "kn": "Blurred or double vision",
+            "bn": "Blurred or double vision",
+            "gu": "Blurred or double vision"
+          }
+        },
+        {
+          "id": "confusion",
+          "label": {
+            "en": "Confusion or difficulty speaking",
+            "hi": "भ्रम या बोलने में कठिनाई",
+            "mr": "गोंधळ किंवा बोलण्यात अडचण",
+            "te": "Confusion or difficulty speaking",
+            "ta": "Confusion or difficulty speaking",
+            "kn": "Confusion or difficulty speaking",
+            "bn": "Confusion or difficulty speaking",
+            "gu": "Confusion or difficulty speaking"
+          }
+        },
+        {
+          "id": "weakness",
+          "label": {
+            "en": "Weakness on one side",
+            "hi": "एक तरफ कमजोरी",
+            "mr": "एका बाजूला अशक्तपणा",
+            "te": "Weakness on one side",
+            "ta": "Weakness on one side",
+            "kn": "Weakness on one side",
+            "bn": "Weakness on one side",
+            "gu": "Weakness on one side"
+          }
+        },
+        {
+          "id": "none",
+          "label": {
+            "en": "None of these",
+            "hi": "इनमें से कोई नहीं",
+            "mr": "यापैकी काहीही नाही",
+            "te": "వీటిలో ఏదీ లేదు",
+            "ta": "இவற்றில் எதுவுமில்லை",
+            "kn": "ಇವುಗಳಲ್ಲಿ ಯಾವುದೂ ಇಲ್ಲ",
+            "bn": "এর কোনোটিই নয়",
+            "gu": "આમાંથી કંઈ નહીં"
+          },
+          "exclusive": true
+        }
+      ]
+    },
+    {
+      "id": "hd_nausea",
+      "type": "yes_no",
+      "required": false,
+      "priority": "relevant",
+      "question": {
+        "en": "Do you feel nausea or sensitivity to light with the headache?",
+        "hi": "क्या सिर दर्द के साथ आपको जी मिचलाना या रोशनी से परेशानी होती है?",
+        "mr": "डोकेदुखीसोबत मळमळ किंवा प्रकाशाचा त्रास होतो का?",
+        "te": "Do you feel nausea or sensitivity to light with the headache?",
+        "ta": "Do you feel nausea or sensitivity to light with the headache?",
+        "kn": "Do you feel nausea or sensitivity to light with the headache?",
+        "bn": "Do you feel nausea or sensitivity to light with the headache?",
+        "gu": "Do you feel nausea or sensitivity to light with the headache?"
+      }
+    },
+    {
+      "id": "hd_fever",
+      "type": "yes_no",
+      "required": false,
+      "priority": "relevant",
+      "question": {
+        "en": "Do you also have fever or neck stiffness?",
+        "hi": "क्या आपको बुखार या गर्दन में जकड़न भी है?",
+        "mr": "तुम्हाला ताप किंवा मान जखडणे देखील आहे का?",
+        "te": "Do you also have fever or neck stiffness?",
+        "ta": "Do you also have fever or neck stiffness?",
+        "kn": "Do you also have fever or neck stiffness?",
+        "bn": "Do you also have fever or neck stiffness?",
+        "gu": "Do you also have fever or neck stiffness?"
+      }
+    },
+    {
+      "id": "hd_triggers",
+      "type": "single_choice",
+      "required": false,
+      "priority": "optional",
+      "question": {
+        "en": "Does anything usually trigger the headache?",
+        "hi": "आमतौर पर सिर दर्द किससे शुरू होता है?",
+        "mr": "साधारणपणे डोकेदुखी कशामुळे सुरू होते?",
+        "te": "Does anything usually trigger the headache?",
+        "ta": "Does anything usually trigger the headache?",
+        "kn": "Does anything usually trigger the headache?",
+        "bn": "Does anything usually trigger the headache?",
+        "gu": "Does anything usually trigger the headache?"
+      },
+      "options": [
+        {
+          "id": "stress",
+          "label": {
+            "en": "Stress",
+            "hi": "तनाव",
+            "mr": "ताण",
+            "te": "Stress",
+            "ta": "Stress",
+            "kn": "Stress",
+            "bn": "Stress",
+            "gu": "Stress"
+          }
+        },
+        {
+          "id": "screen_time",
+          "label": {
+            "en": "Screen time / eye strain",
+            "hi": "स्क्रीन समय / आंखों पर दबाव",
+            "mr": "स्क्रीन वेळ / डोळ्यांवर ताण",
+            "te": "Screen time / eye strain",
+            "ta": "Screen time / eye strain",
+            "kn": "Screen time / eye strain",
+            "bn": "Screen time / eye strain",
+            "gu": "Screen time / eye strain"
+          }
+        },
+        {
+          "id": "lack_sleep",
+          "label": {
+            "en": "Lack of sleep",
+            "hi": "नींद की कमी",
+            "mr": "झोपेची कमतरता",
+            "te": "Lack of sleep",
+            "ta": "Lack of sleep",
+            "kn": "Lack of sleep",
+            "bn": "Lack of sleep",
+            "gu": "Lack of sleep"
+          }
+        },
+        {
+          "id": "unknown_trigger",
+          "label": {
+            "en": "Not sure",
+            "hi": "पता नहीं",
+            "mr": "माहीत नाही",
+            "te": "Not sure",
+            "ta": "Not sure",
+            "kn": "Not sure",
+            "bn": "Not sure",
+            "gu": "Not sure"
+          }
+        }
+      ]
+    }
+  ]
+}

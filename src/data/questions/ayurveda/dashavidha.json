@@ -1,0 +1,205 @@
+{
+  "id": "ayush_dashavidha",
+  "name": {
+    "en": "Dashavidha Pariksha (Tenfold Examination)",
+    "hi": "दशविध परीक्षा",
+    "mr": "दशविध परीक्षा",
+    "te": "Dashavidha Pariksha (Tenfold Examination)",
+    "ta": "Dashavidha Pariksha (Tenfold Examination)",
+    "kn": "Dashavidha Pariksha (Tenfold Examination)",
+    "bn": "Dashavidha Pariksha (Tenfold Examination)",
+    "gu": "Dashavidha Pariksha (Tenfold Examination)"
+  },
+  "icon": "🌿",
+  "questions": [
+    {
+      "id": "dv_prakriti_note",
+      "type": "single_choice",
+      "required": false,
+      "priority": "optional",
+      "question": {
+        "en": "Has your body constitution (Prakriti) been assessed before?",
+        "hi": "क्या आपकी शारीरिक प्रकृति का पहले मूल्यांकन किया गया है?",
+        "mr": "तुमच्या शारीरिक प्रकृतीचे यापूर्वी मूल्यांकन झाले आहे का?",
+        "te": "Has your body constitution (Prakriti) been assessed before?",
+        "ta": "Has your body constitution (Prakriti) been assessed before?",
+        "kn": "Has your body constitution (Prakriti) been assessed before?",
+        "bn": "Has your body constitution (Prakriti) been assessed before?",
+        "gu": "Has your body constitution (Prakriti) been assessed before?"
+      },
+      "options": [
+        {
+          "id": "yes_known",
+          "label": {
+            "en": "Yes, previously assessed",
+            "hi": "हां, पहले मूल्यांकन हुआ है",
+            "mr": "होय, यापूर्वी मूल्यांकन झाले आहे",
+            "te": "Yes, previously assessed",
+            "ta": "Yes, previously assessed",
+            "kn": "Yes, previously assessed",
+            "bn": "Yes, previously assessed",
+            "gu": "Yes, previously assessed"
+          }
+        },
+        {
+          "id": "no_unknown",
+          "label": {
+            "en": "No / not sure",
+            "hi": "नहीं / पता नहीं",
+            "mr": "नाही / माहीत नाही",
+            "te": "No / not sure",
+            "ta": "No / not sure",
+            "kn": "No / not sure",
+            "bn": "No / not sure",
+            "gu": "No / not sure"
+          }
+        }
+      ]
+    },
+    {
+      "id": "dv_sara",
+      "type": "single_choice",
+      "required": false,
+      "priority": "optional",
+      "question": {
+        "en": "Sara (tissue quality): How would you rate your general strength and vitality?",
+        "hi": "सार: आप अपनी सामान्य शक्ति और जीवन-शक्ति को कैसे आंकेंगे?",
+        "mr": "सार: तुमची सामान्य शक्ती आणि चैतन्य कसे मूल्यांकन कराल?",
+        "te": "Sara (tissue quality): How would you rate your general strength and vitality?",
+        "ta": "Sara (tissue quality): How would you rate your general strength and vitality?",
+        "kn": "Sara (tissue quality): How would you rate your general strength and vitality?",
+        "bn": "Sara (tissue quality): How would you rate your general strength and vitality?",
+        "gu": "Sara (tissue quality): How would you rate your general strength and vitality?"
+      },
+      "options": [
+        {
+          "id": "sara_good",
+          "label": {
+            "en": "Good",
+            "hi": "अच्छी",
+            "mr": "चांगली",
+            "te": "Good",
+            "ta": "Good",
+            "kn": "Good",
+            "bn": "Good",
+            "gu": "Good"
+          }
+        },
+        {
+          "id": "sara_average",
+          "label": {
+            "en": "Average",
+            "hi": "औसत",
+            "mr": "सरासरी",
+            "te": "Average",
+            "ta": "Average",
+            "kn": "Average",
+            "bn": "Average",
+            "gu": "Average"
+          }
+        },
+        {
+          "id": "sara_low",
+          "label": {
+            "en": "Low",
+            "hi": "कम",
+            "mr": "कमी",
+            "te": "Low",
+            "ta": "Low",
+            "kn": "Low",
+            "bn": "Low",
+            "gu": "Low"
+          }
+        }
+      ]
+    },
+    {
+      "id": "dv_satmya",
+      "type": "single_choice",
+      "required": false,
+      "priority": "optional",
+      "question": {
+        "en": "Satmya (suitability): Do certain foods, climates, or seasons suit you clearly better or worse?",
+        "hi": "सात्म्य: क्या कुछ खाद्य पदार्थ, जलवायु या मौसम आपको स्पष्ट रूप से बेहतर या बदतर सूट करते हैं?",
+        "mr": "सात्म्य: काही अन्न, हवामान किंवा ऋतू तुम्हाला स्पष्टपणे चांगले किंवा वाईट सूट होतात का?",
+        "te": "Satmya (suitability): Do certain foods, climates, or seasons suit you clearly better or worse?",
+        "ta": "Satmya (suitability): Do certain foods, climates, or seasons suit you clearly better or worse?",
+        "kn": "Satmya (suitability): Do certain foods, climates, or seasons suit you clearly better or worse?",
+        "bn": "Satmya (suitability): Do certain foods, climates, or seasons suit you clearly better or worse?",
+        "gu": "Satmya (suitability): Do certain foods, climates, or seasons suit you clearly better or worse?"
+      },
+      "options": [
+        {
+          "id": "satmya_yes",
+          "label": {
+            "en": "Yes, clear pattern",
+            "hi": "हां, स्पष्ट पैटर्न",
+            "mr": "होय, स्पष्ट नमुना",
+            "te": "Yes, clear pattern",
+            "ta": "Yes, clear pattern",
+            "kn": "Yes, clear pattern",
+            "bn": "Yes, clear pattern",
+            "gu": "Yes, clear pattern"
+          }
+        },
+        {
+          "id": "satmya_no",
+          "label": {
+            "en": "No clear pattern",
+            "hi": "कोई स्पष्ट पैटर्न नहीं",
+            "mr": "स्पष्ट नमुना नाही",
+            "te": "No clear pattern",
+            "ta": "No clear pattern",
+            "kn": "No clear pattern",
+            "bn": "No clear pattern",
+            "gu": "No clear pattern"
+          }
+        }
+      ]
+    },
+    {
+      "id": "dv_vaya",
+      "type": "single_choice",
+      "required": false,
+      "priority": "optional",
+      "question": {
+        "en": "Vaya (age-related capacity): How would you rate your current stamina compared to before?",
+        "hi": "वय: आप अपनी वर्तमान सहनशक्ति की तुलना पहले से कैसे करेंगे?",
+        "mr": "वय: तुमची सध्याची सहनशक्ती पूर्वीच्या तुलनेत कशी आहे?",
+        "te": "Vaya (age-related capacity): How would you rate your current stamina compared to before?",
+        "ta": "Vaya (age-related capacity): How would you rate your current stamina compared to before?",
+        "kn": "Vaya (age-related capacity): How would you rate your current stamina compared to before?",
+        "bn": "Vaya (age-related capacity): How would you rate your current stamina compared to before?",
+        "gu": "Vaya (age-related capacity): How would you rate your current stamina compared to before?"
+      },
+      "options": [
+        {
+          "id": "vaya_same",
+          "label": {
+            "en": "Same as before",
+            "hi": "पहले जैसी",
+            "mr": "पूर्वीसारखीच",
+            "te": "Same as before",
+            "ta": "Same as before",
+            "kn": "Same as before",
+            "bn": "Same as before",
+            "gu": "Same as before"
+          }
+        },
+        {
+          "id": "vaya_reduced",
+          "label": {
+            "en": "Noticeably reduced",
+            "hi": "काफी कम हुई",
+            "mr": "लक्षणीय कमी झाली",
+            "te": "Noticeably reduced",
+            "ta": "Noticeably reduced",
+            "kn": "Noticeably reduced",
+            "bn": "Noticeably reduced",
+            "gu": "Noticeably reduced"
+          }
+        }
+      ]
+    }
+  ]
+}

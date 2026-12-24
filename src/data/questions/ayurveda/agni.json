@@ -1,0 +1,146 @@
+{
+  "id": "ayush_agni",
+  "name": {
+    "en": "Agni (Digestive Fire) Assessment",
+    "hi": "अग्नि मूल्यांकन",
+    "mr": "अग्नि मूल्यांकन",
+    "te": "Agni (Digestive Fire) Assessment",
+    "ta": "Agni (Digestive Fire) Assessment",
+    "kn": "Agni (Digestive Fire) Assessment",
+    "bn": "Agni (Digestive Fire) Assessment",
+    "gu": "Agni (Digestive Fire) Assessment"
+  },
+  "icon": "🌿",
+  "questions": [
+    {
+      "id": "ag_digestion_after_meal",
+      "type": "single_choice",
+      "required": true,
+      "priority": "required",
+      "question": {
+        "en": "How do you generally feel after eating a meal?",
+        "hi": "भोजन करने के बाद आप आमतौर पर कैसा महसूस करते हैं?",
+        "mr": "जेवण केल्यानंतर तुम्हाला साधारणपणे कसे वाटते?",
+        "te": "How do you generally feel after eating a meal?",
+        "ta": "How do you generally feel after eating a meal?",
+        "kn": "How do you generally feel after eating a meal?",
+        "bn": "How do you generally feel after eating a meal?",
+        "gu": "How do you generally feel after eating a meal?"
+      },
+      "options": [
+        {
+          "id": "digestion_light",
+          "label": {
+            "en": "Light and comfortable",
+            "hi": "हल्का और आरामदायक",
+            "mr": "हलके आणि आरामदायक",
+            "te": "Light and comfortable",
+            "ta": "Light and comfortable",
+            "kn": "Light and comfortable",
+            "bn": "Light and comfortable",
+            "gu": "Light and comfortable"
+          }
+        },
+        {
+          "id": "digestion_heavy",
+          "label": {
+            "en": "Heavy / bloated",
+            "hi": "भारी / फूला हुआ",
+            "mr": "जड / फुगलेले",
+            "te": "Heavy / bloated",
+            "ta": "Heavy / bloated",
+            "kn": "Heavy / bloated",
+            "bn": "Heavy / bloated",
+            "gu": "Heavy / bloated"
+          }
+        },
+        {
+          "id": "digestion_acidic",
+          "label": {
+            "en": "Acidity / burning sensation",
+            "hi": "अम्लता / जलन",
+            "mr": "आम्लता / जळजळ",
+            "te": "Acidity / burning sensation",
+            "ta": "Acidity / burning sensation",
+            "kn": "Acidity / burning sensation",
+            "bn": "Acidity / burning sensation",
+            "gu": "Acidity / burning sensation"
+          }
+        },
+        {
+          "id": "digestion_gassy",
+          "label": {
+            "en": "Gas / distension",
+            "hi": "गैस / फुलाव",
+            "mr": "गॅस / सूज",
+            "te": "Gas / distension",
+            "ta": "Gas / distension",
+            "kn": "Gas / distension",
+            "bn": "Gas / distension",
+            "gu": "Gas / distension"
+          }
+        }
+      ]
+    },
+    {
+      "id": "ag_bowel_regularity",
+      "type": "single_choice",
+      "required": false,
+      "priority": "relevant",
+      "question": {
+        "en": "How regular is your digestion overall?",
+        "hi": "आपका पाचन कुल मिलाकर कितना नियमित है?",
+        "mr": "तुमचे पचन एकूणच किती नियमित आहे?",
+        "te": "How regular is your digestion overall?",
+        "ta": "How regular is your digestion overall?",
+        "kn": "How regular is your digestion overall?",
+        "bn": "How regular is your digestion overall?",
+        "gu": "How regular is your digestion overall?"
+      },
+      "options": [
+        {
+          "id": "digestion_regular",
+          "label": {
+            "en": "Regular, predictable",
+            "hi": "नियमित, अनुमानित",
+            "mr": "नियमित, अंदाज करता येणारे",
+            "te": "Regular, predictable",
+            "ta": "Regular, predictable",
+            "kn": "Regular, predictable",
+            "bn": "Regular, predictable",
+            "gu": "Regular, predictable"
+          }
+        },
+        {
+          "id": "digestion_unpredictable",
+          "label": {
+            "en": "Unpredictable / variable",
+            "hi": "अप्रत्याशित / परिवर्तनशील",
+            "mr": "अनपेक्षित / बदलणारे",
+            "te": "Unpredictable / variable",
+            "ta": "Unpredictable / variable",
+            "kn": "Unpredictable / variable",
+            "bn": "Unpredictable / variable",
+            "gu": "Unpredictable / variable"
+          }
+        }
+      ]
+    },
+    {
+      "id": "ag_undigested_food",
+      "type": "yes_no",
+      "required": false,
+      "priority": "relevant",
+      "question": {
+        "en": "Do you notice undigested food particles (Ama) in your stool?",
+        "hi": "क्या आपको अपने मल में अपचित भोजन के कण (आम) दिखते हैं?",
+        "mr": "तुमच्या मलामध्ये न पचलेले अन्नकण (आम) दिसतात का?",
+        "te": "Do you notice undigested food particles (Ama) in your stool?",
+        "ta": "Do you notice undigested food particles (Ama) in your stool?",
+        "kn": "Do you notice undigested food particles (Ama) in your stool?",
+        "bn": "Do you notice undigested food particles (Ama) in your stool?",
+        "gu": "Do you notice undigested food particles (Ama) in your stool?"
+      }
+    }
+  ]
+}

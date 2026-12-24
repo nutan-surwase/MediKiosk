@@ -1,0 +1,2 @@
+import { Router } from 'express';import { db } from '../db.js';import { requireAuth,requireRole } from '../middleware/auth.js';
+const r=Router();r.get('/',requireAuth,requireRole('ADMIN'),(req,res)=>{const rows=db.prepare('SELECT id,recipient,channel,message,status,created_at FROM notifications WHERE hospital_id=? ORDER BY created_at DESC LIMIT 300').all(req.user.hospitalId);res.json({notifications:rows});});export default r;

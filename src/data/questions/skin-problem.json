@@ -1,0 +1,153 @@
+{
+  "id": "skin_problem",
+  "name": {
+    "en": "Skin Problem",
+    "hi": "त्वचा की समस्या",
+    "mr": "त्वचेची समस्या",
+    "te": "చర్మ సమస్య",
+    "ta": "தோல் பிரச்சனை",
+    "kn": "ಚರ್ಮದ ಸಮಸ್ಯೆ",
+    "bn": "ত্বকের সমস্যা",
+    "gu": "ચામડીની સમસ્યા"
+  },
+  "icon": "🧴",
+  "aliases": [
+    "skin problem",
+    "rash",
+    "itching",
+    "skin allergy",
+    "khujli",
+    "त्वचा की समस्या",
+    "खुजली",
+    "चकत्ते",
+    "त्वचेची समस्या",
+    "खाज"
+  ],
+  "commonQuestions": [
+    "common_onset",
+    "common_severity",
+    "common_history",
+    "common_medicines",
+    "common_allergy"
+  ],
+  "questions": [
+    {
+      "id": "sk_type",
+      "type": "single_choice",
+      "required": true,
+      "question": {
+        "en": "What does the skin problem look like?",
+        "hi": "त्वचा की समस्या कैसी दिखती है?",
+        "mr": "त्वचेची समस्या कशी दिसते?",
+        "te": "What does the skin problem look like?",
+        "ta": "What does the skin problem look like?",
+        "kn": "What does the skin problem look like?",
+        "bn": "What does the skin problem look like?",
+        "gu": "What does the skin problem look like?"
+      },
+      "options": [
+        {
+          "id": "rash",
+          "label": {
+            "en": "Red rash",
+            "hi": "लाल चकत्ते",
+            "mr": "लाल पुरळ",
+            "te": "Red rash",
+            "ta": "Red rash",
+            "kn": "Red rash",
+            "bn": "Red rash",
+            "gu": "Red rash"
+          }
+        },
+        {
+          "id": "itching_only",
+          "label": {
+            "en": "Itching without visible rash",
+            "hi": "बिना दिखने वाले चकत्ते के खुजली",
+            "mr": "पुरळ नसताना खाज",
+            "te": "Itching without visible rash",
+            "ta": "Itching without visible rash",
+            "kn": "Itching without visible rash",
+            "bn": "Itching without visible rash",
+            "gu": "Itching without visible rash"
+          }
+        },
+        {
+          "id": "blisters",
+          "label": {
+            "en": "Blisters",
+            "hi": "फफोले",
+            "mr": "फोड",
+            "te": "Blisters",
+            "ta": "Blisters",
+            "kn": "Blisters",
+            "bn": "Blisters",
+            "gu": "Blisters"
+          }
+        },
+        {
+          "id": "dry_patches",
+          "label": {
+            "en": "Dry, scaly patches",
+            "hi": "सूखे, परतदार धब्बे",
+            "mr": "कोरडे, खवले पडलेले भाग",
+            "te": "Dry, scaly patches",
+            "ta": "Dry, scaly patches",
+            "kn": "Dry, scaly patches",
+            "bn": "Dry, scaly patches",
+            "gu": "Dry, scaly patches"
+          }
+        }
+      ],
+      "priority": "required"
+    },
+    {
+      "id": "sk_spreading",
+      "type": "yes_no",
+      "required": true,
+      "question": {
+        "en": "Is it spreading to other parts of the body?",
+        "hi": "क्या यह शरीर के अन्य हिस्सों में फैल रहा है?",
+        "mr": "हे शरीराच्या इतर भागांत पसरत आहे का?",
+        "te": "Is it spreading to other parts of the body?",
+        "ta": "Is it spreading to other parts of the body?",
+        "kn": "Is it spreading to other parts of the body?",
+        "bn": "Is it spreading to other parts of the body?",
+        "gu": "Is it spreading to other parts of the body?"
+      },
+      "priority": "required"
+    },
+    {
+      "id": "sk_swelling_face",
+      "type": "yes_no",
+      "required": true,
+      "question": {
+        "en": "Is there any swelling of the face, lips, or throat?",
+        "hi": "क्या चेहरे, होंठों या गले में सूजन है?",
+        "mr": "चेहरा, ओठ किंवा घसा सुजला आहे का?",
+        "te": "Is there any swelling of the face, lips, or throat?",
+        "ta": "Is there any swelling of the face, lips, or throat?",
+        "kn": "Is there any swelling of the face, lips, or throat?",
+        "bn": "Is there any swelling of the face, lips, or throat?",
+        "gu": "Is there any swelling of the face, lips, or throat?"
+      },
+      "priority": "required"
+    },
+    {
+      "id": "sk_new_product",
+      "type": "yes_no",
+      "required": false,
+      "question": {
+        "en": "Did you start any new food, medicine, or product recently?",
+        "hi": "क्या आपने हाल ही में कोई नया भोजन, दवा या उत्पाद शुरू किया?",
+        "mr": "अलीकडे तुम्ही नवीन अन्न, औषध किंवा उत्पादन वापरण्यास सुरुवात केली का?",
+        "te": "Did you start any new food, medicine, or product recently?",
+        "ta": "Did you start any new food, medicine, or product recently?",
+        "kn": "Did you start any new food, medicine, or product recently?",
+        "bn": "Did you start any new food, medicine, or product recently?",
+        "gu": "Did you start any new food, medicine, or product recently?"
+      },
+      "priority": "relevant"
+    }
+  ]
+}

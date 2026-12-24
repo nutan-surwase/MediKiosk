@@ -1,0 +1,327 @@
+{
+  "id": "ayush_ahara",
+  "name": {
+    "en": "Ahara (Diet Assessment)",
+    "hi": "आहार मूल्यांकन",
+    "mr": "आहार मूल्यांकन",
+    "te": "Ahara (Diet Assessment)",
+    "ta": "Ahara (Diet Assessment)",
+    "kn": "Ahara (Diet Assessment)",
+    "bn": "Ahara (Diet Assessment)",
+    "gu": "Ahara (Diet Assessment)"
+  },
+  "icon": "🌿",
+  "questions": [
+    {
+      "id": "ah_appetite_now",
+      "type": "single_choice",
+      "required": true,
+      "priority": "required",
+      "question": {
+        "en": "How is your appetite (Ahara Shakti) currently?",
+        "hi": "वर्तमान में आपकी भूख (आहार शक्ति) कैसी है?",
+        "mr": "सध्या तुमची भूक (आहार शक्ती) कशी आहे?",
+        "te": "How is your appetite (Ahara Shakti) currently?",
+        "ta": "How is your appetite (Ahara Shakti) currently?",
+        "kn": "How is your appetite (Ahara Shakti) currently?",
+        "bn": "How is your appetite (Ahara Shakti) currently?",
+        "gu": "How is your appetite (Ahara Shakti) currently?"
+      },
+      "options": [
+        {
+          "id": "appetite_good",
+          "label": {
+            "en": "Good, regular appetite",
+            "hi": "अच्छी, नियमित भूख",
+            "mr": "चांगली, नियमित भूक",
+            "te": "Good, regular appetite",
+            "ta": "Good, regular appetite",
+            "kn": "Good, regular appetite",
+            "bn": "Good, regular appetite",
+            "gu": "Good, regular appetite"
+          }
+        },
+        {
+          "id": "appetite_variable",
+          "label": {
+            "en": "Variable (Vishamagni)",
+            "hi": "परिवर्तनशील (विषमाग्नि)",
+            "mr": "बदलणारी (विषमाग्नि)",
+            "te": "Variable (Vishamagni)",
+            "ta": "Variable (Vishamagni)",
+            "kn": "Variable (Vishamagni)",
+            "bn": "Variable (Vishamagni)",
+            "gu": "Variable (Vishamagni)"
+          }
+        },
+        {
+          "id": "appetite_excessive",
+          "label": {
+            "en": "Excessive / sharp hunger (Tikshnagni)",
+            "hi": "अत्यधिक / तीव्र भूख (तीक्ष्णाग्नि)",
+            "mr": "अतिरिक्त / तीव्र भूक (तीक्ष्णाग्नि)",
+            "te": "Excessive / sharp hunger (Tikshnagni)",
+            "ta": "Excessive / sharp hunger (Tikshnagni)",
+            "kn": "Excessive / sharp hunger (Tikshnagni)",
+            "bn": "Excessive / sharp hunger (Tikshnagni)",
+            "gu": "Excessive / sharp hunger (Tikshnagni)"
+          }
+        },
+        {
+          "id": "appetite_reduced",
+          "label": {
+            "en": "Reduced / slow (Mandagni)",
+            "hi": "कम / धीमी (मंदाग्नि)",
+            "mr": "कमी / संथ (मंदाग्नि)",
+            "te": "Reduced / slow (Mandagni)",
+            "ta": "Reduced / slow (Mandagni)",
+            "kn": "Reduced / slow (Mandagni)",
+            "bn": "Reduced / slow (Mandagni)",
+            "gu": "Reduced / slow (Mandagni)"
+          }
+        }
+      ]
+    },
+    {
+      "id": "ah_diet_type",
+      "type": "single_choice",
+      "required": false,
+      "priority": "relevant",
+      "question": {
+        "en": "What best describes your usual diet?",
+        "hi": "आपके सामान्य आहार का सबसे अच्छा वर्णन क्या है?",
+        "mr": "तुमच्या नेहमीच्या आहाराचे सर्वोत्तम वर्णन कोणते?",
+        "te": "What best describes your usual diet?",
+        "ta": "What best describes your usual diet?",
+        "kn": "What best describes your usual diet?",
+        "bn": "What best describes your usual diet?",
+        "gu": "What best describes your usual diet?"
+      },
+      "options": [
+        {
+          "id": "diet_veg",
+          "label": {
+            "en": "Vegetarian",
+            "hi": "शाकाहारी",
+            "mr": "शाकाहारी",
+            "te": "Vegetarian",
+            "ta": "Vegetarian",
+            "kn": "Vegetarian",
+            "bn": "Vegetarian",
+            "gu": "Vegetarian"
+          }
+        },
+        {
+          "id": "diet_nonveg",
+          "label": {
+            "en": "Non-vegetarian",
+            "hi": "मांसाहारी",
+            "mr": "मांसाहारी",
+            "te": "Non-vegetarian",
+            "ta": "Non-vegetarian",
+            "kn": "Non-vegetarian",
+            "bn": "Non-vegetarian",
+            "gu": "Non-vegetarian"
+          }
+        },
+        {
+          "id": "diet_mixed",
+          "label": {
+            "en": "Mixed",
+            "hi": "मिश्रित",
+            "mr": "मिश्र",
+            "te": "Mixed",
+            "ta": "Mixed",
+            "kn": "Mixed",
+            "bn": "Mixed",
+            "gu": "Mixed"
+          }
+        }
+      ]
+    },
+    {
+      "id": "ah_meal_pattern",
+      "type": "single_choice",
+      "required": false,
+      "priority": "relevant",
+      "question": {
+        "en": "How regular are your mealtimes?",
+        "hi": "आपके भोजन का समय कितना नियमित है?",
+        "mr": "तुमच्या जेवणाच्या वेळा किती नियमित आहेत?",
+        "te": "How regular are your mealtimes?",
+        "ta": "How regular are your mealtimes?",
+        "kn": "How regular are your mealtimes?",
+        "bn": "How regular are your mealtimes?",
+        "gu": "How regular are your mealtimes?"
+      },
+      "options": [
+        {
+          "id": "meals_regular",
+          "label": {
+            "en": "Regular, fixed times",
+            "hi": "नियमित, निश्चित समय",
+            "mr": "नियमित, निश्चित वेळा",
+            "te": "Regular, fixed times",
+            "ta": "Regular, fixed times",
+            "kn": "Regular, fixed times",
+            "bn": "Regular, fixed times",
+            "gu": "Regular, fixed times"
+          }
+        },
+        {
+          "id": "meals_irregular",
+          "label": {
+            "en": "Irregular / skipped often",
+            "hi": "अनियमित / अक्सर छूट जाता है",
+            "mr": "अनियमित / अनेकदा चुकते",
+            "te": "Irregular / skipped often",
+            "ta": "Irregular / skipped often",
+            "kn": "Irregular / skipped often",
+            "bn": "Irregular / skipped often",
+            "gu": "Irregular / skipped often"
+          }
+        }
+      ]
+    },
+    {
+      "id": "ah_taste_preference",
+      "type": "multi_choice",
+      "required": false,
+      "priority": "optional",
+      "question": {
+        "en": "Which tastes (Rasa) do you gravitate toward?",
+        "hi": "आप किन स्वादों (रस) की ओर आकर्षित होते हैं?",
+        "mr": "तुम्हाला कोणत्या चवी (रस) आवडतात?",
+        "te": "Which tastes (Rasa) do you gravitate toward?",
+        "ta": "Which tastes (Rasa) do you gravitate toward?",
+        "kn": "Which tastes (Rasa) do you gravitate toward?",
+        "bn": "Which tastes (Rasa) do you gravitate toward?",
+        "gu": "Which tastes (Rasa) do you gravitate toward?"
+      },
+      "options": [
+        {
+          "id": "taste_sweet",
+          "label": {
+            "en": "Sweet",
+            "hi": "मीठा",
+            "mr": "गोड",
+            "te": "Sweet",
+            "ta": "Sweet",
+            "kn": "Sweet",
+            "bn": "Sweet",
+            "gu": "Sweet"
+          }
+        },
+        {
+          "id": "taste_sour",
+          "label": {
+            "en": "Sour",
+            "hi": "खट्टा",
+            "mr": "आंबट",
+            "te": "Sour",
+            "ta": "Sour",
+            "kn": "Sour",
+            "bn": "Sour",
+            "gu": "Sour"
+          }
+        },
+        {
+          "id": "taste_salty",
+          "label": {
+            "en": "Salty",
+            "hi": "नमकीन",
+            "mr": "खारट",
+            "te": "Salty",
+            "ta": "Salty",
+            "kn": "Salty",
+            "bn": "Salty",
+            "gu": "Salty"
+          }
+        },
+        {
+          "id": "taste_spicy",
+          "label": {
+            "en": "Spicy / pungent",
+            "hi": "मसालेदार / तीखा",
+            "mr": "तिखट",
+            "te": "Spicy / pungent",
+            "ta": "Spicy / pungent",
+            "kn": "Spicy / pungent",
+            "bn": "Spicy / pungent",
+            "gu": "Spicy / pungent"
+          }
+        },
+        {
+          "id": "taste_bitter",
+          "label": {
+            "en": "Bitter / astringent",
+            "hi": "कड़वा / कसैला",
+            "mr": "कडू / तुरट",
+            "te": "Bitter / astringent",
+            "ta": "Bitter / astringent",
+            "kn": "Bitter / astringent",
+            "bn": "Bitter / astringent",
+            "gu": "Bitter / astringent"
+          }
+        }
+      ]
+    },
+    {
+      "id": "ah_water_intake",
+      "type": "single_choice",
+      "required": false,
+      "priority": "optional",
+      "question": {
+        "en": "How would you describe your water intake?",
+        "hi": "आप अपने पानी के सेवन का वर्णन कैसे करेंगे?",
+        "mr": "तुमच्या पाणी पिण्याचे वर्णन कसे कराल?",
+        "te": "How would you describe your water intake?",
+        "ta": "How would you describe your water intake?",
+        "kn": "How would you describe your water intake?",
+        "bn": "How would you describe your water intake?",
+        "gu": "How would you describe your water intake?"
+      },
+      "options": [
+        {
+          "id": "water_adequate",
+          "label": {
+            "en": "Adequate",
+            "hi": "पर्याप्त",
+            "mr": "पुरेसे",
+            "te": "Adequate",
+            "ta": "Adequate",
+            "kn": "Adequate",
+            "bn": "Adequate",
+            "gu": "Adequate"
+          }
+        },
+        {
+          "id": "water_low",
+          "label": {
+            "en": "Less than needed",
+            "hi": "आवश्यकता से कम",
+            "mr": "गरजेपेक्षा कमी",
+            "te": "Less than needed",
+            "ta": "Less than needed",
+            "kn": "Less than needed",
+            "bn": "Less than needed",
+            "gu": "Less than needed"
+          }
+        },
+        {
+          "id": "water_excessive",
+          "label": {
+            "en": "More than usual",
+            "hi": "सामान्य से अधिक",
+            "mr": "नेहमीपेक्षा जास्त",
+            "te": "More than usual",
+            "ta": "More than usual",
+            "kn": "More than usual",
+            "bn": "More than usual",
+            "gu": "More than usual"
+          }
+        }
+      ]
+    }
+  ]
+}

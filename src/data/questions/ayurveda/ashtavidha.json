@@ -1,0 +1,389 @@
+{
+  "id": "ayush_ashtavidha",
+  "name": {
+    "en": "Ashtavidha Pariksha (Eightfold Examination)",
+    "hi": "अष्टविध परीक्षा",
+    "mr": "अष्टविध परीक्षा",
+    "te": "Ashtavidha Pariksha (Eightfold Examination)",
+    "ta": "Ashtavidha Pariksha (Eightfold Examination)",
+    "kn": "Ashtavidha Pariksha (Eightfold Examination)",
+    "bn": "Ashtavidha Pariksha (Eightfold Examination)",
+    "gu": "Ashtavidha Pariksha (Eightfold Examination)"
+  },
+  "icon": "🌿",
+  "questions": [
+    {
+      "id": "av_mutra",
+      "type": "single_choice",
+      "required": false,
+      "priority": "relevant",
+      "question": {
+        "en": "Mutra (urine): How would you describe your urination pattern?",
+        "hi": "मूत्र: आप अपने पेशाब के पैटर्न का वर्णन कैसे करेंगे?",
+        "mr": "मूत्र: तुमच्या लघवीच्या पद्धतीचे वर्णन कसे कराल?",
+        "te": "Mutra (urine): How would you describe your urination pattern?",
+        "ta": "Mutra (urine): How would you describe your urination pattern?",
+        "kn": "Mutra (urine): How would you describe your urination pattern?",
+        "bn": "Mutra (urine): How would you describe your urination pattern?",
+        "gu": "Mutra (urine): How would you describe your urination pattern?"
+      },
+      "options": [
+        {
+          "id": "mutra_normal",
+          "label": {
+            "en": "Normal",
+            "hi": "सामान्य",
+            "mr": "सामान्य",
+            "te": "సాధారణం",
+            "ta": "இயல்பு",
+            "kn": "ಸಾಮಾನ್ಯ",
+            "bn": "স্বাভাবিক",
+            "gu": "સામાન્ય"
+          }
+        },
+        {
+          "id": "mutra_frequent",
+          "label": {
+            "en": "More frequent than usual",
+            "hi": "सामान्य से अधिक बार",
+            "mr": "नेहमीपेक्षा जास्त वेळा",
+            "te": "More frequent than usual",
+            "ta": "More frequent than usual",
+            "kn": "More frequent than usual",
+            "bn": "More frequent than usual",
+            "gu": "More frequent than usual"
+          }
+        },
+        {
+          "id": "mutra_scanty",
+          "label": {
+            "en": "Reduced / scanty",
+            "hi": "कम / अल्प",
+            "mr": "कमी / अल्प",
+            "te": "Reduced / scanty",
+            "ta": "Reduced / scanty",
+            "kn": "Reduced / scanty",
+            "bn": "Reduced / scanty",
+            "gu": "Reduced / scanty"
+          }
+        }
+      ]
+    },
+    {
+      "id": "av_mala",
+      "type": "single_choice",
+      "required": false,
+      "priority": "relevant",
+      "question": {
+        "en": "Mala (bowel): How are your bowel movements generally?",
+        "hi": "मल: आपकी मल त्याग की स्थिति आमतौर पर कैसी है?",
+        "mr": "मल: तुमची मलविसर्जनाची स्थिती साधारणपणे कशी असते?",
+        "te": "Mala (bowel): How are your bowel movements generally?",
+        "ta": "Mala (bowel): How are your bowel movements generally?",
+        "kn": "Mala (bowel): How are your bowel movements generally?",
+        "bn": "Mala (bowel): How are your bowel movements generally?",
+        "gu": "Mala (bowel): How are your bowel movements generally?"
+      },
+      "options": [
+        {
+          "id": "mala_regular",
+          "label": {
+            "en": "Regular",
+            "hi": "नियमित",
+            "mr": "नियमित",
+            "te": "Regular",
+            "ta": "Regular",
+            "kn": "Regular",
+            "bn": "Regular",
+            "gu": "Regular"
+          }
+        },
+        {
+          "id": "mala_constipation",
+          "label": {
+            "en": "Constipation tendency",
+            "hi": "कब्ज की प्रवृत्ति",
+            "mr": "बद्धकोष्ठतेची प्रवृत्ती",
+            "te": "Constipation tendency",
+            "ta": "Constipation tendency",
+            "kn": "Constipation tendency",
+            "bn": "Constipation tendency",
+            "gu": "Constipation tendency"
+          }
+        },
+        {
+          "id": "mala_loose",
+          "label": {
+            "en": "Loose / irregular",
+            "hi": "ढीला / अनियमित",
+            "mr": "पातळ / अनियमित",
+            "te": "Loose / irregular",
+            "ta": "Loose / irregular",
+            "kn": "Loose / irregular",
+            "bn": "Loose / irregular",
+            "gu": "Loose / irregular"
+          }
+        }
+      ]
+    },
+    {
+      "id": "av_jihva",
+      "type": "single_choice",
+      "required": false,
+      "priority": "relevant",
+      "question": {
+        "en": "Jihva (tongue): How does your tongue usually look/feel?",
+        "hi": "जिह्वा: आपकी जीभ आमतौर पर कैसी दिखती/महसूस होती है?",
+        "mr": "जिव्हा: तुमची जीभ साधारणपणे कशी दिसते/जाणवते?",
+        "te": "Jihva (tongue): How does your tongue usually look/feel?",
+        "ta": "Jihva (tongue): How does your tongue usually look/feel?",
+        "kn": "Jihva (tongue): How does your tongue usually look/feel?",
+        "bn": "Jihva (tongue): How does your tongue usually look/feel?",
+        "gu": "Jihva (tongue): How does your tongue usually look/feel?"
+      },
+      "options": [
+        {
+          "id": "jihva_clean",
+          "label": {
+            "en": "Clean, pink",
+            "hi": "साफ, गुलाबी",
+            "mr": "स्वच्छ, गुलाबी",
+            "te": "Clean, pink",
+            "ta": "Clean, pink",
+            "kn": "Clean, pink",
+            "bn": "Clean, pink",
+            "gu": "Clean, pink"
+          }
+        },
+        {
+          "id": "jihva_coated",
+          "label": {
+            "en": "Coated / furred",
+            "hi": "लेपित / मैला",
+            "mr": "आवरण असलेली",
+            "te": "Coated / furred",
+            "ta": "Coated / furred",
+            "kn": "Coated / furred",
+            "bn": "Coated / furred",
+            "gu": "Coated / furred"
+          }
+        },
+        {
+          "id": "jihva_dry",
+          "label": {
+            "en": "Dry / cracked",
+            "hi": "सूखी / फटी",
+            "mr": "कोरडी / भेगाळलेली",
+            "te": "Dry / cracked",
+            "ta": "Dry / cracked",
+            "kn": "Dry / cracked",
+            "bn": "Dry / cracked",
+            "gu": "Dry / cracked"
+          }
+        }
+      ]
+    },
+    {
+      "id": "av_shabda",
+      "type": "single_choice",
+      "required": false,
+      "priority": "optional",
+      "question": {
+        "en": "Shabda (voice): Has your voice changed recently?",
+        "hi": "शब्द: क्या हाल ही में आपकी आवाज़ बदली है?",
+        "mr": "शब्द: अलीकडे तुमचा आवाज बदलला आहे का?",
+        "te": "Shabda (voice): Has your voice changed recently?",
+        "ta": "Shabda (voice): Has your voice changed recently?",
+        "kn": "Shabda (voice): Has your voice changed recently?",
+        "bn": "Shabda (voice): Has your voice changed recently?",
+        "gu": "Shabda (voice): Has your voice changed recently?"
+      },
+      "options": [
+        {
+          "id": "shabda_normal",
+          "label": {
+            "en": "No change",
+            "hi": "कोई बदलाव नहीं",
+            "mr": "कोणताही बदल नाही",
+            "te": "No change",
+            "ta": "No change",
+            "kn": "No change",
+            "bn": "No change",
+            "gu": "No change"
+          }
+        },
+        {
+          "id": "shabda_hoarse",
+          "label": {
+            "en": "Hoarse or weak",
+            "hi": "कर्कश या कमज़ोर",
+            "mr": "कर्कश किंवा कमकुवत",
+            "te": "Hoarse or weak",
+            "ta": "Hoarse or weak",
+            "kn": "Hoarse or weak",
+            "bn": "Hoarse or weak",
+            "gu": "Hoarse or weak"
+          }
+        }
+      ]
+    },
+    {
+      "id": "av_sparsha",
+      "type": "single_choice",
+      "required": false,
+      "priority": "optional",
+      "question": {
+        "en": "Sparsha (touch/skin): How does your skin generally feel?",
+        "hi": "स्पर्श: आपकी त्वचा आमतौर पर कैसी महसूस होती है?",
+        "mr": "स्पर्श: तुमची त्वचा साधारणपणे कशी जाणवते?",
+        "te": "Sparsha (touch/skin): How does your skin generally feel?",
+        "ta": "Sparsha (touch/skin): How does your skin generally feel?",
+        "kn": "Sparsha (touch/skin): How does your skin generally feel?",
+        "bn": "Sparsha (touch/skin): How does your skin generally feel?",
+        "gu": "Sparsha (touch/skin): How does your skin generally feel?"
+      },
+      "options": [
+        {
+          "id": "sparsha_normal",
+          "label": {
+            "en": "Normal",
+            "hi": "सामान्य",
+            "mr": "सामान्य",
+            "te": "సాధారణం",
+            "ta": "இயல்பு",
+            "kn": "ಸಾಮಾನ್ಯ",
+            "bn": "স্বাভাবিক",
+            "gu": "સામાન્ય"
+          }
+        },
+        {
+          "id": "sparsha_dry",
+          "label": {
+            "en": "Dry / rough",
+            "hi": "सूखी / खुरदरी",
+            "mr": "कोरडी / खरखरीत",
+            "te": "Dry / rough",
+            "ta": "Dry / rough",
+            "kn": "Dry / rough",
+            "bn": "Dry / rough",
+            "gu": "Dry / rough"
+          }
+        },
+        {
+          "id": "sparsha_hot",
+          "label": {
+            "en": "Warm / feverish to touch",
+            "hi": "छूने पर गर्म / बुखार जैसी",
+            "mr": "स्पर्शाला उष्ण / तापल्यासारखी",
+            "te": "Warm / feverish to touch",
+            "ta": "Warm / feverish to touch",
+            "kn": "Warm / feverish to touch",
+            "bn": "Warm / feverish to touch",
+            "gu": "Warm / feverish to touch"
+          }
+        }
+      ]
+    },
+    {
+      "id": "av_drik",
+      "type": "single_choice",
+      "required": false,
+      "priority": "optional",
+      "question": {
+        "en": "Drik (eyes): How would you describe your eyes recently?",
+        "hi": "दृक: आप हाल ही में अपनी आंखों का वर्णन कैसे करेंगे?",
+        "mr": "दृक: अलीकडे तुमच्या डोळ्यांचे वर्णन कसे कराल?",
+        "te": "Drik (eyes): How would you describe your eyes recently?",
+        "ta": "Drik (eyes): How would you describe your eyes recently?",
+        "kn": "Drik (eyes): How would you describe your eyes recently?",
+        "bn": "Drik (eyes): How would you describe your eyes recently?",
+        "gu": "Drik (eyes): How would you describe your eyes recently?"
+      },
+      "options": [
+        {
+          "id": "drik_clear",
+          "label": {
+            "en": "Clear, bright",
+            "hi": "साफ, चमकदार",
+            "mr": "स्वच्छ, तेजस्वी",
+            "te": "Clear, bright",
+            "ta": "Clear, bright",
+            "kn": "Clear, bright",
+            "bn": "Clear, bright",
+            "gu": "Clear, bright"
+          }
+        },
+        {
+          "id": "drik_dull",
+          "label": {
+            "en": "Dull / tired-looking",
+            "hi": "फीकी / थकी हुई",
+            "mr": "निस्तेज / थकलेले",
+            "te": "Dull / tired-looking",
+            "ta": "Dull / tired-looking",
+            "kn": "Dull / tired-looking",
+            "bn": "Dull / tired-looking",
+            "gu": "Dull / tired-looking"
+          }
+        },
+        {
+          "id": "drik_yellow",
+          "label": {
+            "en": "Yellowish tinge",
+            "hi": "पीलापन",
+            "mr": "पिवळसर झाक",
+            "te": "Yellowish tinge",
+            "ta": "Yellowish tinge",
+            "kn": "Yellowish tinge",
+            "bn": "Yellowish tinge",
+            "gu": "Yellowish tinge"
+          }
+        }
+      ]
+    },
+    {
+      "id": "av_akriti",
+      "type": "single_choice",
+      "required": false,
+      "priority": "optional",
+      "question": {
+        "en": "Akriti (general appearance): How would you rate your overall build/posture currently?",
+        "hi": "आकृति: आप वर्तमान में अपनी समग्र बनावट/मुद्रा को कैसे आंकेंगे?",
+        "mr": "आकृती: सध्या तुमची एकूण शरीरयष्टी/स्थिती कशी आहे?",
+        "te": "Akriti (general appearance): How would you rate your overall build/posture currently?",
+        "ta": "Akriti (general appearance): How would you rate your overall build/posture currently?",
+        "kn": "Akriti (general appearance): How would you rate your overall build/posture currently?",
+        "bn": "Akriti (general appearance): How would you rate your overall build/posture currently?",
+        "gu": "Akriti (general appearance): How would you rate your overall build/posture currently?"
+      },
+      "options": [
+        {
+          "id": "akriti_normal",
+          "label": {
+            "en": "Normal for you",
+            "hi": "आपके लिए सामान्य",
+            "mr": "तुमच्यासाठी सामान्य",
+            "te": "Normal for you",
+            "ta": "Normal for you",
+            "kn": "Normal for you",
+            "bn": "Normal for you",
+            "gu": "Normal for you"
+          }
+        },
+        {
+          "id": "akriti_weak",
+          "label": {
+            "en": "Noticeably weaker / thinner",
+            "hi": "काफी कमजोर / पतला",
+            "mr": "लक्षणीय अशक्त / पातळ",
+            "te": "Noticeably weaker / thinner",
+            "ta": "Noticeably weaker / thinner",
+            "kn": "Noticeably weaker / thinner",
+            "bn": "Noticeably weaker / thinner",
+            "gu": "Noticeably weaker / thinner"
+          }
+        }
+      ]
+    }
+  ]
+}

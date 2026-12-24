@@ -1,0 +1,187 @@
+{
+  "id": "ayush_prakriti",
+  "name": {
+    "en": "Prakriti Assessment",
+    "hi": "प्रकृति मूल्यांकन",
+    "mr": "प्रकृती मूल्यांकन",
+    "te": "Prakriti Assessment",
+    "ta": "Prakriti Assessment",
+    "kn": "Prakriti Assessment",
+    "bn": "Prakriti Assessment",
+    "gu": "Prakriti Assessment"
+  },
+  "icon": "🌿",
+  "questions": [
+    {
+      "id": "pk_body_frame",
+      "type": "single_choice",
+      "required": true,
+      "priority": "required",
+      "question": {
+        "en": "How would you describe your general body build?",
+        "hi": "आप अपनी सामान्य शारीरिक बनावट का वर्णन कैसे करेंगे?",
+        "mr": "तुमच्या सामान्य शरीरयष्टीचे वर्णन कसे कराल?",
+        "te": "How would you describe your general body build?",
+        "ta": "How would you describe your general body build?",
+        "kn": "How would you describe your general body build?",
+        "bn": "How would you describe your general body build?",
+        "gu": "How would you describe your general body build?"
+      },
+      "options": [
+        {
+          "id": "thin_light",
+          "label": {
+            "en": "Thin, light frame (Vata)",
+            "hi": "पतला, हल्का शरीर (वात)",
+            "mr": "पातळ, हलकी शरीरयष्टी (वात)",
+            "te": "Thin, light frame (Vata)",
+            "ta": "Thin, light frame (Vata)",
+            "kn": "Thin, light frame (Vata)",
+            "bn": "Thin, light frame (Vata)",
+            "gu": "Thin, light frame (Vata)"
+          }
+        },
+        {
+          "id": "medium_sharp",
+          "label": {
+            "en": "Medium build, sharp features (Pitta)",
+            "hi": "मध्यम बनावट, तीखे नैन-नक्श (पित्त)",
+            "mr": "मध्यम बांधणी, तीक्ष्ण वैशिष्ट्ये (पित्त)",
+            "te": "Medium build, sharp features (Pitta)",
+            "ta": "Medium build, sharp features (Pitta)",
+            "kn": "Medium build, sharp features (Pitta)",
+            "bn": "Medium build, sharp features (Pitta)",
+            "gu": "Medium build, sharp features (Pitta)"
+          }
+        },
+        {
+          "id": "solid_heavy",
+          "label": {
+            "en": "Solid, heavier frame (Kapha)",
+            "hi": "मजबूत, भारी शरीर (कफ)",
+            "mr": "मजबूत, जड शरीरयष्टी (कफ)",
+            "te": "Solid, heavier frame (Kapha)",
+            "ta": "Solid, heavier frame (Kapha)",
+            "kn": "Solid, heavier frame (Kapha)",
+            "bn": "Solid, heavier frame (Kapha)",
+            "gu": "Solid, heavier frame (Kapha)"
+          }
+        }
+      ]
+    },
+    {
+      "id": "pk_appetite_tendency",
+      "type": "single_choice",
+      "required": true,
+      "priority": "required",
+      "question": {
+        "en": "How is your usual appetite pattern?",
+        "hi": "आपकी सामान्य भूख का पैटर्न कैसा है?",
+        "mr": "तुमची नेहमीची भूकेची पद्धत कशी आहे?",
+        "te": "How is your usual appetite pattern?",
+        "ta": "How is your usual appetite pattern?",
+        "kn": "How is your usual appetite pattern?",
+        "bn": "How is your usual appetite pattern?",
+        "gu": "How is your usual appetite pattern?"
+      },
+      "options": [
+        {
+          "id": "variable_appetite",
+          "label": {
+            "en": "Variable / irregular (Vata)",
+            "hi": "परिवर्तनशील / अनियमित (वात)",
+            "mr": "बदलणारी / अनियमित (वात)",
+            "te": "Variable / irregular (Vata)",
+            "ta": "Variable / irregular (Vata)",
+            "kn": "Variable / irregular (Vata)",
+            "bn": "Variable / irregular (Vata)",
+            "gu": "Variable / irregular (Vata)"
+          }
+        },
+        {
+          "id": "strong_appetite",
+          "label": {
+            "en": "Strong, sharp hunger (Pitta)",
+            "hi": "तेज़, तीव्र भूख (पित्त)",
+            "mr": "तीव्र, तीक्ष्ण भूक (पित्त)",
+            "te": "Strong, sharp hunger (Pitta)",
+            "ta": "Strong, sharp hunger (Pitta)",
+            "kn": "Strong, sharp hunger (Pitta)",
+            "bn": "Strong, sharp hunger (Pitta)",
+            "gu": "Strong, sharp hunger (Pitta)"
+          }
+        },
+        {
+          "id": "slow_steady_appetite",
+          "label": {
+            "en": "Slow but steady (Kapha)",
+            "hi": "धीमी लेकिन स्थिर (कफ)",
+            "mr": "संथ पण स्थिर (कफ)",
+            "te": "Slow but steady (Kapha)",
+            "ta": "Slow but steady (Kapha)",
+            "kn": "Slow but steady (Kapha)",
+            "bn": "Slow but steady (Kapha)",
+            "gu": "Slow but steady (Kapha)"
+          }
+        }
+      ]
+    },
+    {
+      "id": "pk_temperament",
+      "type": "single_choice",
+      "required": false,
+      "priority": "relevant",
+      "question": {
+        "en": "Which best describes your usual temperament?",
+        "hi": "आपके सामान्य स्वभाव का सबसे अच्छा वर्णन कौन सा है?",
+        "mr": "तुमच्या नेहमीच्या स्वभावाचे सर्वोत्तम वर्णन कोणते?",
+        "te": "Which best describes your usual temperament?",
+        "ta": "Which best describes your usual temperament?",
+        "kn": "Which best describes your usual temperament?",
+        "bn": "Which best describes your usual temperament?",
+        "gu": "Which best describes your usual temperament?"
+      },
+      "options": [
+        {
+          "id": "restless_creative",
+          "label": {
+            "en": "Restless, quick-thinking, creative (Vata)",
+            "hi": "बेचैन, तेज़-सोच, रचनात्मक (वात)",
+            "mr": "अस्वस्थ, जलद-विचार, सर्जनशील (वात)",
+            "te": "Restless, quick-thinking, creative (Vata)",
+            "ta": "Restless, quick-thinking, creative (Vata)",
+            "kn": "Restless, quick-thinking, creative (Vata)",
+            "bn": "Restless, quick-thinking, creative (Vata)",
+            "gu": "Restless, quick-thinking, creative (Vata)"
+          }
+        },
+        {
+          "id": "focused_intense",
+          "label": {
+            "en": "Focused, intense, goal-driven (Pitta)",
+            "hi": "केंद्रित, तीव्र, लक्ष्य-उन्मुख (पित्त)",
+            "mr": "केंद्रित, तीव्र, ध्येय-केंद्रित (कफ)",
+            "te": "Focused, intense, goal-driven (Pitta)",
+            "ta": "Focused, intense, goal-driven (Pitta)",
+            "kn": "Focused, intense, goal-driven (Pitta)",
+            "bn": "Focused, intense, goal-driven (Pitta)",
+            "gu": "Focused, intense, goal-driven (Pitta)"
+          }
+        },
+        {
+          "id": "calm_steady",
+          "label": {
+            "en": "Calm, steady, patient (Kapha)",
+            "hi": "शांत, स्थिर, धैर्यवान (कफ)",
+            "mr": "शांत, स्थिर, संयमी (कफ)",
+            "te": "Calm, steady, patient (Kapha)",
+            "ta": "Calm, steady, patient (Kapha)",
+            "kn": "Calm, steady, patient (Kapha)",
+            "bn": "Calm, steady, patient (Kapha)",
+            "gu": "Calm, steady, patient (Kapha)"
+          }
+        }
+      ]
+    }
+  ]
+}

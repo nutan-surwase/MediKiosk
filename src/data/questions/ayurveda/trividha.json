@@ -1,0 +1,146 @@
+{
+  "id": "ayush_trividha",
+  "name": {
+    "en": "Trividha Pariksha (Threefold Examination)",
+    "hi": "त्रिविध परीक्षा",
+    "mr": "त्रिविध परीक्षा",
+    "te": "Trividha Pariksha (Threefold Examination)",
+    "ta": "Trividha Pariksha (Threefold Examination)",
+    "kn": "Trividha Pariksha (Threefold Examination)",
+    "bn": "Trividha Pariksha (Threefold Examination)",
+    "gu": "Trividha Pariksha (Threefold Examination)"
+  },
+  "icon": "🌿",
+  "questions": [
+    {
+      "id": "tv_darshana_note",
+      "type": "single_choice",
+      "required": false,
+      "priority": "optional",
+      "question": {
+        "en": "Darshana (visual observation): Has anyone recently commented on a visible change in your complexion or body?",
+        "hi": "दर्शन: क्या किसी ने हाल ही में आपके रंग या शरीर में दिखने वाले बदलाव पर टिप्पणी की है?",
+        "mr": "दर्शन: अलीकडे कोणी तुमच्या रंगात किंवा शरीरात दिसणाऱ्या बदलाबद्दल सांगितले आहे का?",
+        "te": "Darshana (visual observation): Has anyone recently commented on a visible change in your complexion or body?",
+        "ta": "Darshana (visual observation): Has anyone recently commented on a visible change in your complexion or body?",
+        "kn": "Darshana (visual observation): Has anyone recently commented on a visible change in your complexion or body?",
+        "bn": "Darshana (visual observation): Has anyone recently commented on a visible change in your complexion or body?",
+        "gu": "Darshana (visual observation): Has anyone recently commented on a visible change in your complexion or body?"
+      },
+      "options": [
+        {
+          "id": "darshana_none",
+          "label": {
+            "en": "No noticeable change",
+            "hi": "कोई ध्यान देने योग्य बदलाव नहीं",
+            "mr": "कोणताही लक्षणीय बदल नाही",
+            "te": "No noticeable change",
+            "ta": "No noticeable change",
+            "kn": "No noticeable change",
+            "bn": "No noticeable change",
+            "gu": "No noticeable change"
+          }
+        },
+        {
+          "id": "darshana_pale",
+          "label": {
+            "en": "Looking pale / dull",
+            "hi": "पीला / फीका दिखना",
+            "mr": "फिकट / निस्तेज दिसणे",
+            "te": "Looking pale / dull",
+            "ta": "Looking pale / dull",
+            "kn": "Looking pale / dull",
+            "bn": "Looking pale / dull",
+            "gu": "Looking pale / dull"
+          }
+        },
+        {
+          "id": "darshana_swollen",
+          "label": {
+            "en": "Visible swelling somewhere",
+            "hi": "कहीं दिखने वाली सूजन",
+            "mr": "कुठेतरी दिसणारी सूज",
+            "te": "Visible swelling somewhere",
+            "ta": "Visible swelling somewhere",
+            "kn": "Visible swelling somewhere",
+            "bn": "Visible swelling somewhere",
+            "gu": "Visible swelling somewhere"
+          }
+        }
+      ]
+    },
+    {
+      "id": "tv_sparshana_note",
+      "type": "single_choice",
+      "required": false,
+      "priority": "optional",
+      "question": {
+        "en": "Sparshana (touch-based observation): Have you noticed unusual body temperature or pulse changes at rest?",
+        "hi": "स्पर्शन: क्या आपने आराम के समय असामान्य शरीर के तापमान या नाड़ी में बदलाव देखा है?",
+        "mr": "स्पर्शन: विश्रांतीत असामान्य शरीराचे तापमान किंवा नाडीत बदल जाणवला आहे का?",
+        "te": "Sparshana (touch-based observation): Have you noticed unusual body temperature or pulse changes at rest?",
+        "ta": "Sparshana (touch-based observation): Have you noticed unusual body temperature or pulse changes at rest?",
+        "kn": "Sparshana (touch-based observation): Have you noticed unusual body temperature or pulse changes at rest?",
+        "bn": "Sparshana (touch-based observation): Have you noticed unusual body temperature or pulse changes at rest?",
+        "gu": "Sparshana (touch-based observation): Have you noticed unusual body temperature or pulse changes at rest?"
+      },
+      "options": [
+        {
+          "id": "sparshana_none",
+          "label": {
+            "en": "Nothing unusual",
+            "hi": "कुछ असामान्य नहीं",
+            "mr": "काहीही असामान्य नाही",
+            "te": "Nothing unusual",
+            "ta": "Nothing unusual",
+            "kn": "Nothing unusual",
+            "bn": "Nothing unusual",
+            "gu": "Nothing unusual"
+          }
+        },
+        {
+          "id": "sparshana_warm",
+          "label": {
+            "en": "Feeling unusually warm",
+            "hi": "असामान्य रूप से गर्म महसूस होना",
+            "mr": "असामान्य उष्णता जाणवणे",
+            "te": "Feeling unusually warm",
+            "ta": "Feeling unusually warm",
+            "kn": "Feeling unusually warm",
+            "bn": "Feeling unusually warm",
+            "gu": "Feeling unusually warm"
+          }
+        },
+        {
+          "id": "sparshana_rapid_pulse",
+          "label": {
+            "en": "Heart beating faster than usual at rest",
+            "hi": "आराम के समय दिल सामान्य से तेज़ धड़कना",
+            "mr": "विश्रांतीत हृदय नेहमीपेक्षा जलद धडधडणे",
+            "te": "Heart beating faster than usual at rest",
+            "ta": "Heart beating faster than usual at rest",
+            "kn": "Heart beating faster than usual at rest",
+            "bn": "Heart beating faster than usual at rest",
+            "gu": "Heart beating faster than usual at rest"
+          }
+        }
+      ]
+    },
+    {
+      "id": "tv_prashna_note",
+      "type": "text",
+      "required": false,
+      "priority": "optional",
+      "question": {
+        "en": "Prashna (verbal inquiry): Is there anything else about how you're feeling that you'd like the Vaidya to know?",
+        "hi": "प्रश्न: क्या आप अपनी स्थिति के बारे में कुछ और बताना चाहेंगे जो वैद्य को पता होना चाहिए?",
+        "mr": "प्रश्न: तुमच्या स्थितीबद्दल आणखी काही सांगायचे आहे जे वैद्यांना कळावे असे वाटते?",
+        "te": "Prashna (verbal inquiry): Is there anything else about how you're feeling that you'd like the Vaidya to know?",
+        "ta": "Prashna (verbal inquiry): Is there anything else about how you're feeling that you'd like the Vaidya to know?",
+        "kn": "Prashna (verbal inquiry): Is there anything else about how you're feeling that you'd like the Vaidya to know?",
+        "bn": "Prashna (verbal inquiry): Is there anything else about how you're feeling that you'd like the Vaidya to know?",
+        "gu": "Prashna (verbal inquiry): Is there anything else about how you're feeling that you'd like the Vaidya to know?"
+      }
+    }
+  ]
+}

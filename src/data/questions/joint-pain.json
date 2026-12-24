@@ -1,0 +1,186 @@
+{
+  "id": "joint_pain",
+  "name": {
+    "en": "Joint / Body Pain",
+    "hi": "जोड़ों / शरीर में दर्द",
+    "mr": "सांधे / अंग दुखणे",
+    "te": "Joint / Body Pain",
+    "ta": "Joint / Body Pain",
+    "kn": "Joint / Body Pain",
+    "bn": "Joint / Body Pain",
+    "gu": "Joint / Body Pain"
+  },
+  "icon": "🩺",
+  "aliases": [
+    "joint pain",
+    "body pain",
+    "knee pain",
+    "jodo mein dard",
+    "जोड़ों में दर्द",
+    "शरीर में दर्द",
+    "घुटने में दर्द",
+    "सांधेदुखी",
+    "अंगदुखी"
+  ],
+  "commonQuestions": [
+    "common_onset",
+    "common_severity",
+    "common_history",
+    "common_medicines",
+    "common_allergy"
+  ],
+  "questions": [
+    {
+      "id": "jp_joints",
+      "type": "multi_choice",
+      "required": true,
+      "question": {
+        "en": "Which joints are affected?",
+        "hi": "कौन से जोड़ प्रभावित हैं?",
+        "mr": "कोणते सांधे प्रभावित आहेत?",
+        "te": "Which joints are affected?",
+        "ta": "Which joints are affected?",
+        "kn": "Which joints are affected?",
+        "bn": "Which joints are affected?",
+        "gu": "Which joints are affected?"
+      },
+      "options": [
+        {
+          "id": "knee",
+          "label": {
+            "en": "Knees",
+            "hi": "घुटने",
+            "mr": "गुडघे",
+            "te": "Knees",
+            "ta": "Knees",
+            "kn": "Knees",
+            "bn": "Knees",
+            "gu": "Knees"
+          }
+        },
+        {
+          "id": "hip",
+          "label": {
+            "en": "Hips",
+            "hi": "कूल्हे",
+            "mr": "कंबर/नितंब",
+            "te": "Hips",
+            "ta": "Hips",
+            "kn": "Hips",
+            "bn": "Hips",
+            "gu": "Hips"
+          }
+        },
+        {
+          "id": "hands",
+          "label": {
+            "en": "Hands / fingers",
+            "hi": "हाथ / उंगलियां",
+            "mr": "हात / बोटे",
+            "te": "Hands / fingers",
+            "ta": "Hands / fingers",
+            "kn": "Hands / fingers",
+            "bn": "Hands / fingers",
+            "gu": "Hands / fingers"
+          }
+        },
+        {
+          "id": "back",
+          "label": {
+            "en": "Back",
+            "hi": "पीठ",
+            "mr": "पाठ",
+            "te": "వెన్ను",
+            "ta": "முதுகு",
+            "kn": "ಬೆನ್ನು",
+            "bn": "পিঠ",
+            "gu": "પીઠ"
+          }
+        },
+        {
+          "id": "multiple",
+          "label": {
+            "en": "Multiple joints",
+            "hi": "कई जोड़",
+            "mr": "अनेक सांधे",
+            "te": "Multiple joints",
+            "ta": "Multiple joints",
+            "kn": "Multiple joints",
+            "bn": "Multiple joints",
+            "gu": "Multiple joints"
+          }
+        }
+      ],
+      "priority": "required"
+    },
+    {
+      "id": "jp_swelling",
+      "type": "yes_no",
+      "required": true,
+      "question": {
+        "en": "Is there any swelling or redness in the joint?",
+        "hi": "क्या जोड़ में सूजन या लालिमा है?",
+        "mr": "सांध्यात सूज किंवा लालसरपणा आहे का?",
+        "te": "Is there any swelling or redness in the joint?",
+        "ta": "Is there any swelling or redness in the joint?",
+        "kn": "Is there any swelling or redness in the joint?",
+        "bn": "Is there any swelling or redness in the joint?",
+        "gu": "Is there any swelling or redness in the joint?"
+      },
+      "priority": "required",
+      "branches": {
+        "yes": [
+          "jp_fever_joint"
+        ]
+      }
+    },
+    {
+      "id": "jp_fever_joint",
+      "type": "yes_no",
+      "required": false,
+      "priority": "relevant",
+      "question": {
+        "en": "Do you also have fever along with the joint swelling?",
+        "hi": "क्या जोड़ में सूजन के साथ बुखार भी है?",
+        "mr": "सांध्यातील सुजेसोबत ताप देखील आहे का?",
+        "te": "Do you also have fever along with the joint swelling?",
+        "ta": "Do you also have fever along with the joint swelling?",
+        "kn": "Do you also have fever along with the joint swelling?",
+        "bn": "Do you also have fever along with the joint swelling?",
+        "gu": "Do you also have fever along with the joint swelling?"
+      }
+    },
+    {
+      "id": "jp_morning_stiffness",
+      "type": "yes_no",
+      "required": false,
+      "question": {
+        "en": "Do you have stiffness in the morning that improves with movement?",
+        "hi": "क्या सुबह जकड़न होती है जो चलने-फिरने से सुधरती है?",
+        "mr": "सकाळी जडपणा जाणवतो का, जो हालचालीने कमी होतो?",
+        "te": "Do you have stiffness in the morning that improves with movement?",
+        "ta": "Do you have stiffness in the morning that improves with movement?",
+        "kn": "Do you have stiffness in the morning that improves with movement?",
+        "bn": "Do you have stiffness in the morning that improves with movement?",
+        "gu": "Do you have stiffness in the morning that improves with movement?"
+      },
+      "priority": "relevant"
+    },
+    {
+      "id": "jp_injury",
+      "type": "yes_no",
+      "required": false,
+      "question": {
+        "en": "Was there any recent injury or fall?",
+        "hi": "क्या हाल ही में कोई चोट या गिरना हुआ है?",
+        "mr": "अलीकडे काही दुखापत किंवा पडणे झाले आहे का?",
+        "te": "Was there any recent injury or fall?",
+        "ta": "Was there any recent injury or fall?",
+        "kn": "Was there any recent injury or fall?",
+        "bn": "Was there any recent injury or fall?",
+        "gu": "Was there any recent injury or fall?"
+      },
+      "priority": "relevant"
+    }
+  ]
+}

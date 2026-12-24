@@ -1,0 +1,241 @@
+{
+  "id": "vomiting",
+  "name": {
+    "en": "Vomiting",
+    "hi": "उल्टी",
+    "mr": "उलटी",
+    "te": "వాంతులు",
+    "ta": "வாந்தி",
+    "kn": "ವಾಂತಿ",
+    "bn": "বমি",
+    "gu": "ઉલટી"
+  },
+  "icon": "🤮",
+  "aliases": [
+    "vomiting",
+    "throwing up",
+    "ulti",
+    "ulti aa rahi hai",
+    "उल्टी",
+    "वमन",
+    "उलटी"
+  ],
+  "commonQuestions": [
+    "common_onset",
+    "common_severity",
+    "common_history",
+    "common_medicines",
+    "common_allergy"
+  ],
+  "questions": [
+    {
+      "id": "vm_frequency",
+      "type": "single_choice",
+      "required": true,
+      "question": {
+        "en": "How many times have you vomited in the last 24 hours?",
+        "hi": "पिछले 24 घंटों में आपको कितनी बार उल्टी हुई?",
+        "mr": "गेल्या 24 तासांत तुम्हाला किती वेळा उलटी झाली?",
+        "te": "How many times have you vomited in the last 24 hours?",
+        "ta": "How many times have you vomited in the last 24 hours?",
+        "kn": "How many times have you vomited in the last 24 hours?",
+        "bn": "How many times have you vomited in the last 24 hours?",
+        "gu": "How many times have you vomited in the last 24 hours?"
+      },
+      "options": [
+        {
+          "id": "1_2",
+          "label": {
+            "en": "1–2 times",
+            "hi": "1–2 बार",
+            "mr": "1–2 वेळा",
+            "te": "1–2 times",
+            "ta": "1–2 times",
+            "kn": "1–2 times",
+            "bn": "1–2 times",
+            "gu": "1–2 times"
+          }
+        },
+        {
+          "id": "3_5",
+          "label": {
+            "en": "3–5 times",
+            "hi": "3–5 बार",
+            "mr": "3–5 वेळा",
+            "te": "3–5 times",
+            "ta": "3–5 times",
+            "kn": "3–5 times",
+            "bn": "3–5 times",
+            "gu": "3–5 times"
+          }
+        },
+        {
+          "id": "more_5",
+          "label": {
+            "en": "More than 5 times",
+            "hi": "5 बार से अधिक",
+            "mr": "5 पेक्षा जास्त वेळा",
+            "te": "More than 5 times",
+            "ta": "More than 5 times",
+            "kn": "More than 5 times",
+            "bn": "More than 5 times",
+            "gu": "More than 5 times"
+          }
+        }
+      ],
+      "priority": "required"
+    },
+    {
+      "id": "vm_blood",
+      "type": "yes_no",
+      "required": true,
+      "question": {
+        "en": "Is there any blood in the vomit?",
+        "hi": "क्या उल्टी में खून है?",
+        "mr": "उलटीत रक्त आहे का?",
+        "te": "Is there any blood in the vomit?",
+        "ta": "Is there any blood in the vomit?",
+        "kn": "Is there any blood in the vomit?",
+        "bn": "Is there any blood in the vomit?",
+        "gu": "Is there any blood in the vomit?"
+      },
+      "priority": "required",
+      "branches": {
+        "yes": [
+          "vm_blood_amount"
+        ]
+      }
+    },
+    {
+      "id": "vm_blood_amount",
+      "type": "single_choice",
+      "required": false,
+      "priority": "relevant",
+      "question": {
+        "en": "How much blood have you noticed?",
+        "hi": "आपने कितनी मात्रा में खून देखा है?",
+        "mr": "तुम्हाला किती प्रमाणात रक्त दिसले आहे?",
+        "te": "How much blood have you noticed?",
+        "ta": "How much blood have you noticed?",
+        "kn": "How much blood have you noticed?",
+        "bn": "How much blood have you noticed?",
+        "gu": "How much blood have you noticed?"
+      },
+      "options": [
+        {
+          "id": "streaks",
+          "label": {
+            "en": "A few streaks",
+            "hi": "कुछ धारियां",
+            "mr": "काही रेषा",
+            "te": "A few streaks",
+            "ta": "A few streaks",
+            "kn": "A few streaks",
+            "bn": "A few streaks",
+            "gu": "A few streaks"
+          }
+        },
+        {
+          "id": "significant",
+          "label": {
+            "en": "A significant amount",
+            "hi": "काफी मात्रा",
+            "mr": "बरेच प्रमाण",
+            "te": "A significant amount",
+            "ta": "A significant amount",
+            "kn": "A significant amount",
+            "bn": "A significant amount",
+            "gu": "A significant amount"
+          }
+        }
+      ]
+    },
+    {
+      "id": "vm_dehydration",
+      "type": "multi_choice",
+      "required": false,
+      "question": {
+        "en": "Are you noticing any of these?",
+        "hi": "क्या आपको इनमें से कुछ महसूस हो रहा है?",
+        "mr": "तुम्हाला यापैकी काही जाणवत आहे का?",
+        "te": "Are you noticing any of these?",
+        "ta": "Are you noticing any of these?",
+        "kn": "Are you noticing any of these?",
+        "bn": "Are you noticing any of these?",
+        "gu": "Are you noticing any of these?"
+      },
+      "options": [
+        {
+          "id": "dry_mouth",
+          "label": {
+            "en": "Dry mouth / excessive thirst",
+            "hi": "मुंह सूखना / अत्यधिक प्यास",
+            "mr": "तोंड कोरडे पडणे / जास्त तहान",
+            "te": "Dry mouth / excessive thirst",
+            "ta": "Dry mouth / excessive thirst",
+            "kn": "Dry mouth / excessive thirst",
+            "bn": "Dry mouth / excessive thirst",
+            "gu": "Dry mouth / excessive thirst"
+          }
+        },
+        {
+          "id": "low_urine",
+          "label": {
+            "en": "Reduced urination",
+            "hi": "पेशाब कम आना",
+            "mr": "लघवी कमी होणे",
+            "te": "Reduced urination",
+            "ta": "Reduced urination",
+            "kn": "Reduced urination",
+            "bn": "Reduced urination",
+            "gu": "Reduced urination"
+          }
+        },
+        {
+          "id": "dizziness",
+          "label": {
+            "en": "Dizziness on standing",
+            "hi": "खड़े होने पर चक्कर आना",
+            "mr": "उभे राहताना चक्कर येणे",
+            "te": "Dizziness on standing",
+            "ta": "Dizziness on standing",
+            "kn": "Dizziness on standing",
+            "bn": "Dizziness on standing",
+            "gu": "Dizziness on standing"
+          }
+        },
+        {
+          "id": "none",
+          "label": {
+            "en": "None of these",
+            "hi": "इनमें से कोई नहीं",
+            "mr": "यापैकी काहीही नाही",
+            "te": "వీటిలో ఏదీ లేదు",
+            "ta": "இவற்றில் எதுவுமில்லை",
+            "kn": "ಇವುಗಳಲ್ಲಿ ಯಾವುದೂ ಇಲ್ಲ",
+            "bn": "এর কোনোটিই নয়",
+            "gu": "આમાંથી કંઈ નહીં"
+          },
+          "exclusive": true
+        }
+      ],
+      "priority": "relevant"
+    },
+    {
+      "id": "vm_abdominal_pain",
+      "type": "yes_no",
+      "required": false,
+      "question": {
+        "en": "Do you also have abdominal pain?",
+        "hi": "क्या आपको पेट दर्द भी है?",
+        "mr": "तुम्हाला पोटदुखी देखील आहे का?",
+        "te": "Do you also have abdominal pain?",
+        "ta": "Do you also have abdominal pain?",
+        "kn": "Do you also have abdominal pain?",
+        "bn": "Do you also have abdominal pain?",
+        "gu": "Do you also have abdominal pain?"
+      },
+      "priority": "relevant"
+    }
+  ]
+}

@@ -1,0 +1,224 @@
+{
+  "id": "cough",
+  "name": {
+    "en": "Cough",
+    "hi": "खांसी",
+    "mr": "खोकला",
+    "te": "దగ్గు",
+    "ta": "இருமல்",
+    "kn": "ಕೆಮ್ಮು",
+    "bn": "কাশি",
+    "gu": "ઉધરસ"
+  },
+  "icon": "😷",
+  "aliases": [
+    "cough",
+    "coughing",
+    "khansi",
+    "khansi hai",
+    "खांसी",
+    "खाँसी",
+    "खोकला"
+  ],
+  "commonQuestions": [
+    "common_onset",
+    "common_severity",
+    "common_progression",
+    "common_history",
+    "common_medicines",
+    "common_allergy"
+  ],
+  "questions": [
+    {
+      "id": "cg_type",
+      "type": "single_choice",
+      "required": true,
+      "priority": "required",
+      "question": {
+        "en": "What type of cough is it?",
+        "hi": "यह किस प्रकार की खांसी है?",
+        "mr": "हा कोणत्या प्रकारचा खोकला आहे?",
+        "te": "What type of cough is it?",
+        "ta": "What type of cough is it?",
+        "kn": "What type of cough is it?",
+        "bn": "What type of cough is it?",
+        "gu": "What type of cough is it?"
+      },
+      "options": [
+        {
+          "id": "dry",
+          "label": {
+            "en": "Dry cough",
+            "hi": "सूखी खांसी",
+            "mr": "कोरडा खोकला",
+            "te": "Dry cough",
+            "ta": "Dry cough",
+            "kn": "Dry cough",
+            "bn": "Dry cough",
+            "gu": "Dry cough"
+          }
+        },
+        {
+          "id": "productive",
+          "label": {
+            "en": "With phlegm / mucus",
+            "hi": "बलगम के साथ",
+            "mr": "कफासह",
+            "te": "With phlegm / mucus",
+            "ta": "With phlegm / mucus",
+            "kn": "With phlegm / mucus",
+            "bn": "With phlegm / mucus",
+            "gu": "With phlegm / mucus"
+          }
+        },
+        {
+          "id": "blood",
+          "label": {
+            "en": "With blood",
+            "hi": "खून के साथ",
+            "mr": "रक्तासह",
+            "te": "With blood",
+            "ta": "With blood",
+            "kn": "With blood",
+            "bn": "With blood",
+            "gu": "With blood"
+          }
+        }
+      ],
+      "branches": {
+        "blood": [
+          "cg_blood_amount"
+        ]
+      }
+    },
+    {
+      "id": "cg_blood_amount",
+      "type": "single_choice",
+      "required": true,
+      "priority": "relevant",
+      "question": {
+        "en": "How much blood have you noticed?",
+        "hi": "आपने कितनी मात्रा में खून देखा है?",
+        "mr": "तुम्हाला किती प्रमाणात रक्त दिसले आहे?",
+        "te": "How much blood have you noticed?",
+        "ta": "How much blood have you noticed?",
+        "kn": "How much blood have you noticed?",
+        "bn": "How much blood have you noticed?",
+        "gu": "How much blood have you noticed?"
+      },
+      "options": [
+        {
+          "id": "streaks",
+          "label": {
+            "en": "A few streaks",
+            "hi": "कुछ धारियां",
+            "mr": "काही रेषा",
+            "te": "A few streaks",
+            "ta": "A few streaks",
+            "kn": "A few streaks",
+            "bn": "A few streaks",
+            "gu": "A few streaks"
+          }
+        },
+        {
+          "id": "significant",
+          "label": {
+            "en": "A significant amount",
+            "hi": "काफी मात्रा",
+            "mr": "बरेच प्रमाण",
+            "te": "A significant amount",
+            "ta": "A significant amount",
+            "kn": "A significant amount",
+            "bn": "A significant amount",
+            "gu": "A significant amount"
+          }
+        }
+      ]
+    },
+    {
+      "id": "cg_breathlessness",
+      "type": "yes_no",
+      "required": true,
+      "priority": "required",
+      "question": {
+        "en": "Are you having difficulty breathing?",
+        "hi": "क्या आपको सांस लेने में परेशानी हो रही है?",
+        "mr": "तुम्हाला श्वास घेण्यास त्रास होत आहे का?",
+        "te": "మీకు శ్వాస తీసుకోవడంలో ఇబ్బందిగా ఉందా?",
+        "ta": "உங்களுக்கு சுவாசிக்க சிரமமாக உள்ளதா?",
+        "kn": "ನಿಮಗೆ ಉಸಿರಾಟಕ್ಕೆ ತೊಂದರೆಯಾಗುತ್ತಿದೆಯೇ?",
+        "bn": "আপনার শ্বাস নিতে কি কষ্ট হচ্ছে?",
+        "gu": "તમને શ્વાસ લેવામાં તકલીફ થાય છે?"
+      },
+      "branches": {
+        "yes": [
+          "cg_wheeze"
+        ]
+      }
+    },
+    {
+      "id": "cg_wheeze",
+      "type": "yes_no",
+      "required": false,
+      "priority": "relevant",
+      "question": {
+        "en": "Do you hear a whistling/wheezing sound while breathing?",
+        "hi": "क्या सांस लेते समय सीटी जैसी आवाज़ आती है?",
+        "mr": "श्वास घेताना शिट्टीसारखा आवाज येतो का?",
+        "te": "Do you hear a whistling/wheezing sound while breathing?",
+        "ta": "Do you hear a whistling/wheezing sound while breathing?",
+        "kn": "Do you hear a whistling/wheezing sound while breathing?",
+        "bn": "Do you hear a whistling/wheezing sound while breathing?",
+        "gu": "Do you hear a whistling/wheezing sound while breathing?"
+      }
+    },
+    {
+      "id": "cg_chest_pain",
+      "type": "yes_no",
+      "required": false,
+      "priority": "relevant",
+      "question": {
+        "en": "Do you also have chest pain when coughing?",
+        "hi": "क्या खांसते समय आपको सीने में दर्द भी होता है?",
+        "mr": "खोकताना तुम्हाला छातीत दुखणे देखील होते का?",
+        "te": "Do you also have chest pain when coughing?",
+        "ta": "Do you also have chest pain when coughing?",
+        "kn": "Do you also have chest pain when coughing?",
+        "bn": "Do you also have chest pain when coughing?",
+        "gu": "Do you also have chest pain when coughing?"
+      }
+    },
+    {
+      "id": "cg_night",
+      "type": "yes_no",
+      "required": false,
+      "priority": "optional",
+      "question": {
+        "en": "Is the cough worse at night or while lying down?",
+        "hi": "क्या रात में या लेटने पर खांसी बढ़ जाती है?",
+        "mr": "रात्री किंवा झोपल्यावर खोकला वाढतो का?",
+        "te": "Is the cough worse at night or while lying down?",
+        "ta": "Is the cough worse at night or while lying down?",
+        "kn": "Is the cough worse at night or while lying down?",
+        "bn": "Is the cough worse at night or while lying down?",
+        "gu": "Is the cough worse at night or while lying down?"
+      }
+    },
+    {
+      "id": "cg_fever",
+      "type": "yes_no",
+      "required": false,
+      "priority": "relevant",
+      "question": {
+        "en": "Do you also have fever?",
+        "hi": "क्या आपको बुखार भी है?",
+        "mr": "तुम्हाला ताप देखील आहे का?",
+        "te": "మీకు జ్వరం కూడా ఉందా?",
+        "ta": "உங்களுக்கு காய்ச்சலும் உள்ளதா?",
+        "kn": "ನಿಮಗೆ ಜ್ವರ ಕೂಡ ಇದೆಯೇ?",
+        "bn": "আপনার কি জ্বরও আছে?",
+        "gu": "તમને તાવ પણ છે?"
+      }
+    }
+  ]
+}

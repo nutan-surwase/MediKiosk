@@ -1,0 +1,356 @@
+{
+  "id": "chest_pain",
+  "name": {
+    "en": "Chest Pain",
+    "hi": "सीने में दर्द",
+    "mr": "छातीत दुखणे",
+    "te": "ఛాతి నొప్పి",
+    "ta": "மார்பு வலி",
+    "kn": "ಎದೆನೋವು",
+    "bn": "বুকে ব্যথা",
+    "gu": "છાતીમાં દુખાવો"
+  },
+  "icon": "🫀",
+  "aliases": [
+    "chest pain",
+    "pain in chest",
+    "chest discomfort",
+    "chest ache",
+    "tightness in chest",
+    "seene mein dard",
+    "chest me dard",
+    "सीने में दर्द",
+    "छाती में दर्द",
+    "छातीत दुखणे",
+    "छातीत वेदना"
+  ],
+  "commonQuestions": [
+    "common_onset",
+    "common_severity",
+    "common_character",
+    "common_previous_episodes",
+    "common_history",
+    "common_medicines",
+    "common_allergy"
+  ],
+  "questions": [
+    {
+      "id": "cp_location",
+      "type": "single_choice",
+      "required": true,
+      "priority": "required",
+      "question": {
+        "en": "Where exactly is the pain?",
+        "hi": "दर्द ठीक कहाँ है?",
+        "mr": "दुखणे नेमके कुठे आहे?",
+        "te": "Where exactly is the pain?",
+        "ta": "Where exactly is the pain?",
+        "kn": "Where exactly is the pain?",
+        "bn": "Where exactly is the pain?",
+        "gu": "Where exactly is the pain?"
+      },
+      "options": [
+        {
+          "id": "center",
+          "label": {
+            "en": "Center of chest",
+            "hi": "छाती के बीच में",
+            "mr": "छातीच्या मध्यभागी",
+            "te": "ఛాతి మధ్య భాగం",
+            "ta": "மார்பின் நடுப்பகுதி",
+            "kn": "ಎದೆಯ ಮಧ್ಯಭಾಗ",
+            "bn": "বুকের মাঝখানে",
+            "gu": "છાતીના મધ્યમાં"
+          }
+        },
+        {
+          "id": "left",
+          "label": {
+            "en": "Left side",
+            "hi": "बाईं ओर",
+            "mr": "डाव्या बाजूला",
+            "te": "ఎడమ వైపు",
+            "ta": "இடது பக்கம்",
+            "kn": "ಎಡಭಾಗ",
+            "bn": "বাম দিকে",
+            "gu": "ડાબી બાજુ"
+          }
+        },
+        {
+          "id": "right",
+          "label": {
+            "en": "Right side",
+            "hi": "दाईं ओर",
+            "mr": "उजव्या बाजूला",
+            "te": "కుడి వైపు",
+            "ta": "வலது பக்கம்",
+            "kn": "ಬಲಭಾಗ",
+            "bn": "ডান দিকে",
+            "gu": "જમણી બાજુ"
+          }
+        },
+        {
+          "id": "whole",
+          "label": {
+            "en": "Whole chest",
+            "hi": "पूरी छाती",
+            "mr": "संपूर्ण छाती",
+            "te": "మొత్తం ఛాతి",
+            "ta": "முழு மார்பு",
+            "kn": "ಸಂಪೂರ್ಣ ಎದೆ",
+            "bn": "পুরো বুক",
+            "gu": "આખી છાતી"
+          }
+        }
+      ]
+    },
+    {
+      "id": "cp_radiation",
+      "type": "yes_no",
+      "required": true,
+      "priority": "required",
+      "question": {
+        "en": "Does the pain spread to your arm, jaw or back?",
+        "hi": "क्या दर्द आपकी बांह, जबड़े या पीठ तक फैलता है?",
+        "mr": "दुखणे तुमच्या हातात, जबड्यात किंवा पाठीत पसरते का?",
+        "te": "Does the pain spread to your arm, jaw or back?",
+        "ta": "Does the pain spread to your arm, jaw or back?",
+        "kn": "Does the pain spread to your arm, jaw or back?",
+        "bn": "Does the pain spread to your arm, jaw or back?",
+        "gu": "Does the pain spread to your arm, jaw or back?"
+      },
+      "branches": {
+        "yes": [
+          "cp_radiation_site"
+        ]
+      }
+    },
+    {
+      "id": "cp_radiation_site",
+      "type": "multi_choice",
+      "required": true,
+      "priority": "relevant",
+      "question": {
+        "en": "Where does it spread to?",
+        "hi": "यह कहाँ तक फैलता है?",
+        "mr": "ते कुठपर्यंत पसरते?",
+        "te": "Where does it spread to?",
+        "ta": "Where does it spread to?",
+        "kn": "Where does it spread to?",
+        "bn": "Where does it spread to?",
+        "gu": "Where does it spread to?"
+      },
+      "options": [
+        {
+          "id": "left_arm",
+          "label": {
+            "en": "Left arm",
+            "hi": "बायीं बांह",
+            "mr": "डावा हात",
+            "te": "ఎడమ చేయి",
+            "ta": "இடது கை",
+            "kn": "ಎಡ ಕೈ",
+            "bn": "বাম হাত",
+            "gu": "ડાબો હાથ"
+          }
+        },
+        {
+          "id": "jaw",
+          "label": {
+            "en": "Jaw / neck",
+            "hi": "जबड़ा / गर्दन",
+            "mr": "जबडा / मान",
+            "te": "దవడ / మెడ",
+            "ta": "தாடை / கழுத்து",
+            "kn": "ದವಡೆ / ಕುತ್ತಿಗೆ",
+            "bn": "চোয়াল / ঘাড়",
+            "gu": "જડબું / ગળું"
+          }
+        },
+        {
+          "id": "back",
+          "label": {
+            "en": "Back",
+            "hi": "पीठ",
+            "mr": "पाठ",
+            "te": "వెన్ను",
+            "ta": "முதுகு",
+            "kn": "ಬೆನ್ನು",
+            "bn": "পিঠ",
+            "gu": "પીઠ"
+          }
+        },
+        {
+          "id": "both_arms",
+          "label": {
+            "en": "Both arms",
+            "hi": "दोनों बांहें",
+            "mr": "दोन्ही हात",
+            "te": "రెండు చేతులు",
+            "ta": "இரு கைகளும்",
+            "kn": "ಎರಡೂ ಕೈಗಳು",
+            "bn": "দুই হাত",
+            "gu": "બંને હાથ"
+          }
+        }
+      ]
+    },
+    {
+      "id": "cp_breathlessness",
+      "type": "yes_no",
+      "required": true,
+      "priority": "required",
+      "question": {
+        "en": "Are you having difficulty breathing?",
+        "hi": "क्या आपको सांस लेने में परेशानी हो रही है?",
+        "mr": "तुम्हाला श्वास घेण्यास त्रास होत आहे का?",
+        "te": "మీకు శ్వాస తీసుకోవడంలో ఇబ్బందిగా ఉందా?",
+        "ta": "உங்களுக்கு சுவாசிக்க சிரமமாக உள்ளதா?",
+        "kn": "ನಿಮಗೆ ಉಸಿರಾಟಕ್ಕೆ ತೊಂದರೆಯಾಗುತ್ತಿದೆಯೇ?",
+        "bn": "আপনার শ্বাস নিতে কি কষ্ট হচ্ছে?",
+        "gu": "તમને શ્વાસ લેવામાં તકલીફ થાય છે?"
+      },
+      "branches": {
+        "yes": [
+          "cp_breathlessness_severity"
+        ]
+      }
+    },
+    {
+      "id": "cp_breathlessness_severity",
+      "type": "single_choice",
+      "required": true,
+      "priority": "relevant",
+      "question": {
+        "en": "How would you describe the breathing difficulty?",
+        "hi": "आप सांस लेने की कठिनाई का वर्णन कैसे करेंगे?",
+        "mr": "श्वास घेण्याच्या त्रासाचे वर्णन कसे कराल?",
+        "te": "How would you describe the breathing difficulty?",
+        "ta": "How would you describe the breathing difficulty?",
+        "kn": "How would you describe the breathing difficulty?",
+        "bn": "How would you describe the breathing difficulty?",
+        "gu": "How would you describe the breathing difficulty?"
+      },
+      "options": [
+        {
+          "id": "mild_exertion",
+          "label": {
+            "en": "Mild, only on exertion",
+            "hi": "हल्का, केवल परिश्रम पर",
+            "mr": "सौम्य, फक्त श्रम करताना",
+            "te": "Mild, only on exertion",
+            "ta": "Mild, only on exertion",
+            "kn": "Mild, only on exertion",
+            "bn": "Mild, only on exertion",
+            "gu": "Mild, only on exertion"
+          }
+        },
+        {
+          "id": "at_rest",
+          "label": {
+            "en": "Present even at rest",
+            "hi": "आराम में भी मौजूद",
+            "mr": "विश्रांतीतही जाणवते",
+            "te": "Present even at rest",
+            "ta": "Present even at rest",
+            "kn": "Present even at rest",
+            "bn": "Present even at rest",
+            "gu": "Present even at rest"
+          }
+        }
+      ]
+    },
+    {
+      "id": "cp_sweating",
+      "type": "yes_no",
+      "required": true,
+      "priority": "required",
+      "question": {
+        "en": "Are you sweating excessively or feeling dizzy?",
+        "hi": "क्या आपको अत्यधिक पसीना आ रहा है या चक्कर आ रहा है?",
+        "mr": "तुम्हाला जास्त घाम येत आहे किंवा चक्कर येत आहे का?",
+        "te": "Are you sweating excessively or feeling dizzy?",
+        "ta": "Are you sweating excessively or feeling dizzy?",
+        "kn": "Are you sweating excessively or feeling dizzy?",
+        "bn": "Are you sweating excessively or feeling dizzy?",
+        "gu": "Are you sweating excessively or feeling dizzy?"
+      }
+    },
+    {
+      "id": "cp_nausea",
+      "type": "yes_no",
+      "required": false,
+      "priority": "relevant",
+      "question": {
+        "en": "Do you feel nauseated along with the chest pain?",
+        "hi": "क्या सीने में दर्द के साथ आपको मतली महसूस होती है?",
+        "mr": "छातीत दुखण्यासोबत तुम्हाला मळमळ जाणवते का?",
+        "te": "Do you feel nauseated along with the chest pain?",
+        "ta": "Do you feel nauseated along with the chest pain?",
+        "kn": "Do you feel nauseated along with the chest pain?",
+        "bn": "Do you feel nauseated along with the chest pain?",
+        "gu": "Do you feel nauseated along with the chest pain?"
+      }
+    },
+    {
+      "id": "cp_palpitations",
+      "type": "yes_no",
+      "required": false,
+      "priority": "relevant",
+      "question": {
+        "en": "Do you feel your heart racing or skipping beats?",
+        "hi": "क्या आपको दिल की धड़कन तेज़ या अनियमित महसूस होती है?",
+        "mr": "तुमचे हृदय जलद धडधडत आहे किंवा अनियमित वाटत आहे का?",
+        "te": "Do you feel your heart racing or skipping beats?",
+        "ta": "Do you feel your heart racing or skipping beats?",
+        "kn": "Do you feel your heart racing or skipping beats?",
+        "bn": "Do you feel your heart racing or skipping beats?",
+        "gu": "Do you feel your heart racing or skipping beats?"
+      }
+    },
+    {
+      "id": "cp_trigger",
+      "type": "single_choice",
+      "required": false,
+      "priority": "optional",
+      "question": {
+        "en": "Did the pain start during exertion or at rest?",
+        "hi": "क्या दर्द परिश्रम के दौरान शुरू हुआ या आराम के समय?",
+        "mr": "दुखणे श्रम करताना सुरू झाले की विश्रांतीत?",
+        "te": "Did the pain start during exertion or at rest?",
+        "ta": "Did the pain start during exertion or at rest?",
+        "kn": "Did the pain start during exertion or at rest?",
+        "bn": "Did the pain start during exertion or at rest?",
+        "gu": "Did the pain start during exertion or at rest?"
+      },
+      "options": [
+        {
+          "id": "exertion",
+          "label": {
+            "en": "During physical activity",
+            "hi": "शारीरिक गतिविधि के दौरान",
+            "mr": "शारीरिक हालचालीदरम्यान",
+            "te": "శారీరక కార్యకలాపాల సమయంలో",
+            "ta": "உடல் செயல்பாட்டின் போது",
+            "kn": "ದೈಹಿಕ ಚಟುವಟಿಕೆಯ ಸಮಯದಲ್ಲಿ",
+            "bn": "শারীরিক ক্রিয়াকলাপের সময়",
+            "gu": "શારીરિક પ્રવૃત્તિ દરમિયાન"
+          }
+        },
+        {
+          "id": "rest_trigger",
+          "label": {
+            "en": "At rest",
+            "hi": "आराम के समय",
+            "mr": "विश्रांतीत",
+            "te": "విశ్రాంతిలో",
+            "ta": "ஓய்வில்",
+            "kn": "ವಿಶ್ರಾಂತಿಯಲ್ಲಿ",
+            "bn": "বিশ্রামে",
+            "gu": "આરામમાં"
+          }
+        }
+      ]
+    }
+  ]
+}

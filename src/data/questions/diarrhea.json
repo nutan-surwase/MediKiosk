@@ -1,0 +1,202 @@
+{
+  "id": "diarrhea",
+  "name": {
+    "en": "Diarrhea / Loose Motions",
+    "hi": "दस्त",
+    "mr": "जुलाब",
+    "te": "Diarrhea / Loose Motions",
+    "ta": "Diarrhea / Loose Motions",
+    "kn": "Diarrhea / Loose Motions",
+    "bn": "Diarrhea / Loose Motions",
+    "gu": "Diarrhea / Loose Motions"
+  },
+  "icon": "💧",
+  "aliases": [
+    "diarrhea",
+    "loose motion",
+    "loose motions",
+    "dast",
+    "dast lag rahe hai",
+    "दस्त",
+    "पतले दस्त",
+    "जुलाब",
+    "पातळ संडास"
+  ],
+  "commonQuestions": [
+    "common_onset",
+    "common_severity",
+    "common_history",
+    "common_medicines",
+    "common_allergy"
+  ],
+  "questions": [
+    {
+      "id": "dr_frequency",
+      "type": "single_choice",
+      "required": true,
+      "question": {
+        "en": "How many episodes in the last 24 hours?",
+        "hi": "पिछले 24 घंटों में कितनी बार हुआ?",
+        "mr": "गेल्या 24 तासांत किती वेळा झाले?",
+        "te": "How many episodes in the last 24 hours?",
+        "ta": "How many episodes in the last 24 hours?",
+        "kn": "How many episodes in the last 24 hours?",
+        "bn": "How many episodes in the last 24 hours?",
+        "gu": "How many episodes in the last 24 hours?"
+      },
+      "options": [
+        {
+          "id": "1_3",
+          "label": {
+            "en": "1–3 times",
+            "hi": "1–3 बार",
+            "mr": "1–3 वेळा",
+            "te": "1–3 times",
+            "ta": "1–3 times",
+            "kn": "1–3 times",
+            "bn": "1–3 times",
+            "gu": "1–3 times"
+          }
+        },
+        {
+          "id": "4_6",
+          "label": {
+            "en": "4–6 times",
+            "hi": "4–6 बार",
+            "mr": "4–6 वेळा",
+            "te": "4–6 times",
+            "ta": "4–6 times",
+            "kn": "4–6 times",
+            "bn": "4–6 times",
+            "gu": "4–6 times"
+          }
+        },
+        {
+          "id": "more_6",
+          "label": {
+            "en": "More than 6 times",
+            "hi": "6 बार से अधिक",
+            "mr": "6 पेक्षा जास्त वेळा",
+            "te": "More than 6 times",
+            "ta": "More than 6 times",
+            "kn": "More than 6 times",
+            "bn": "More than 6 times",
+            "gu": "More than 6 times"
+          }
+        }
+      ],
+      "priority": "required"
+    },
+    {
+      "id": "dr_blood",
+      "type": "yes_no",
+      "required": true,
+      "question": {
+        "en": "Is there blood or mucus in the stool?",
+        "hi": "क्या मल में खून या बलगम है?",
+        "mr": "मलामध्ये रक्त किंवा चिकट पदार्थ आहे का?",
+        "te": "Is there blood or mucus in the stool?",
+        "ta": "Is there blood or mucus in the stool?",
+        "kn": "Is there blood or mucus in the stool?",
+        "bn": "Is there blood or mucus in the stool?",
+        "gu": "Is there blood or mucus in the stool?"
+      },
+      "priority": "required",
+      "branches": {
+        "yes": [
+          "dr_severity_check"
+        ]
+      }
+    },
+    {
+      "id": "dr_severity_check",
+      "type": "yes_no",
+      "required": false,
+      "priority": "relevant",
+      "question": {
+        "en": "Are you also feeling very weak, dizzy, or unable to keep fluids down?",
+        "hi": "क्या आपको बहुत कमजोरी, चक्कर या तरल पदार्थ न रुकने की समस्या भी है?",
+        "mr": "तुम्हाला खूप अशक्तपणा, चक्कर किंवा द्रव पदार्थ न टिकण्याची समस्या आहे का?",
+        "te": "Are you also feeling very weak, dizzy, or unable to keep fluids down?",
+        "ta": "Are you also feeling very weak, dizzy, or unable to keep fluids down?",
+        "kn": "Are you also feeling very weak, dizzy, or unable to keep fluids down?",
+        "bn": "Are you also feeling very weak, dizzy, or unable to keep fluids down?",
+        "gu": "Are you also feeling very weak, dizzy, or unable to keep fluids down?"
+      }
+    },
+    {
+      "id": "dr_fever",
+      "type": "yes_no",
+      "required": false,
+      "question": {
+        "en": "Do you also have fever?",
+        "hi": "क्या आपको बुखार भी है?",
+        "mr": "तुम्हाला ताप देखील आहे का?",
+        "te": "మీకు జ్వరం కూడా ఉందా?",
+        "ta": "உங்களுக்கு காய்ச்சலும் உள்ளதா?",
+        "kn": "ನಿಮಗೆ ಜ್ವರ ಕೂಡ ಇದೆಯೇ?",
+        "bn": "আপনার কি জ্বরও আছে?",
+        "gu": "તમને તાવ પણ છે?"
+      },
+      "priority": "relevant"
+    },
+    {
+      "id": "dr_dehydration",
+      "type": "multi_choice",
+      "required": false,
+      "question": {
+        "en": "Are you noticing any of these?",
+        "hi": "क्या आपको इनमें से कुछ महसूस हो रहा है?",
+        "mr": "तुम्हाला यापैकी काही जाणवत आहे का?",
+        "te": "Are you noticing any of these?",
+        "ta": "Are you noticing any of these?",
+        "kn": "Are you noticing any of these?",
+        "bn": "Are you noticing any of these?",
+        "gu": "Are you noticing any of these?"
+      },
+      "options": [
+        {
+          "id": "dry_mouth",
+          "label": {
+            "en": "Dry mouth / excessive thirst",
+            "hi": "मुंह सूखना / अत्यधिक प्यास",
+            "mr": "तोंड कोरडे पडणे / जास्त तहान",
+            "te": "Dry mouth / excessive thirst",
+            "ta": "Dry mouth / excessive thirst",
+            "kn": "Dry mouth / excessive thirst",
+            "bn": "Dry mouth / excessive thirst",
+            "gu": "Dry mouth / excessive thirst"
+          }
+        },
+        {
+          "id": "low_urine",
+          "label": {
+            "en": "Reduced urination",
+            "hi": "पेशाब कम आना",
+            "mr": "लघवी कमी होणे",
+            "te": "Reduced urination",
+            "ta": "Reduced urination",
+            "kn": "Reduced urination",
+            "bn": "Reduced urination",
+            "gu": "Reduced urination"
+          }
+        },
+        {
+          "id": "none",
+          "label": {
+            "en": "None of these",
+            "hi": "इनमें से कोई नहीं",
+            "mr": "यापैकी काहीही नाही",
+            "te": "వీటిలో ఏదీ లేదు",
+            "ta": "இவற்றில் எதுவுமில்லை",
+            "kn": "ಇವುಗಳಲ್ಲಿ ಯಾವುದೂ ಇಲ್ಲ",
+            "bn": "এর কোনোটিই নয়",
+            "gu": "આમાંથી કંઈ નહીં"
+          },
+          "exclusive": true
+        }
+      ],
+      "priority": "relevant"
+    }
+  ]
+}

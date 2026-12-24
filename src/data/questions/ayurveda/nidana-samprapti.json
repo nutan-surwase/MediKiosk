@@ -1,0 +1,173 @@
+{
+  "id": "ayush_nidana_samprapti",
+  "name": {
+    "en": "Nidana-Samprapti (Cause & Progression Information)",
+    "hi": "निदान-संप्राप्ति जानकारी",
+    "mr": "निदान-संप्राप्ती माहिती",
+    "te": "Nidana-Samprapti (Cause & Progression Information)",
+    "ta": "Nidana-Samprapti (Cause & Progression Information)",
+    "kn": "Nidana-Samprapti (Cause & Progression Information)",
+    "bn": "Nidana-Samprapti (Cause & Progression Information)",
+    "gu": "Nidana-Samprapti (Cause & Progression Information)"
+  },
+  "icon": "🌿",
+  "questions": [
+    {
+      "id": "ns_suspected_trigger",
+      "type": "multi_choice",
+      "required": false,
+      "priority": "relevant",
+      "question": {
+        "en": "Do you associate this problem with any of the following (Nidana)?",
+        "hi": "क्या आप इस समस्या को इनमें से किसी से जोड़ते हैं (निदान)?",
+        "mr": "तुम्ही या समस्येला यापैकी कशाशी जोडता (निदान)?",
+        "te": "Do you associate this problem with any of the following (Nidana)?",
+        "ta": "Do you associate this problem with any of the following (Nidana)?",
+        "kn": "Do you associate this problem with any of the following (Nidana)?",
+        "bn": "Do you associate this problem with any of the following (Nidana)?",
+        "gu": "Do you associate this problem with any of the following (Nidana)?"
+      },
+      "options": [
+        {
+          "id": "trigger_diet",
+          "label": {
+            "en": "A dietary change",
+            "hi": "आहार में बदलाव",
+            "mr": "आहारातील बदल",
+            "te": "A dietary change",
+            "ta": "A dietary change",
+            "kn": "A dietary change",
+            "bn": "A dietary change",
+            "gu": "A dietary change"
+          }
+        },
+        {
+          "id": "trigger_season",
+          "label": {
+            "en": "Seasonal change (Ritu)",
+            "hi": "मौसमी बदलाव (ऋतु)",
+            "mr": "ऋतू बदल",
+            "te": "Seasonal change (Ritu)",
+            "ta": "Seasonal change (Ritu)",
+            "kn": "Seasonal change (Ritu)",
+            "bn": "Seasonal change (Ritu)",
+            "gu": "Seasonal change (Ritu)"
+          }
+        },
+        {
+          "id": "trigger_stress_ns",
+          "label": {
+            "en": "Mental stress or emotional upset",
+            "hi": "मानसिक तनाव या भावनात्मक परेशानी",
+            "mr": "मानसिक ताण किंवा भावनिक त्रास",
+            "te": "Mental stress or emotional upset",
+            "ta": "Mental stress or emotional upset",
+            "kn": "Mental stress or emotional upset",
+            "bn": "Mental stress or emotional upset",
+            "gu": "Mental stress or emotional upset"
+          }
+        },
+        {
+          "id": "trigger_sleep_ns",
+          "label": {
+            "en": "Disturbed sleep pattern",
+            "hi": "बाधित नींद पैटर्न",
+            "mr": "व्यत्यय असलेली झोप",
+            "te": "Disturbed sleep pattern",
+            "ta": "Disturbed sleep pattern",
+            "kn": "Disturbed sleep pattern",
+            "bn": "Disturbed sleep pattern",
+            "gu": "Disturbed sleep pattern"
+          }
+        },
+        {
+          "id": "trigger_unknown",
+          "label": {
+            "en": "Not sure / no clear trigger",
+            "hi": "पता नहीं / कोई स्पष्ट कारण नहीं",
+            "mr": "माहीत नाही / स्पष्ट कारण नाही",
+            "te": "Not sure / no clear trigger",
+            "ta": "Not sure / no clear trigger",
+            "kn": "Not sure / no clear trigger",
+            "bn": "Not sure / no clear trigger",
+            "gu": "Not sure / no clear trigger"
+          },
+          "exclusive": true
+        }
+      ]
+    },
+    {
+      "id": "ns_progression_pattern",
+      "type": "single_choice",
+      "required": false,
+      "priority": "relevant",
+      "question": {
+        "en": "How has this progressed since it began (Samprapti)?",
+        "hi": "यह शुरू होने के बाद से कैसे बढ़ा है (संप्राप्ति)?",
+        "mr": "हे सुरू झाल्यापासून कसे वाढले आहे (संप्राप्ती)?",
+        "te": "How has this progressed since it began (Samprapti)?",
+        "ta": "How has this progressed since it began (Samprapti)?",
+        "kn": "How has this progressed since it began (Samprapti)?",
+        "bn": "How has this progressed since it began (Samprapti)?",
+        "gu": "How has this progressed since it began (Samprapti)?"
+      },
+      "options": [
+        {
+          "id": "progression_gradual",
+          "label": {
+            "en": "Gradual, step-by-step worsening",
+            "hi": "धीरे-धीरे, क्रमिक रूप से बिगड़ना",
+            "mr": "हळूहळू, टप्प्याटप्प्याने वाढणे",
+            "te": "Gradual, step-by-step worsening",
+            "ta": "Gradual, step-by-step worsening",
+            "kn": "Gradual, step-by-step worsening",
+            "bn": "Gradual, step-by-step worsening",
+            "gu": "Gradual, step-by-step worsening"
+          }
+        },
+        {
+          "id": "progression_sudden",
+          "label": {
+            "en": "Sudden onset, then steady",
+            "hi": "अचानक शुरुआत, फिर स्थिर",
+            "mr": "अचानक सुरुवात, नंतर स्थिर",
+            "te": "Sudden onset, then steady",
+            "ta": "Sudden onset, then steady",
+            "kn": "Sudden onset, then steady",
+            "bn": "Sudden onset, then steady",
+            "gu": "Sudden onset, then steady"
+          }
+        },
+        {
+          "id": "progression_cyclical",
+          "label": {
+            "en": "Comes and goes in cycles",
+            "hi": "चक्रों में आता-जाता है",
+            "mr": "चक्रांमध्ये येते-जाते",
+            "te": "Comes and goes in cycles",
+            "ta": "Comes and goes in cycles",
+            "kn": "Comes and goes in cycles",
+            "bn": "Comes and goes in cycles",
+            "gu": "Comes and goes in cycles"
+          }
+        }
+      ]
+    },
+    {
+      "id": "ns_notes",
+      "type": "text",
+      "required": false,
+      "priority": "optional",
+      "question": {
+        "en": "Anything else about how this problem developed that you'd like recorded?",
+        "hi": "इस समस्या के विकसित होने के बारे में कुछ और जो आप दर्ज करवाना चाहेंगे?",
+        "mr": "ही समस्या कशी विकसित झाली याबद्दल आणखी काही नोंदवायचे आहे का?",
+        "te": "Anything else about how this problem developed that you'd like recorded?",
+        "ta": "Anything else about how this problem developed that you'd like recorded?",
+        "kn": "Anything else about how this problem developed that you'd like recorded?",
+        "bn": "Anything else about how this problem developed that you'd like recorded?",
+        "gu": "Anything else about how this problem developed that you'd like recorded?"
+      }
+    }
+  ]
+}

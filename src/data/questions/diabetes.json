@@ -1,0 +1,164 @@
+{
+  "id": "diabetes",
+  "name": {
+    "en": "Diabetes Follow-up",
+    "hi": "मधुमेह अनुवर्ती",
+    "mr": "मधुमेह पाठपुरावा",
+    "te": "Diabetes Follow-up",
+    "ta": "Diabetes Follow-up",
+    "kn": "Diabetes Follow-up",
+    "bn": "Diabetes Follow-up",
+    "gu": "Diabetes Follow-up"
+  },
+  "icon": "🩸",
+  "aliases": [
+    "diabetes",
+    "sugar problem",
+    "high sugar",
+    "madhumeh",
+    "मधुमेह",
+    "शुगर की समस्या",
+    "मधुमेह",
+    "साखरेचा त्रास"
+  ],
+  "commonQuestions": [
+    "common_onset",
+    "common_history",
+    "common_medicines",
+    "common_allergy"
+  ],
+  "questions": [
+    {
+      "id": "db_known",
+      "type": "yes_no",
+      "required": true,
+      "question": {
+        "en": "Have you been previously diagnosed with diabetes?",
+        "hi": "क्या आपको पहले मधुमेह का निदान हुआ है?",
+        "mr": "तुम्हाला यापूर्वी मधुमेहाचे निदान झाले आहे का?",
+        "te": "మీకు ఇంతకు ముందు మధుమేహం ఉన్నట్లు నిర్ధారించారా?",
+        "ta": "உங்களுக்கு முன்பு நீரிழிவு நோய் இருப்பதாக கண்டறியப்பட்டதா?",
+        "kn": "ನಿಮಗೆ ಹಿಂದೆ ಮಧುಮೇಹವಿದೆ ಎಂದು ಪತ್ತೆಯಾಗಿದೆಯೇ?",
+        "bn": "আপনার কি আগে ডায়াবেটিস ধরা পড়েছে?",
+        "gu": "શું તમને અગાઉ ડાયાબિટીસ હોવાનું નિદાન થયું છે?"
+      },
+      "priority": "required"
+    },
+    {
+      "id": "db_symptoms",
+      "type": "multi_choice",
+      "required": true,
+      "question": {
+        "en": "Are you experiencing any of these?",
+        "hi": "क्या आपको इनमें से कुछ हो रहा है?",
+        "mr": "तुम्हाला यापैकी काही होत आहे का?",
+        "te": "Are you experiencing any of these?",
+        "ta": "Are you experiencing any of these?",
+        "kn": "Are you experiencing any of these?",
+        "bn": "Are you experiencing any of these?",
+        "gu": "Are you experiencing any of these?"
+      },
+      "options": [
+        {
+          "id": "excess_thirst",
+          "label": {
+            "en": "Excessive thirst",
+            "hi": "अत्यधिक प्यास",
+            "mr": "जास्त तहान",
+            "te": "Excessive thirst",
+            "ta": "Excessive thirst",
+            "kn": "Excessive thirst",
+            "bn": "Excessive thirst",
+            "gu": "Excessive thirst"
+          }
+        },
+        {
+          "id": "frequent_urination",
+          "label": {
+            "en": "Frequent urination",
+            "hi": "बार-बार पेशाब",
+            "mr": "वारंवार लघवी",
+            "te": "Frequent urination",
+            "ta": "Frequent urination",
+            "kn": "Frequent urination",
+            "bn": "Frequent urination",
+            "gu": "Frequent urination"
+          }
+        },
+        {
+          "id": "fatigue",
+          "label": {
+            "en": "Unusual tiredness",
+            "hi": "असामान्य थकान",
+            "mr": "असामान्य थकवा",
+            "te": "Unusual tiredness",
+            "ta": "Unusual tiredness",
+            "kn": "Unusual tiredness",
+            "bn": "Unusual tiredness",
+            "gu": "Unusual tiredness"
+          }
+        },
+        {
+          "id": "wound_healing",
+          "label": {
+            "en": "Slow-healing wounds",
+            "hi": "घाव धीरे भरना",
+            "mr": "जखम हळू भरणे",
+            "te": "Slow-healing wounds",
+            "ta": "Slow-healing wounds",
+            "kn": "Slow-healing wounds",
+            "bn": "Slow-healing wounds",
+            "gu": "Slow-healing wounds"
+          }
+        },
+        {
+          "id": "none",
+          "label": {
+            "en": "None of these",
+            "hi": "इनमें से कोई नहीं",
+            "mr": "यापैकी काहीही नाही",
+            "te": "వీటిలో ఏదీ లేదు",
+            "ta": "இவற்றில் எதுவுமில்லை",
+            "kn": "ಇವುಗಳಲ್ಲಿ ಯಾವುದೂ ಇಲ್ಲ",
+            "bn": "এর কোনোটিই নয়",
+            "gu": "આમાંથી કંઈ નહીં"
+          },
+          "exclusive": true
+        }
+      ],
+      "priority": "required"
+    },
+    {
+      "id": "db_last_reading",
+      "type": "text",
+      "required": false,
+      "question": {
+        "en": "If known, what was your last blood sugar reading and when?",
+        "hi": "यदि ज्ञात हो, तो आपकी अंतिम रक्त शर्करा रीडिंग क्या थी और कब?",
+        "mr": "माहीत असल्यास, तुमचे शेवटचे रक्तातील साखरेचे प्रमाण किती होते आणि केव्हा?",
+        "te": "If known, what was your last blood sugar reading and when?",
+        "ta": "If known, what was your last blood sugar reading and when?",
+        "kn": "If known, what was your last blood sugar reading and when?",
+        "bn": "If known, what was your last blood sugar reading and when?",
+        "gu": "If known, what was your last blood sugar reading and when?"
+      },
+      "priority": "relevant"
+    },
+    {
+      "id": "db_foot_numbness",
+      "type": "yes_no",
+      "required": false,
+      "question": {
+        "en": "Do you have numbness or tingling in your feet?",
+        "hi": "क्या आपके पैरों में सुन्नपन या झुनझुनी है?",
+        "mr": "तुमच्या पायात बधीरपणा किंवा मुंग्या येतात का?",
+        "te": "Do you have numbness or tingling in your feet?",
+        "ta": "Do you have numbness or tingling in your feet?",
+        "kn": "Do you have numbness or tingling in your feet?",
+        "bn": "Do you have numbness or tingling in your feet?",
+        "gu": "Do you have numbness or tingling in your feet?"
+      },
+      "priority": "relevant"
+    }
+  ]
+}

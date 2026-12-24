@@ -1,0 +1,232 @@
+{
+  "id": "abdominal_pain",
+  "name": {
+    "en": "Abdominal / Stomach Pain",
+    "hi": "पेट दर्द",
+    "mr": "पोटदुखी",
+    "te": "Abdominal / Stomach Pain",
+    "ta": "Abdominal / Stomach Pain",
+    "kn": "Abdominal / Stomach Pain",
+    "bn": "Abdominal / Stomach Pain",
+    "gu": "Abdominal / Stomach Pain"
+  },
+  "icon": "🤢",
+  "aliases": [
+    "stomach pain",
+    "abdominal pain",
+    "belly pain",
+    "pet dard",
+    "pet mein dard",
+    "पेट दर्द",
+    "पेट में दर्द",
+    "पोटदुखी",
+    "पोटात दुखणे"
+  ],
+  "commonQuestions": [
+    "common_onset",
+    "common_severity",
+    "common_character",
+    "common_aggravating",
+    "common_history",
+    "common_medicines",
+    "common_allergy"
+  ],
+  "questions": [
+    {
+      "id": "ap_location",
+      "type": "body_location",
+      "required": true,
+      "question": {
+        "en": "Where is the pain in your abdomen?",
+        "hi": "पेट में दर्द कहाँ है?",
+        "mr": "पोटात दुखणे कुठे आहे?",
+        "te": "Where is the pain in your abdomen?",
+        "ta": "Where is the pain in your abdomen?",
+        "kn": "Where is the pain in your abdomen?",
+        "bn": "Where is the pain in your abdomen?",
+        "gu": "Where is the pain in your abdomen?"
+      },
+      "options": [
+        {
+          "id": "upper",
+          "label": {
+            "en": "Upper abdomen",
+            "hi": "पेट के ऊपरी हिस्से में",
+            "mr": "पोटाच्या वरच्या भागात",
+            "te": "Upper abdomen",
+            "ta": "Upper abdomen",
+            "kn": "Upper abdomen",
+            "bn": "Upper abdomen",
+            "gu": "Upper abdomen"
+          }
+        },
+        {
+          "id": "lower_right",
+          "label": {
+            "en": "Lower right side",
+            "hi": "निचले दाहिने हिस्से में",
+            "mr": "खालच्या उजव्या बाजूला",
+            "te": "Lower right side",
+            "ta": "Lower right side",
+            "kn": "Lower right side",
+            "bn": "Lower right side",
+            "gu": "Lower right side"
+          }
+        },
+        {
+          "id": "lower_left",
+          "label": {
+            "en": "Lower left side",
+            "hi": "निचले बाएं हिस्से में",
+            "mr": "खालच्या डाव्या बाजूला",
+            "te": "Lower left side",
+            "ta": "Lower left side",
+            "kn": "Lower left side",
+            "bn": "Lower left side",
+            "gu": "Lower left side"
+          }
+        },
+        {
+          "id": "all_over",
+          "label": {
+            "en": "All over the abdomen",
+            "hi": "पूरे पेट में",
+            "mr": "संपूर्ण पोटात",
+            "te": "All over the abdomen",
+            "ta": "All over the abdomen",
+            "kn": "All over the abdomen",
+            "bn": "All over the abdomen",
+            "gu": "All over the abdomen"
+          }
+        }
+      ],
+      "priority": "required"
+    },
+    {
+      "id": "ap_guarding",
+      "type": "yes_no",
+      "required": true,
+      "priority": "required",
+      "question": {
+        "en": "Is your abdomen rigid/hard, or painful even to light touch?",
+        "hi": "क्या आपका पेट सख्त है, या हल्के स्पर्श से भी दर्द होता है?",
+        "mr": "तुमचे पोट कडक आहे का, किंवा हलक्या स्पर्शानेही दुखते का?",
+        "te": "Is your abdomen rigid/hard, or painful even to light touch?",
+        "ta": "Is your abdomen rigid/hard, or painful even to light touch?",
+        "kn": "Is your abdomen rigid/hard, or painful even to light touch?",
+        "bn": "Is your abdomen rigid/hard, or painful even to light touch?",
+        "gu": "Is your abdomen rigid/hard, or painful even to light touch?"
+      }
+    },
+    {
+      "id": "ap_vomiting",
+      "type": "yes_no",
+      "required": true,
+      "question": {
+        "en": "Are you vomiting?",
+        "hi": "क्या आपको उल्टी हो रही है?",
+        "mr": "तुम्हाला उलटी होत आहे का?",
+        "te": "Are you vomiting?",
+        "ta": "Are you vomiting?",
+        "kn": "Are you vomiting?",
+        "bn": "Are you vomiting?",
+        "gu": "Are you vomiting?"
+      },
+      "priority": "required",
+      "branches": {
+        "yes": [
+          "ap_vomit_blood"
+        ]
+      }
+    },
+    {
+      "id": "ap_vomit_blood",
+      "type": "yes_no",
+      "required": false,
+      "priority": "relevant",
+      "question": {
+        "en": "Is there any blood in the vomit?",
+        "hi": "क्या उल्टी में खून है?",
+        "mr": "उलटीत रक्त आहे का?",
+        "te": "Is there any blood in the vomit?",
+        "ta": "Is there any blood in the vomit?",
+        "kn": "Is there any blood in the vomit?",
+        "bn": "Is there any blood in the vomit?",
+        "gu": "Is there any blood in the vomit?"
+      }
+    },
+    {
+      "id": "ap_fever",
+      "type": "yes_no",
+      "required": false,
+      "question": {
+        "en": "Do you also have fever?",
+        "hi": "क्या आपको बुखार भी है?",
+        "mr": "तुम्हाला ताप देखील आहे का?",
+        "te": "మీకు జ్వరం కూడా ఉందా?",
+        "ta": "உங்களுக்கு காய்ச்சலும் உள்ளதா?",
+        "kn": "ನಿಮಗೆ ಜ್ವರ ಕೂಡ ಇದೆಯೇ?",
+        "bn": "আপনার কি জ্বরও আছে?",
+        "gu": "તમને તાવ પણ છે?"
+      },
+      "priority": "relevant"
+    },
+    {
+      "id": "ap_bowel",
+      "type": "single_choice",
+      "required": false,
+      "question": {
+        "en": "How are your bowel movements?",
+        "hi": "आपकी मल त्याग की स्थिति कैसी है?",
+        "mr": "तुमची मलविसर्जनाची स्थिती कशी आहे?",
+        "te": "How are your bowel movements?",
+        "ta": "How are your bowel movements?",
+        "kn": "How are your bowel movements?",
+        "bn": "How are your bowel movements?",
+        "gu": "How are your bowel movements?"
+      },
+      "options": [
+        {
+          "id": "normal",
+          "label": {
+            "en": "Normal",
+            "hi": "सामान्य",
+            "mr": "सामान्य",
+            "te": "సాధారణం",
+            "ta": "இயல்பு",
+            "kn": "ಸಾಮಾನ್ಯ",
+            "bn": "স্বাভাবিক",
+            "gu": "સામાન્ય"
+          }
+        },
+        {
+          "id": "loose",
+          "label": {
+            "en": "Loose / watery",
+            "hi": "ढीला / पानी जैसा",
+            "mr": "पातळ / पाण्यासारखे",
+            "te": "Loose / watery",
+            "ta": "Loose / watery",
+            "kn": "Loose / watery",
+            "bn": "Loose / watery",
+            "gu": "Loose / watery"
+          }
+        },
+        {
+          "id": "constipated",
+          "label": {
+            "en": "Constipated",
+            "hi": "कब्ज",
+            "mr": "बद्धकोष्ठता",
+            "te": "Constipated",
+            "ta": "Constipated",
+            "kn": "Constipated",
+            "bn": "Constipated",
+            "gu": "Constipated"
+          }
+        }
+      ],
+      "priority": "relevant"
+    }
+  ]
+}

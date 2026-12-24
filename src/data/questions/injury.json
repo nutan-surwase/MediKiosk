@@ -1,0 +1,251 @@
+{
+  "id": "injury",
+  "name": {
+    "en": "Injury",
+    "hi": "चोट",
+    "mr": "दुखापत",
+    "te": "Injury",
+    "ta": "Injury",
+    "kn": "Injury",
+    "bn": "Injury",
+    "gu": "Injury"
+  },
+  "icon": "🩹",
+  "aliases": [
+    "injury",
+    "accident",
+    "fall",
+    "wound",
+    "cut",
+    "chot",
+    "चोट",
+    "दुर्घटना",
+    "घाव",
+    "दुखापत",
+    "जखम"
+  ],
+  "commonQuestions": [
+    "common_onset",
+    "common_severity",
+    "common_history",
+    "common_medicines",
+    "common_allergy"
+  ],
+  "questions": [
+    {
+      "id": "in_type",
+      "type": "single_choice",
+      "required": true,
+      "question": {
+        "en": "What kind of injury is it?",
+        "hi": "यह किस प्रकार की चोट है?",
+        "mr": "ही कोणत्या प्रकारची दुखापत आहे?",
+        "te": "What kind of injury is it?",
+        "ta": "What kind of injury is it?",
+        "kn": "What kind of injury is it?",
+        "bn": "What kind of injury is it?",
+        "gu": "What kind of injury is it?"
+      },
+      "options": [
+        {
+          "id": "cut",
+          "label": {
+            "en": "Cut / laceration",
+            "hi": "कट / घाव",
+            "mr": "कापणे / जखम",
+            "te": "Cut / laceration",
+            "ta": "Cut / laceration",
+            "kn": "Cut / laceration",
+            "bn": "Cut / laceration",
+            "gu": "Cut / laceration"
+          }
+        },
+        {
+          "id": "fracture_suspected",
+          "label": {
+            "en": "Suspected fracture",
+            "hi": "फ्रैक्चर की आशंका",
+            "mr": "फ्रॅक्चरची शक्यता",
+            "te": "Suspected fracture",
+            "ta": "Suspected fracture",
+            "kn": "Suspected fracture",
+            "bn": "Suspected fracture",
+            "gu": "Suspected fracture"
+          }
+        },
+        {
+          "id": "sprain",
+          "label": {
+            "en": "Sprain / twist",
+            "hi": "मोच",
+            "mr": "मुरगळणे",
+            "te": "Sprain / twist",
+            "ta": "Sprain / twist",
+            "kn": "Sprain / twist",
+            "bn": "Sprain / twist",
+            "gu": "Sprain / twist"
+          }
+        },
+        {
+          "id": "burn",
+          "label": {
+            "en": "Burn",
+            "hi": "जलना",
+            "mr": "भाजणे",
+            "te": "Burn",
+            "ta": "Burn",
+            "kn": "Burn",
+            "bn": "Burn",
+            "gu": "Burn"
+          }
+        }
+      ],
+      "priority": "required"
+    },
+    {
+      "id": "in_bleeding",
+      "type": "yes_no",
+      "required": true,
+      "question": {
+        "en": "Is there active bleeding right now?",
+        "hi": "क्या अभी खून बह रहा है?",
+        "mr": "सध्या रक्तस्त्राव होत आहे का?",
+        "te": "ఇప్పుడు చురుకైన రక్తస్రావం ఉందా?",
+        "ta": "இப்போது செயலில் இரத்தப்போக்கு உள்ளதா?",
+        "kn": "ಈಗ ಸಕ್ರಿಯ ರಕ್ತಸ್ರಾವವಿದೆಯೇ?",
+        "bn": "এখন কি সক্রিয় রক্তপাত হচ্ছে?",
+        "gu": "હમણાં સક્રિય રક્તસ્રાવ છે?"
+      },
+      "priority": "required",
+      "branches": {
+        "yes": [
+          "in_bleeding_control"
+        ]
+      }
+    },
+    {
+      "id": "in_bleeding_control",
+      "type": "yes_no",
+      "required": false,
+      "priority": "relevant",
+      "question": {
+        "en": "Is the bleeding controlled with direct pressure/bandage?",
+        "hi": "क्या सीधे दबाव/पट्टी से खून बहना नियंत्रित है?",
+        "mr": "थेट दाब/पट्टीने रक्तस्त्राव नियंत्रित आहे का?",
+        "te": "Is the bleeding controlled with direct pressure/bandage?",
+        "ta": "Is the bleeding controlled with direct pressure/bandage?",
+        "kn": "Is the bleeding controlled with direct pressure/bandage?",
+        "bn": "Is the bleeding controlled with direct pressure/bandage?",
+        "gu": "Is the bleeding controlled with direct pressure/bandage?"
+      }
+    },
+    {
+      "id": "in_loss_of_function",
+      "type": "yes_no",
+      "required": false,
+      "question": {
+        "en": "Can you move the injured area normally?",
+        "hi": "क्या आप घायल हिस्से को सामान्य रूप से हिला सकते हैं?",
+        "mr": "तुम्ही दुखापत झालेला भाग सामान्यपणे हलवू शकता का?",
+        "te": "Can you move the injured area normally?",
+        "ta": "Can you move the injured area normally?",
+        "kn": "Can you move the injured area normally?",
+        "bn": "Can you move the injured area normally?",
+        "gu": "Can you move the injured area normally?"
+      },
+      "priority": "relevant"
+    },
+    {
+      "id": "in_head_injury",
+      "type": "yes_no",
+      "required": false,
+      "question": {
+        "en": "Did the injury involve a hit to the head?",
+        "hi": "क्या चोट में सिर पर चोट लगी है?",
+        "mr": "दुखापतीत डोक्याला मार लागला आहे का?",
+        "te": "Did the injury involve a hit to the head?",
+        "ta": "Did the injury involve a hit to the head?",
+        "kn": "Did the injury involve a hit to the head?",
+        "bn": "Did the injury involve a hit to the head?",
+        "gu": "Did the injury involve a hit to the head?"
+      },
+      "priority": "relevant",
+      "branches": {
+        "yes": [
+          "in_head_symptoms"
+        ]
+      }
+    },
+    {
+      "id": "in_head_symptoms",
+      "type": "multi_choice",
+      "required": false,
+      "priority": "relevant",
+      "question": {
+        "en": "Since the head injury, have you noticed any of these?",
+        "hi": "सिर की चोट के बाद, क्या आपने इनमें से कुछ देखा है?",
+        "mr": "डोक्याच्या दुखापतीनंतर, तुम्हाला यापैकी काही जाणवले आहे का?",
+        "te": "Since the head injury, have you noticed any of these?",
+        "ta": "Since the head injury, have you noticed any of these?",
+        "kn": "Since the head injury, have you noticed any of these?",
+        "bn": "Since the head injury, have you noticed any of these?",
+        "gu": "Since the head injury, have you noticed any of these?"
+      },
+      "options": [
+        {
+          "id": "vomiting_head",
+          "label": {
+            "en": "Vomiting",
+            "hi": "उल्टी",
+            "mr": "उलटी",
+            "te": "వాంతులు",
+            "ta": "வாந்தி",
+            "kn": "ವಾಂತಿ",
+            "bn": "বমি",
+            "gu": "ઉલટી"
+          }
+        },
+        {
+          "id": "confusion_head",
+          "label": {
+            "en": "Confusion or drowsiness",
+            "hi": "भ्रम या नींद जैसी स्थिति",
+            "mr": "गोंधळ किंवा जास्त झोप",
+            "te": "Confusion or drowsiness",
+            "ta": "Confusion or drowsiness",
+            "kn": "Confusion or drowsiness",
+            "bn": "Confusion or drowsiness",
+            "gu": "Confusion or drowsiness"
+          }
+        },
+        {
+          "id": "loss_consciousness",
+          "label": {
+            "en": "Brief loss of consciousness",
+            "hi": "थोड़ी देर के लिए बेहोशी",
+            "mr": "थोड्या वेळासाठी बेशुद्धी",
+            "te": "Brief loss of consciousness",
+            "ta": "Brief loss of consciousness",
+            "kn": "Brief loss of consciousness",
+            "bn": "Brief loss of consciousness",
+            "gu": "Brief loss of consciousness"
+          }
+        },
+        {
+          "id": "none_head",
+          "label": {
+            "en": "None of these",
+            "hi": "इनमें से कोई नहीं",
+            "mr": "यापैकी काहीही नाही",
+            "te": "వీటిలో ఏదీ లేదు",
+            "ta": "இவற்றில் எதுவுமில்லை",
+            "kn": "ಇವುಗಳಲ್ಲಿ ಯಾವುದೂ ಇಲ್ಲ",
+            "bn": "এর কোনোটিই নয়",
+            "gu": "આમાંથી કંઈ નહીં"
+          },
+          "exclusive": true
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,175 @@
+/* ===== Medikiosk design tokens ===== */
+:root{
+  /* Final MediKiosk visual refresh: calm clinical blue, white and cool grey. */
+  --pine-900:#12385F;
+  --pine-800:#174D7A;
+  --pine-700:#21679A;
+  --pine-600:#347FB2;
+  --paper:#F4F7FB;
+  --paper-dim:#EAF1F8;
+  --paper-card:#FFFFFF;
+  --ink:#172B42;
+  --ink-soft:#526579;
+  --ink-faint:#74869A;
+  --line:#D7E1EB;
+  --line-strong:#B9C9D8;
+  --terracotta:#1766A3;
+  --terracotta-dark:#104E80;
+  --terracotta-tint:#E5F1FA;
+  --vermillion:#9A302A;
+  --vermillion-tint:#FCE9E7;
+  --amber:#96600E;
+  --amber-tint:#FFF3D9;
+  --marigold:#C18B24;
+  --marigold-tint:#FFF6E4;
+  --sage:#2F6F4E;
+  --sage-tint:#E8F4EC;
+
+  --font-dv: "Noto Sans Devanagari", "Inter", sans-serif;
+  --font-ui: "Inter", "Noto Sans Devanagari", sans-serif;
+  --font-serif-dv: "Noto Serif Devanagari", "Fraunces", serif;
+
+  --radius-s:6px;
+  --radius-m:10px;
+  --radius-l:16px;
+  --shadow-card: 0 1px 3px rgba(18,56,95,0.05), 0 8px 24px -12px rgba(18,56,95,0.18);
+  --shadow-pop: 0 14px 42px -14px rgba(18,56,95,0.28);
+  --maxw: 1180px;
+}
+
+*,*::before,*::after{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  background:var(--paper);
+  color:var(--ink);
+  font-family:var(--font-ui);
+  -webkit-font-smoothing:antialiased;
+  line-height:1.5;
+}
+h1,h2,h3,h4{font-family:var(--font-dv); margin:0; color:var(--pine-900); font-weight:700; letter-spacing:-0.01em}
+p{margin:0}
+button{font-family:inherit; cursor:pointer}
+a{color:inherit}
+img{max-width:100%; display:block}
+:focus-visible{outline:2.5px solid var(--terracotta); outline-offset:2px}
+::selection{background:var(--terracotta-tint); color:var(--terracotta-dark)}
+
+.container{max-width:var(--maxw); margin:0 auto; padding:0 28px}
+@media (max-width:640px){ .container{padding:0 18px} }
+
+.tricolour-bar{height:3px;width:100%;background:#143b68;}
+.govt-strip{background:#f4f6f4; border-bottom:1px solid var(--line); color:var(--ink-soft); font-size:12px; padding:7px 0;}
+
+/* Buttons */
+.btn{
+  display:inline-flex; align-items:center; justify-content:center; gap:8px;
+  padding:12px 22px; border-radius:var(--radius-m); font-weight:600; font-size:15px;
+  border:1.5px solid transparent; transition:transform .12s ease, box-shadow .12s ease, background .15s ease;
+  white-space:nowrap;
+}
+.btn:active{transform:translateY(1px)}
+.btn-primary{background:var(--terracotta); color:#fff}
+.btn-primary:hover{background:var(--terracotta-dark)}
+.btn-outline{background:transparent; border-color:var(--pine-800); color:var(--pine-800)}
+.btn-outline:hover{background:var(--pine-800); color:#fff}
+.btn-ghost{background:transparent; color:var(--pine-800); padding:10px 14px}
+.btn-ghost:hover{background:var(--paper-dim)}
+.btn-sm{padding:8px 14px; font-size:13.5px; border-radius:var(--radius-s)}
+.btn-block{width:100%}
+.btn:disabled{opacity:.45; cursor:not-allowed}
+
+/* Cards / panels */
+.panel{
+  background:var(--paper-card); border:1px solid var(--line); border-radius:var(--radius-l);
+}
+.panel-header{
+  display:flex; align-items:center; justify-content:space-between; gap:12px;
+  padding:18px 22px; border-bottom:1px solid var(--line);
+}
+
+/* Pills / badges */
+.pill{
+  display:inline-flex; align-items:center; gap:6px; padding:4px 11px; border-radius:100px;
+  font-size:12.5px; font-weight:600; border:1px solid transparent;
+}
+.pill-high{background:var(--vermillion-tint); color:var(--vermillion); border-color:#E7BEB6}
+.pill-mid{background:var(--amber-tint); color:var(--amber); border-color:#EAD1A0}
+.pill-low{background:var(--sage-tint); color:var(--sage); border-color:#C4D9C7}
+.pill-neutral{background:var(--paper-dim); color:var(--ink-soft); border-color:var(--line)}
+.pill-marigold{background:var(--marigold-tint); color:#8C6A14; border-color:#EAD59B}
+
+.dot{width:7px; height:7px; border-radius:50%; display:inline-block}
+.dot-high{background:var(--vermillion)}
+.dot-mid{background:var(--amber)}
+.dot-low{background:var(--sage)}
+
+hr.rule{border:none; border-top:1px solid var(--line); margin:0}
+
+/* Section rhythm */
+.section{padding:88px 0}
+.section-tight{padding:56px 0}
+@media (max-width:780px){ .section{padding:56px 0} .section-tight{padding:40px 0} }
+
+.eyebrow-line{
+  display:flex; align-items:center; gap:10px; color:var(--terracotta); font-weight:700;
+  font-size:13px; margin-bottom:14px;
+}
+.eyebrow-line::before{content:""; width:22px; height:2px; background:var(--terracotta); display:block}
+
+.scroll-fade{animation:fadeUp .5s ease both}
+@keyframes fadeUp{ from{opacity:0; transform:translateY(10px)} to{opacity:1; transform:translateY(0)} }
+@media (prefers-reduced-motion: reduce){ .scroll-fade{animation:none} }
+
+/* Utility */
+.stack{display:flex; flex-direction:column}
+.row{display:flex; align-items:center}
+.grow{flex:1}
+.muted{color:var(--ink-soft)}
+.faint{color:var(--ink-faint)}
+
+
+/* Government/public-hospital visual system: clean, restrained, accessible. */
+:root{--gov-navy:#12385f;--gov-blue:#165d9c;--gov-blue-2:#eaf2f9;--gov-green:#2f6f4e;--gov-saffron:#b56b18;--gov-border:#d2dbe5;--gov-text:#172b42;--gov-muted:#5d6d7e;--gov-bg:#f5f7fa;--gov-white:#fff;--focus:#0b68a8}
+html{background:var(--gov-bg)} body{margin:0;background:var(--gov-bg);color:var(--gov-text);font-family:system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;font-size:15px;line-height:1.5}button,input,select,textarea{font:inherit}button{border-radius:5px}a{color:var(--gov-blue)}:focus-visible{outline:3px solid #7bc0eb;outline-offset:2px}
+.btn{border-radius:5px;min-height:42px}.btn-primary{background:var(--gov-blue);border-color:var(--gov-blue)}.btn-primary:hover{background:#0f4e85}.btn-outline{border-color:#9eb2c6;background:#fff;color:var(--gov-navy)}
+.card,.panel,.mobile-card,.review-modal,.modal,.analytics-block,.ayush-card,.role-card,.user-type-card,.entry-form,.terminal-questions,.terminal-landing{border-radius:7px!important;box-shadow:0 2px 8px rgba(21,48,78,.05)!important;border-color:var(--gov-border)!important}
+input,select,textarea{border-color:#aebdcb!important;border-radius:5px!important;background:#fff}.muted,.muted-line{color:var(--gov-muted)}
+.status-badge,.badge,.priority-badge{border-radius:4px!important}.priority-high{color:#8d1f16;background:#fff0ee}.priority-medium{color:#7a4a00;background:#fff8e7}.priority-normal{color:#1d6040;background:#edf7f1}
+/* Kiosk touch targets */.terminal button,.terminal input,.terminal select,.terminal .option-card{min-height:52px}.terminal{background:#f3f6f9!important}.terminal-header{background:var(--gov-navy)!important}.terminal-footer{background:#fff!important;border-top:1px solid var(--gov-border)!important}
+/* Formal admin/doctor surfaces */.hospital,.doctor-portal,.analytics,.integration,.mobile-portal{background:#f5f7fa!important}.hospital-header,.doctor-header,.integration-header,.mobile-header{background:var(--gov-navy)!important;color:#fff!important}.metric{border-radius:6px!important;border:1px solid var(--gov-border)!important;background:#fff!important}.metric strong{color:var(--gov-navy)!important}.metric small{letter-spacing:.03em}.queue-scope-toggle,.tabs{background:#fff;border:1px solid var(--gov-border);border-radius:6px}.queue-scope-toggle button.active,.tabs button.active{background:var(--gov-blue-2);color:var(--gov-navy)}
+/* Public-service landing */.role-landing{background:#f4f7fb!important;background-image:none!important;color:var(--gov-text)!important}.landing-logo{border-radius:6px!important;background:var(--gov-navy)!important;box-shadow:none!important}.landing-brand h1,.role-intro h2{color:var(--gov-navy)!important}.role-card:hover,.user-type-card:hover{transform:none!important;box-shadow:0 4px 12px rgba(22,56,95,.08)!important}
+/* AYUSH */.ayush{background:#f6f6f1!important}.ayush-header{background:#2d604b!important}.ayush-card{border-radius:6px!important}.ayush-footer{background:#fff!important}.ayush-card h2{color:#2d604b}
+@media(max-width:900px){.hospital-wrap,.mobile-wrap,.ayush-wrap{padding-left:16px!important;padding-right:16px!important}.metric-grid{grid-template-columns:repeat(2,minmax(0,1fr))!important}}
+@media(max-width:620px){body{font-size:16px}.metric-grid{grid-template-columns:1fr!important}.btn{min-height:46px}.terminal button,.terminal input,.terminal select{min-height:56px}.role-card,.user-type-card{border-radius:6px!important}.landing-header{padding-bottom:16px!important}}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation-duration:.001ms!important;animation-iteration-count:1!important;transition-duration:.001ms!important;scroll-behavior:auto!important}}
+
+
+/* Final visual polish — consistent spacing, focus, and responsive surfaces. */
+:root{color-scheme:light;--gov-bg:#F4F7FB;--gov-white:#FFFFFF;--gov-border:#D7E1EB;--gov-navy:#12385F;--gov-blue:#1766A3;--gov-blue-2:#EAF2F9}
+body{background:#F4F7FB;color:#172B42}
+.site-header{background:rgba(255,255,255,.96);backdrop-filter:blur(10px);border-bottom:1px solid #D7E1EB}
+.panel,.card,.metric,.analytics-block,.mobile-card,.review-modal,.modal{box-shadow:0 8px 24px rgba(18,56,95,.06)!important}
+button,.btn,.opt-chip,.lang-tile{transition:background-color .16s ease,border-color .16s ease,box-shadow .16s ease,transform .16s ease}
+button:focus-visible,a:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible{outline:3px solid #79B9E5;outline-offset:3px}
+@media(max-width:640px){.container{padding-left:16px;padding-right:16px}.section{padding-top:44px;padding-bottom:44px}}
+.server-status{display:inline-flex;align-items:center;gap:6px;padding:5px 9px;border-radius:999px;font-size:12px;font-weight:700;border:1px solid currentColor}.server-status.is-online{color:#167447;background:#eaf7ef}.server-status.is-offline{color:#a13a32;background:#fff0ee}
+
+
+/* Accessible voice-assisted clinical questionnaire additions. */
+.qe-voice-panel{display:flex;flex-direction:column;gap:8px;margin:14px 0 16px;padding:12px;border:1px solid var(--gov-border,#d2dbe5);border-radius:7px;background:#f8fbfe}
+.qe-voice-actions{display:flex;flex-wrap:wrap;align-items:center;gap:8px}
+.qe-voice-status,.qe-transcript{margin:0;padding:8px 10px;border-radius:5px;background:#eaf2f9;color:#12385f;font-size:14px}
+.qe-transcript{background:#fff;border:1px solid #c9d8e6;overflow-wrap:anywhere}
+.qe-free-answer{display:flex;align-items:flex-end;flex-wrap:wrap;gap:10px;margin-top:16px;padding-top:12px;border-top:1px solid var(--gov-border,#d2dbe5)}
+.qe-free-answer .large-field{flex:1;min-width:220px}
+.qe-voice-highlight{animation:qeVoiceBlink .28s ease-in-out 2;border-color:#1766a3!important;background:#dceefa!important;box-shadow:0 0 0 3px rgba(23,102,163,.18)!important}
+@keyframes qeVoiceBlink{0%,100%{opacity:1;transform:scale(1)}50%{opacity:.48;transform:scale(1.025)}}
+@media(prefers-reduced-motion:reduce){.qe-voice-highlight{animation:none;outline:3px solid #1766a3}}
+
+/* Voice read-aloud: the option being spoken blinks; mic pulses while listening. */
+.qe-voice-speaking{animation:qeSpeakBlink .8s ease-in-out infinite;border-color:#d97706!important;background:#fff3d6!important;box-shadow:0 0 0 3px rgba(217,119,6,.28)!important}
+@keyframes qeSpeakBlink{0%,100%{opacity:1;transform:scale(1)}50%{opacity:.45;transform:scale(1.02)}}
+.qe-mic-listening{animation:qeMicPulse 1s ease-in-out infinite;background:#c0392b!important;border-color:#c0392b!important}
+@keyframes qeMicPulse{0%,100%{box-shadow:0 0 0 0 rgba(192,57,43,.5)}50%{box-shadow:0 0 0 8px rgba(192,57,43,0)}}
+@media(prefers-reduced-motion:reduce){.qe-voice-speaking{animation:none;outline:3px solid #d97706}.qe-mic-listening{animation:none}}

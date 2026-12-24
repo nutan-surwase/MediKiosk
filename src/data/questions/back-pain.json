@@ -1,0 +1,146 @@
+{
+  "id": "back_pain",
+  "name": {
+    "en": "Back Pain",
+    "hi": "पीठ दर्द",
+    "mr": "पाठदुखी",
+    "te": "వెన్నునొప్పి",
+    "ta": "முதுகுவலி",
+    "kn": "ಬೆನ್ನುನೋವು",
+    "bn": "পিঠে ব্যথা",
+    "gu": "પીઠનો દુખાવો"
+  },
+  "icon": "🦴",
+  "aliases": [
+    "back pain",
+    "backache",
+    "peeth dard",
+    "kamar dard",
+    "पीठ दर्द",
+    "कमर दर्द",
+    "पाठदुखी",
+    "कंबरदुखी"
+  ],
+  "commonQuestions": [
+    "common_onset",
+    "common_severity",
+    "common_history",
+    "common_medicines",
+    "common_allergy"
+  ],
+  "questions": [
+    {
+      "id": "bp_location",
+      "type": "single_choice",
+      "required": true,
+      "question": {
+        "en": "Where is the back pain?",
+        "hi": "पीठ दर्द कहाँ है?",
+        "mr": "पाठदुखी कुठे आहे?",
+        "te": "Where is the back pain?",
+        "ta": "Where is the back pain?",
+        "kn": "Where is the back pain?",
+        "bn": "Where is the back pain?",
+        "gu": "Where is the back pain?"
+      },
+      "options": [
+        {
+          "id": "upper",
+          "label": {
+            "en": "Upper back",
+            "hi": "पीठ के ऊपरी हिस्से में",
+            "mr": "पाठीच्या वरच्या भागात",
+            "te": "Upper back",
+            "ta": "Upper back",
+            "kn": "Upper back",
+            "bn": "Upper back",
+            "gu": "Upper back"
+          }
+        },
+        {
+          "id": "lower",
+          "label": {
+            "en": "Lower back",
+            "hi": "पीठ के निचले हिस्से में",
+            "mr": "पाठीच्या खालच्या भागात",
+            "te": "Lower back",
+            "ta": "Lower back",
+            "kn": "Lower back",
+            "bn": "Lower back",
+            "gu": "Lower back"
+          }
+        }
+      ],
+      "priority": "required"
+    },
+    {
+      "id": "bp_radiation",
+      "type": "yes_no",
+      "required": true,
+      "question": {
+        "en": "Does the pain travel down your leg?",
+        "hi": "क्या दर्द आपके पैर तक जाता है?",
+        "mr": "दुखणे तुमच्या पायापर्यंत जाते का?",
+        "te": "Does the pain travel down your leg?",
+        "ta": "Does the pain travel down your leg?",
+        "kn": "Does the pain travel down your leg?",
+        "bn": "Does the pain travel down your leg?",
+        "gu": "Does the pain travel down your leg?"
+      },
+      "priority": "required",
+      "branches": {
+        "yes": [
+          "bp_bladder_control"
+        ]
+      }
+    },
+    {
+      "id": "bp_bladder_control",
+      "type": "yes_no",
+      "required": false,
+      "priority": "relevant",
+      "question": {
+        "en": "Have you had any new difficulty controlling your bladder or bowels?",
+        "hi": "क्या आपको मूत्राशय या मल नियंत्रण में कोई नई कठिनाई हुई है?",
+        "mr": "मूत्राशय किंवा मलविसर्जन नियंत्रित करण्यात नवीन अडचण आली आहे का?",
+        "te": "Have you had any new difficulty controlling your bladder or bowels?",
+        "ta": "Have you had any new difficulty controlling your bladder or bowels?",
+        "kn": "Have you had any new difficulty controlling your bladder or bowels?",
+        "bn": "Have you had any new difficulty controlling your bladder or bowels?",
+        "gu": "Have you had any new difficulty controlling your bladder or bowels?"
+      }
+    },
+    {
+      "id": "bp_numbness",
+      "type": "yes_no",
+      "required": false,
+      "question": {
+        "en": "Do you have numbness, tingling, or weakness in your leg(s)?",
+        "hi": "क्या आपके पैर में सुन्नपन, झुनझुनी या कमजोरी है?",
+        "mr": "तुमच्या पायात बधीरपणा, मुंग्या येणे किंवा अशक्तपणा आहे का?",
+        "te": "మీ కాళ్లలో మొద్దుబారడం, చిమ్మటలు లేదా బలహీనత ఉందా?",
+        "ta": "உங்கள் கால்களில் உணர்வின்மை, முள் குத்துவது போல உணர்வு அல்லது பலவீனம் உள்ளதா?",
+        "kn": "ನಿಮ್ಮ ಕಾಲುಗಳಲ್ಲಿ ಸುಮ್ಮನಾಗುವುದು, ಚುರುಕು ಅಥವಾ ದುರ್ಬಲತೆ ಇದೆಯೇ?",
+        "bn": "আপনার পায়ে অসাড়তা, ঝিনঝিনি বা দুর্বলতা আছে কি?",
+        "gu": "તમારા પગમાં સુન્નપણું, ઝણઝણાટ અથવા નબળાઈ છે?"
+      },
+      "priority": "relevant"
+    },
+    {
+      "id": "bp_injury",
+      "type": "yes_no",
+      "required": false,
+      "question": {
+        "en": "Did the pain start after lifting something heavy or an injury?",
+        "hi": "क्या दर्द भारी वस्तु उठाने या चोट लगने के बाद शुरू हुआ?",
+        "mr": "जड वस्तू उचलल्यानंतर किंवा दुखापतीनंतर दुखणे सुरू झाले का?",
+        "te": "Did the pain start after lifting something heavy or an injury?",
+        "ta": "Did the pain start after lifting something heavy or an injury?",
+        "kn": "Did the pain start after lifting something heavy or an injury?",
+        "bn": "Did the pain start after lifting something heavy or an injury?",
+        "gu": "Did the pain start after lifting something heavy or an injury?"
+      },
+      "priority": "relevant"
+    }
+  ]
+}

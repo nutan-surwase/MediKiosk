@@ -1,0 +1,11 @@
+#medikiosk-google-translate-engine { position: fixed; width: 1px; height: 1px; overflow: hidden; left: -10000px; bottom: 0; }
+.goog-te-banner-frame.skiptranslate, .goog-te-gadget-icon { display: none !important; }
+.goog-te-gadget { font-size: 0 !important; }
+.goog-te-combo { position: fixed !important; left: -10000px !important; width: 1px !important; height: 1px !important; }
+body { top: 0 !important; }
+.mk-language-read-tools { position: fixed; z-index: 10000; right: 16px; bottom: 14px; display: flex; align-items: center; gap: 8px; padding: 9px 11px; border: 1px solid #d5e1eb; border-radius: 14px; background: rgba(255,255,255,.97); box-shadow: 0 6px 24px rgba(22,52,77,.16); font: 600 12px/1.3 Arial,sans-serif; color: #12344d; }
+.mk-language-read-tools select { min-width: 94px; border: 1px solid #c8d7e3; border-radius: 8px; padding: 8px; color: #12344d; background: #fff; font-weight: 600; }
+.mk-read-button { border: 0; border-radius: 8px; padding: 9px 11px; color: #fff; background: #123f5c; cursor: pointer; font-weight: 700; display: inline-flex; align-items: center; gap: 6px; }
+.mk-read-button.is-speaking { background: #9b3d35; }
+.mk-translation-status { position: absolute; right: 0; bottom: calc(100% + 5px); max-width: min(420px, calc(100vw - 24px)); padding: 5px 8px; border-radius: 6px; background: #fff; color: #486174; font-size: 10px; white-space: normal; box-shadow: 0 2px 8px rgba(0,0,0,.08); }
+@media (max-width: 560px) { .mk-language-read-tools { left: 8px; right: 8px; bottom: 8px; justify-content: center; flex-wrap: wrap; } .mk-language-select-label { display:none; } .mk-translation-status { display:none; } }

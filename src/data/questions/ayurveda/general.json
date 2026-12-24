@@ -1,0 +1,188 @@
+{
+  "id": "ayush_general",
+  "name": {
+    "en": "Ayurvedic General Complaint",
+    "hi": "आयुर्वेदिक सामान्य शिकायत",
+    "mr": "आयुर्वेदिक सामान्य तक्रार",
+    "te": "Ayurvedic General Complaint",
+    "ta": "Ayurvedic General Complaint",
+    "kn": "Ayurvedic General Complaint",
+    "bn": "Ayurvedic General Complaint",
+    "gu": "Ayurvedic General Complaint"
+  },
+  "icon": "🌿",
+  "aliases": [
+    "ayurveda",
+    "ayush",
+    "vaidya",
+    "ayurvedic consultation",
+    "आयुर्वेद",
+    "आयुष",
+    "वैद्य",
+    "आयुर्वेद",
+    "आयुष"
+  ],
+  "commonQuestions": [
+    "common_onset",
+    "common_severity",
+    "common_progression",
+    "common_history",
+    "common_medicines",
+    "common_allergy"
+  ],
+  "questions": [
+    {
+      "id": "ay_chief_complaint",
+      "type": "single_choice",
+      "required": true,
+      "priority": "required",
+      "question": {
+        "en": "What is your main health concern today?",
+        "hi": "आज आपकी मुख्य स्वास्थ्य चिंता क्या है?",
+        "mr": "आज तुमची मुख्य आरोग्य चिंता काय आहे?",
+        "te": "What is your main health concern today?",
+        "ta": "What is your main health concern today?",
+        "kn": "What is your main health concern today?",
+        "bn": "What is your main health concern today?",
+        "gu": "What is your main health concern today?"
+      },
+      "options": [
+        {
+          "id": "joint_stiffness",
+          "label": {
+            "en": "Joint / body stiffness (Sandhigata Vata)",
+            "hi": "जोड़ों/शरीर में जकड़न",
+            "mr": "सांधे/अंग जखडणे",
+            "te": "Joint / body stiffness (Sandhigata Vata)",
+            "ta": "Joint / body stiffness (Sandhigata Vata)",
+            "kn": "Joint / body stiffness (Sandhigata Vata)",
+            "bn": "Joint / body stiffness (Sandhigata Vata)",
+            "gu": "Joint / body stiffness (Sandhigata Vata)"
+          }
+        },
+        {
+          "id": "digestive",
+          "label": {
+            "en": "Digestive discomfort (Agnimandya/Amlapitta)",
+            "hi": "पाचन संबंधी असुविधा",
+            "mr": "पचनासंबंधी अस्वस्थता",
+            "te": "Digestive discomfort (Agnimandya/Amlapitta)",
+            "ta": "Digestive discomfort (Agnimandya/Amlapitta)",
+            "kn": "Digestive discomfort (Agnimandya/Amlapitta)",
+            "bn": "Digestive discomfort (Agnimandya/Amlapitta)",
+            "gu": "Digestive discomfort (Agnimandya/Amlapitta)"
+          }
+        },
+        {
+          "id": "sleep",
+          "label": {
+            "en": "Sleep disturbance (Nidranasha)",
+            "hi": "नींद में गड़बड़ी",
+            "mr": "झोपेत अडथळा",
+            "te": "Sleep disturbance (Nidranasha)",
+            "ta": "Sleep disturbance (Nidranasha)",
+            "kn": "Sleep disturbance (Nidranasha)",
+            "bn": "Sleep disturbance (Nidranasha)",
+            "gu": "Sleep disturbance (Nidranasha)"
+          }
+        },
+        {
+          "id": "skin_ayush",
+          "label": {
+            "en": "Skin / allergic complaint",
+            "hi": "त्वचा / एलर्जी की शिकायत",
+            "mr": "त्वचा / ॲलर्जीची तक्रार",
+            "te": "Skin / allergic complaint",
+            "ta": "Skin / allergic complaint",
+            "kn": "Skin / allergic complaint",
+            "bn": "Skin / allergic complaint",
+            "gu": "Skin / allergic complaint"
+          }
+        },
+        {
+          "id": "fatigue_ayush",
+          "label": {
+            "en": "General weakness / low energy (Dhatu Kshaya)",
+            "hi": "सामान्य कमजोरी / कम ऊर्जा",
+            "mr": "सामान्य अशक्तपणा / कमी ऊर्जा",
+            "te": "General weakness / low energy (Dhatu Kshaya)",
+            "ta": "General weakness / low energy (Dhatu Kshaya)",
+            "kn": "General weakness / low energy (Dhatu Kshaya)",
+            "bn": "General weakness / low energy (Dhatu Kshaya)",
+            "gu": "General weakness / low energy (Dhatu Kshaya)"
+          }
+        },
+        {
+          "id": "other_ayush",
+          "label": {
+            "en": "Other concern",
+            "hi": "अन्य चिंता",
+            "mr": "इतर चिंता",
+            "te": "ఇతర సమస్య",
+            "ta": "மற்ற பிரச்சனை",
+            "kn": "ಇತರೆ ಸಮಸ್ಯೆ",
+            "bn": "অন্যান্য সমস্যা",
+            "gu": "અન્ય સમસ્યા"
+          }
+        }
+      ]
+    },
+    {
+      "id": "ay_chronicity",
+      "type": "single_choice",
+      "required": true,
+      "priority": "required",
+      "question": {
+        "en": "How long has this been going on?",
+        "hi": "यह कब से हो रहा है?",
+        "mr": "हे किती काळापासून होत आहे?",
+        "te": "How long has this been going on?",
+        "ta": "How long has this been going on?",
+        "kn": "How long has this been going on?",
+        "bn": "How long has this been going on?",
+        "gu": "How long has this been going on?"
+      },
+      "options": [
+        {
+          "id": "acute",
+          "label": {
+            "en": "Acute (1–2 weeks)",
+            "hi": "तीव्र (1–2 सप्ताह)",
+            "mr": "तीव्र (1–2 आठवडे)",
+            "te": "Acute (1–2 weeks)",
+            "ta": "Acute (1–2 weeks)",
+            "kn": "Acute (1–2 weeks)",
+            "bn": "Acute (1–2 weeks)",
+            "gu": "Acute (1–2 weeks)"
+          }
+        },
+        {
+          "id": "subacute",
+          "label": {
+            "en": "Subacute (2–8 weeks)",
+            "hi": "उप-तीव्र (2–8 सप्ताह)",
+            "mr": "उप-तीव्र (2–8 आठवडे)",
+            "te": "Subacute (2–8 weeks)",
+            "ta": "Subacute (2–8 weeks)",
+            "kn": "Subacute (2–8 weeks)",
+            "bn": "Subacute (2–8 weeks)",
+            "gu": "Subacute (2–8 weeks)"
+          }
+        },
+        {
+          "id": "chronic",
+          "label": {
+            "en": "Chronic (1+ months)",
+            "hi": "पुराना (1+ महीने)",
+            "mr": "जुनाट (1+ महिने)",
+            "te": "Chronic (1+ months)",
+            "ta": "Chronic (1+ months)",
+            "kn": "Chronic (1+ months)",
+            "bn": "Chronic (1+ months)",
+            "gu": "Chronic (1+ months)"
+          }
+        }
+      ]
+    }
+  ]
+}

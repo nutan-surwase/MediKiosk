@@ -1,0 +1,308 @@
+{
+  "id": "fever",
+  "name": {
+    "en": "Fever",
+    "hi": "बुखार",
+    "mr": "ताप",
+    "te": "జ్వరం",
+    "ta": "காய்ச்சல்",
+    "kn": "ಜ್ವರ",
+    "bn": "জ্বর",
+    "gu": "તાવ"
+  },
+  "icon": "🌡️",
+  "aliases": [
+    "fever",
+    "high fever",
+    "temperature",
+    "feeling hot",
+    "chills",
+    "bukhar",
+    "bukhar hai",
+    "बुखार",
+    "ज्वर",
+    "ताप",
+    "तापाची तक्रार"
+  ],
+  "commonQuestions": [
+    "common_onset",
+    "common_severity",
+    "common_progression",
+    "common_history",
+    "common_medicines",
+    "common_allergy"
+  ],
+  "questions": [
+    {
+      "id": "fv_pattern",
+      "type": "single_choice",
+      "required": true,
+      "priority": "required",
+      "question": {
+        "en": "How does the fever behave?",
+        "hi": "बुखार कैसा है?",
+        "mr": "ताप कसा आहे?",
+        "te": "How does the fever behave?",
+        "ta": "How does the fever behave?",
+        "kn": "How does the fever behave?",
+        "bn": "How does the fever behave?",
+        "gu": "How does the fever behave?"
+      },
+      "options": [
+        {
+          "id": "continuous",
+          "label": {
+            "en": "Continuous, all day",
+            "hi": "लगातार, पूरे दिन",
+            "mr": "सतत, दिवसभर",
+            "te": "Continuous, all day",
+            "ta": "Continuous, all day",
+            "kn": "Continuous, all day",
+            "bn": "Continuous, all day",
+            "gu": "Continuous, all day"
+          }
+        },
+        {
+          "id": "comes_goes",
+          "label": {
+            "en": "Comes and goes",
+            "hi": "आता-जाता है",
+            "mr": "येतो-जातो",
+            "te": "Comes and goes",
+            "ta": "Comes and goes",
+            "kn": "Comes and goes",
+            "bn": "Comes and goes",
+            "gu": "Comes and goes"
+          }
+        },
+        {
+          "id": "night_only",
+          "label": {
+            "en": "Mainly at night",
+            "hi": "मुख्यतः रात में",
+            "mr": "मुख्यतः रात्री",
+            "te": "Mainly at night",
+            "ta": "Mainly at night",
+            "kn": "Mainly at night",
+            "bn": "Mainly at night",
+            "gu": "Mainly at night"
+          }
+        }
+      ]
+    },
+    {
+      "id": "fv_chills",
+      "type": "yes_no",
+      "required": true,
+      "priority": "required",
+      "question": {
+        "en": "Do you have chills or shivering with the fever?",
+        "hi": "क्या बुखार के साथ आपको ठंड लगना या कंपकंपी होती है?",
+        "mr": "तापासोबत थंडी वाजते किंवा कापरे भरते का?",
+        "te": "Do you have chills or shivering with the fever?",
+        "ta": "Do you have chills or shivering with the fever?",
+        "kn": "Do you have chills or shivering with the fever?",
+        "bn": "Do you have chills or shivering with the fever?",
+        "gu": "Do you have chills or shivering with the fever?"
+      }
+    },
+    {
+      "id": "fv_cough",
+      "type": "yes_no",
+      "required": true,
+      "priority": "required",
+      "question": {
+        "en": "Do you also have a cough?",
+        "hi": "क्या आपको खांसी भी है?",
+        "mr": "तुम्हाला खोकला देखील आहे का?",
+        "te": "Do you also have a cough?",
+        "ta": "Do you also have a cough?",
+        "kn": "Do you also have a cough?",
+        "bn": "Do you also have a cough?",
+        "gu": "Do you also have a cough?"
+      },
+      "branches": {
+        "yes": [
+          "fv_cough_type",
+          "fv_breathlessness"
+        ]
+      }
+    },
+    {
+      "id": "fv_cough_type",
+      "type": "single_choice",
+      "required": true,
+      "priority": "relevant",
+      "question": {
+        "en": "What type of cough is it?",
+        "hi": "यह किस प्रकार की खांसी है?",
+        "mr": "हा कोणत्या प्रकारचा खोकला आहे?",
+        "te": "What type of cough is it?",
+        "ta": "What type of cough is it?",
+        "kn": "What type of cough is it?",
+        "bn": "What type of cough is it?",
+        "gu": "What type of cough is it?"
+      },
+      "options": [
+        {
+          "id": "dry",
+          "label": {
+            "en": "Dry cough",
+            "hi": "सूखी खांसी",
+            "mr": "कोरडा खोकला",
+            "te": "Dry cough",
+            "ta": "Dry cough",
+            "kn": "Dry cough",
+            "bn": "Dry cough",
+            "gu": "Dry cough"
+          }
+        },
+        {
+          "id": "productive",
+          "label": {
+            "en": "With phlegm / mucus",
+            "hi": "बलगम के साथ",
+            "mr": "कफासह",
+            "te": "With phlegm / mucus",
+            "ta": "With phlegm / mucus",
+            "kn": "With phlegm / mucus",
+            "bn": "With phlegm / mucus",
+            "gu": "With phlegm / mucus"
+          }
+        },
+        {
+          "id": "blood",
+          "label": {
+            "en": "With blood",
+            "hi": "खून के साथ",
+            "mr": "रक्तासह",
+            "te": "With blood",
+            "ta": "With blood",
+            "kn": "With blood",
+            "bn": "With blood",
+            "gu": "With blood"
+          }
+        }
+      ]
+    },
+    {
+      "id": "fv_breathlessness",
+      "type": "yes_no",
+      "required": true,
+      "priority": "relevant",
+      "question": {
+        "en": "Are you having difficulty breathing?",
+        "hi": "क्या आपको सांस लेने में परेशानी हो रही है?",
+        "mr": "तुम्हाला श्वास घेण्यास त्रास होत आहे का?",
+        "te": "మీకు శ్వాస తీసుకోవడంలో ఇబ్బందిగా ఉందా?",
+        "ta": "உங்களுக்கு சுவாசிக்க சிரமமாக உள்ளதா?",
+        "kn": "ನಿಮಗೆ ಉಸಿರಾಟಕ್ಕೆ ತೊಂದರೆಯಾಗುತ್ತಿದೆಯೇ?",
+        "bn": "আপনার শ্বাস নিতে কি কষ্ট হচ্ছে?",
+        "gu": "તમને શ્વાસ લેવામાં તકલીફ થાય છે?"
+      }
+    },
+    {
+      "id": "fv_confusion",
+      "type": "yes_no",
+      "required": false,
+      "priority": "relevant",
+      "question": {
+        "en": "Has anyone noticed unusual confusion or drowsiness?",
+        "hi": "क्या किसी ने असामान्य भ्रम या नींद जैसी स्थिति देखी है?",
+        "mr": "कोणाला असामान्य गोंधळ किंवा जास्त झोप जाणवली आहे का?",
+        "te": "Has anyone noticed unusual confusion or drowsiness?",
+        "ta": "Has anyone noticed unusual confusion or drowsiness?",
+        "kn": "Has anyone noticed unusual confusion or drowsiness?",
+        "bn": "Has anyone noticed unusual confusion or drowsiness?",
+        "gu": "Has anyone noticed unusual confusion or drowsiness?"
+      }
+    },
+    {
+      "id": "fv_rash",
+      "type": "yes_no",
+      "required": false,
+      "priority": "relevant",
+      "question": {
+        "en": "Have you noticed any skin rash with the fever?",
+        "hi": "क्या बुखार के साथ आपको त्वचा पर चकत्ते दिखे हैं?",
+        "mr": "तापासोबत त्वचेवर पुरळ दिसले आहे का?",
+        "te": "Have you noticed any skin rash with the fever?",
+        "ta": "Have you noticed any skin rash with the fever?",
+        "kn": "Have you noticed any skin rash with the fever?",
+        "bn": "Have you noticed any skin rash with the fever?",
+        "gu": "Have you noticed any skin rash with the fever?"
+      }
+    },
+    {
+      "id": "fv_associated",
+      "type": "multi_choice",
+      "required": false,
+      "priority": "optional",
+      "question": {
+        "en": "Are you also having any of these?",
+        "hi": "क्या आपको इनमें से भी कुछ हो रहा है?",
+        "mr": "तुम्हाला यापैकी काही होत आहे का?",
+        "te": "Are you also having any of these?",
+        "ta": "Are you also having any of these?",
+        "kn": "Are you also having any of these?",
+        "bn": "Are you also having any of these?",
+        "gu": "Are you also having any of these?"
+      },
+      "options": [
+        {
+          "id": "body_ache",
+          "label": {
+            "en": "Body ache",
+            "hi": "बदन दर्द",
+            "mr": "अंगदुखी",
+            "te": "Body ache",
+            "ta": "Body ache",
+            "kn": "Body ache",
+            "bn": "Body ache",
+            "gu": "Body ache"
+          }
+        },
+        {
+          "id": "rash",
+          "label": {
+            "en": "Skin rash",
+            "hi": "त्वचा पर चकत्ते",
+            "mr": "त्वचेवर पुरळ",
+            "te": "Skin rash",
+            "ta": "Skin rash",
+            "kn": "Skin rash",
+            "bn": "Skin rash",
+            "gu": "Skin rash"
+          }
+        },
+        {
+          "id": "sore_throat",
+          "label": {
+            "en": "Sore throat",
+            "hi": "गले में खराश",
+            "mr": "घसा खवखवणे",
+            "te": "Sore throat",
+            "ta": "Sore throat",
+            "kn": "Sore throat",
+            "bn": "Sore throat",
+            "gu": "Sore throat"
+          }
+        },
+        {
+          "id": "none",
+          "label": {
+            "en": "None of these",
+            "hi": "इनमें से कोई नहीं",
+            "mr": "यापैकी काहीही नाही",
+            "te": "వీటిలో ఏదీ లేదు",
+            "ta": "இவற்றில் எதுவுமில்லை",
+            "kn": "ಇವುಗಳಲ್ಲಿ ಯಾವುದೂ ಇಲ್ಲ",
+            "bn": "এর কোনোটিই নয়",
+            "gu": "આમાંથી કંઈ નહીં"
+          },
+          "exclusive": true
+        }
+      ]
+    }
+  ]
+}

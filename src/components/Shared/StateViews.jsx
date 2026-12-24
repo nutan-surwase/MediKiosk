@@ -1,0 +1,3 @@
+export function LoadingState({label='Loading…'}){return <div role="status" aria-live="polite" style={{padding:16,color:'#526273'}}>{label}</div>}
+export function EmptyState({title='Nothing here yet',description='Items will appear here when available.'}){return <div role="status" style={{padding:20,textAlign:'center',border:'1px dashed #cbd5e1',borderRadius:12}}><strong>{title}</strong><p>{description}</p></div>}
+export function ErrorState({message='Something went wrong. Please try again.'}){return <div role="alert" style={{padding:14,border:'1px solid #e5a3a3',borderRadius:10,color:'#8b2525'}}>{message}</div>}

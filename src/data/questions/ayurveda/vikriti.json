@@ -1,0 +1,144 @@
+{
+  "id": "ayush_vikriti",
+  "name": {
+    "en": "Vikriti Assessment",
+    "hi": "विकृति मूल्यांकन",
+    "mr": "विकृती मूल्यांकन",
+    "te": "Vikriti Assessment",
+    "ta": "Vikriti Assessment",
+    "kn": "Vikriti Assessment",
+    "bn": "Vikriti Assessment",
+    "gu": "Vikriti Assessment"
+  },
+  "icon": "🌿",
+  "questions": [
+    {
+      "id": "vk_current_imbalance",
+      "type": "multi_choice",
+      "required": true,
+      "priority": "required",
+      "question": {
+        "en": "Which of these are you currently experiencing?",
+        "hi": "आप वर्तमान में इनमें से क्या अनुभव कर रहे हैं?",
+        "mr": "तुम्ही सध्या यापैकी काय अनुभवत आहात?",
+        "te": "Which of these are you currently experiencing?",
+        "ta": "Which of these are you currently experiencing?",
+        "kn": "Which of these are you currently experiencing?",
+        "bn": "Which of these are you currently experiencing?",
+        "gu": "Which of these are you currently experiencing?"
+      },
+      "options": [
+        {
+          "id": "vata_signs",
+          "label": {
+            "en": "Dryness, anxiety, joint cracking, gas (Vata aggravation)",
+            "hi": "सूखापन, चिंता, जोड़ों में कड़कड़ाहट, गैस (वात वृद्धि)",
+            "mr": "कोरडेपणा, चिंता, सांधे कडकडणे, गॅस (वात वृद्धी)",
+            "te": "Dryness, anxiety, joint cracking, gas (Vata aggravation)",
+            "ta": "Dryness, anxiety, joint cracking, gas (Vata aggravation)",
+            "kn": "Dryness, anxiety, joint cracking, gas (Vata aggravation)",
+            "bn": "Dryness, anxiety, joint cracking, gas (Vata aggravation)",
+            "gu": "Dryness, anxiety, joint cracking, gas (Vata aggravation)"
+          }
+        },
+        {
+          "id": "pitta_signs",
+          "label": {
+            "en": "Burning sensation, acidity, irritability (Pitta imbalance)",
+            "hi": "जलन, अम्लता, चिड़चिड़ापन (पित्त असंतुलन)",
+            "mr": "जळजळ, आम्लता, चिडचिड (पित्त असंतुलन)",
+            "te": "Burning sensation, acidity, irritability (Pitta imbalance)",
+            "ta": "Burning sensation, acidity, irritability (Pitta imbalance)",
+            "kn": "Burning sensation, acidity, irritability (Pitta imbalance)",
+            "bn": "Burning sensation, acidity, irritability (Pitta imbalance)",
+            "gu": "Burning sensation, acidity, irritability (Pitta imbalance)"
+          }
+        },
+        {
+          "id": "kapha_signs",
+          "label": {
+            "en": "Heaviness, excess mucus, lethargy (Kapha accumulation)",
+            "hi": "भारीपन, अत्यधिक बलगम, सुस्ती (कफ संचय)",
+            "mr": "जडपणा, जास्त कफ, आळस (कफ संचय)",
+            "te": "Heaviness, excess mucus, lethargy (Kapha accumulation)",
+            "ta": "Heaviness, excess mucus, lethargy (Kapha accumulation)",
+            "kn": "Heaviness, excess mucus, lethargy (Kapha accumulation)",
+            "bn": "Heaviness, excess mucus, lethargy (Kapha accumulation)",
+            "gu": "Heaviness, excess mucus, lethargy (Kapha accumulation)"
+          }
+        },
+        {
+          "id": "vikriti_none",
+          "label": {
+            "en": "None of these clearly",
+            "hi": "इनमें से स्पष्ट रूप से कोई नहीं",
+            "mr": "यापैकी स्पष्टपणे काहीही नाही",
+            "te": "None of these clearly",
+            "ta": "None of these clearly",
+            "kn": "None of these clearly",
+            "bn": "None of these clearly",
+            "gu": "None of these clearly"
+          },
+          "exclusive": true
+        }
+      ]
+    },
+    {
+      "id": "vk_severity",
+      "type": "scale",
+      "required": false,
+      "priority": "relevant",
+      "question": {
+        "en": "How much is this imbalance affecting your daily routine?",
+        "hi": "यह असंतुलन आपकी दिनचर्या को कितना प्रभावित कर रहा है?",
+        "mr": "हे असंतुलन तुमच्या दैनंदिन दिनचर्येवर किती परिणाम करत आहे?",
+        "te": "How much is this imbalance affecting your daily routine?",
+        "ta": "How much is this imbalance affecting your daily routine?",
+        "kn": "How much is this imbalance affecting your daily routine?",
+        "bn": "How much is this imbalance affecting your daily routine?",
+        "gu": "How much is this imbalance affecting your daily routine?"
+      },
+      "options": [
+        {
+          "id": "mild",
+          "label": {
+            "en": "Mild effect",
+            "hi": "हल्का प्रभाव",
+            "mr": "सौम्य परिणाम",
+            "te": "Mild effect",
+            "ta": "Mild effect",
+            "kn": "Mild effect",
+            "bn": "Mild effect",
+            "gu": "Mild effect"
+          }
+        },
+        {
+          "id": "moderate",
+          "label": {
+            "en": "Moderate effect",
+            "hi": "मध्यम प्रभाव",
+            "mr": "मध्यम परिणाम",
+            "te": "Moderate effect",
+            "ta": "Moderate effect",
+            "kn": "Moderate effect",
+            "bn": "Moderate effect",
+            "gu": "Moderate effect"
+          }
+        },
+        {
+          "id": "severe",
+          "label": {
+            "en": "Significant effect",
+            "hi": "महत्वपूर्ण प्रभाव",
+            "mr": "लक्षणीय परिणाम",
+            "te": "Significant effect",
+            "ta": "Significant effect",
+            "kn": "Significant effect",
+            "bn": "Significant effect",
+            "gu": "Significant effect"
+          }
+        }
+      ]
+    }
+  ]
+}

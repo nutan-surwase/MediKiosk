@@ -1,0 +1,258 @@
+{
+  "id": "urinary_complaint",
+  "name": {
+    "en": "Urinary Complaint",
+    "hi": "मूत्र संबंधी शिकायत",
+    "mr": "लघवीसंबंधी तक्रार",
+    "te": "మూత్ర సమస్య",
+    "ta": "சிறுநீர் பிரச்சனை",
+    "kn": "ಮೂತ್ರದ ಸಮಸ್ಯೆ",
+    "bn": "মূত্রের সমস্যা",
+    "gu": "મૂત્રની સમસ્યા"
+  },
+  "icon": "🚻",
+  "aliases": [
+    "urinary problem",
+    "burning urine",
+    "painful urination",
+    "frequent urination",
+    "blood in urine",
+    "peshab me jalan",
+    "baar baar peshab",
+    "मूत्र संबंधी समस्या",
+    "पेशाब में जलन",
+    "बार-बार पेशाब",
+    "लघवीचा त्रास",
+    "लघवीत जळजळ"
+  ],
+  "commonQuestions": [
+    "common_onset",
+    "common_severity",
+    "common_progression",
+    "common_history",
+    "common_medicines",
+    "common_allergy"
+  ],
+  "questions": [
+    {
+      "id": "ur_symptom_type",
+      "type": "multi_choice",
+      "required": true,
+      "priority": "required",
+      "question": {
+        "en": "What are you experiencing?",
+        "hi": "आप क्या अनुभव कर रहे हैं?",
+        "mr": "तुम्हाला काय जाणवत आहे?",
+        "te": "What are you experiencing?",
+        "ta": "What are you experiencing?",
+        "kn": "What are you experiencing?",
+        "bn": "What are you experiencing?",
+        "gu": "What are you experiencing?"
+      },
+      "options": [
+        {
+          "id": "burning",
+          "label": {
+            "en": "Burning sensation while urinating",
+            "hi": "पेशाब करते समय जलन",
+            "mr": "लघवी करताना जळजळ",
+            "te": "Burning sensation while urinating",
+            "ta": "Burning sensation while urinating",
+            "kn": "Burning sensation while urinating",
+            "bn": "Burning sensation while urinating",
+            "gu": "Burning sensation while urinating"
+          }
+        },
+        {
+          "id": "frequency",
+          "label": {
+            "en": "Frequent urination",
+            "hi": "बार-बार पेशाब आना",
+            "mr": "वारंवार लघवी होणे",
+            "te": "Frequent urination",
+            "ta": "Frequent urination",
+            "kn": "Frequent urination",
+            "bn": "Frequent urination",
+            "gu": "Frequent urination"
+          }
+        },
+        {
+          "id": "urgency",
+          "label": {
+            "en": "Sudden urge, hard to hold",
+            "hi": "अचानक तीव्र इच्छा, रोकना मुश्किल",
+            "mr": "अचानक तीव्र इच्छा, रोखणे कठीण",
+            "te": "Sudden urge, hard to hold",
+            "ta": "Sudden urge, hard to hold",
+            "kn": "Sudden urge, hard to hold",
+            "bn": "Sudden urge, hard to hold",
+            "gu": "Sudden urge, hard to hold"
+          }
+        },
+        {
+          "id": "incomplete",
+          "label": {
+            "en": "Feeling of incomplete emptying",
+            "hi": "पूरी तरह खाली न होने का एहसास",
+            "mr": "पूर्ण रिकामे न झाल्यासारखे वाटणे",
+            "te": "Feeling of incomplete emptying",
+            "ta": "Feeling of incomplete emptying",
+            "kn": "Feeling of incomplete emptying",
+            "bn": "Feeling of incomplete emptying",
+            "gu": "Feeling of incomplete emptying"
+          }
+        }
+      ]
+    },
+    {
+      "id": "ur_blood",
+      "type": "yes_no",
+      "required": true,
+      "priority": "required",
+      "question": {
+        "en": "Have you noticed any blood in your urine?",
+        "hi": "क्या आपको पेशाब में खून दिखा है?",
+        "mr": "तुम्हाला लघवीत रक्त दिसले आहे का?",
+        "te": "Have you noticed any blood in your urine?",
+        "ta": "Have you noticed any blood in your urine?",
+        "kn": "Have you noticed any blood in your urine?",
+        "bn": "Have you noticed any blood in your urine?",
+        "gu": "Have you noticed any blood in your urine?"
+      },
+      "branches": {
+        "yes": [
+          "ur_blood_amount"
+        ]
+      }
+    },
+    {
+      "id": "ur_blood_amount",
+      "type": "single_choice",
+      "required": false,
+      "priority": "relevant",
+      "question": {
+        "en": "How much blood have you noticed?",
+        "hi": "आपने कितनी मात्रा में खून देखा है?",
+        "mr": "तुम्हाला किती प्रमाणात रक्त दिसले आहे?",
+        "te": "How much blood have you noticed?",
+        "ta": "How much blood have you noticed?",
+        "kn": "How much blood have you noticed?",
+        "bn": "How much blood have you noticed?",
+        "gu": "How much blood have you noticed?"
+      },
+      "options": [
+        {
+          "id": "streaks",
+          "label": {
+            "en": "A few streaks / pinkish tinge",
+            "hi": "कुछ धारियां / गुलाबी रंगत",
+            "mr": "काही रेषा / गुलाबी छटा",
+            "te": "A few streaks / pinkish tinge",
+            "ta": "A few streaks / pinkish tinge",
+            "kn": "A few streaks / pinkish tinge",
+            "bn": "A few streaks / pinkish tinge",
+            "gu": "A few streaks / pinkish tinge"
+          }
+        },
+        {
+          "id": "significant",
+          "label": {
+            "en": "A significant amount",
+            "hi": "काफी मात्रा",
+            "mr": "बरेच प्रमाण",
+            "te": "A significant amount",
+            "ta": "A significant amount",
+            "kn": "A significant amount",
+            "bn": "A significant amount",
+            "gu": "A significant amount"
+          }
+        }
+      ]
+    },
+    {
+      "id": "ur_fever",
+      "type": "yes_no",
+      "required": true,
+      "priority": "required",
+      "question": {
+        "en": "Do you also have fever or chills?",
+        "hi": "क्या आपको बुखार या ठंड लगना भी है?",
+        "mr": "तुम्हाला ताप किंवा थंडी वाजणे देखील आहे का?",
+        "te": "Do you also have fever or chills?",
+        "ta": "Do you also have fever or chills?",
+        "kn": "Do you also have fever or chills?",
+        "bn": "Do you also have fever or chills?",
+        "gu": "Do you also have fever or chills?"
+      },
+      "branches": {
+        "yes": [
+          "ur_flank_pain"
+        ]
+      }
+    },
+    {
+      "id": "ur_flank_pain",
+      "type": "yes_no",
+      "required": false,
+      "priority": "relevant",
+      "question": {
+        "en": "Do you have pain in your side or back, below the ribs (flank/kidney area)?",
+        "hi": "क्या आपको पसलियों के नीचे, बगल या पीठ में दर्द है (गुर्दे का क्षेत्र)?",
+        "mr": "तुम्हाला बरगड्यांच्या खाली, बाजूला किंवा पाठीत दुखत आहे का (मूत्रपिंडाचा भाग)?",
+        "te": "Do you have pain in your side or back, below the ribs (flank/kidney area)?",
+        "ta": "Do you have pain in your side or back, below the ribs (flank/kidney area)?",
+        "kn": "Do you have pain in your side or back, below the ribs (flank/kidney area)?",
+        "bn": "Do you have pain in your side or back, below the ribs (flank/kidney area)?",
+        "gu": "Do you have pain in your side or back, below the ribs (flank/kidney area)?"
+      }
+    },
+    {
+      "id": "ur_lower_abdomen_pain",
+      "type": "yes_no",
+      "required": false,
+      "priority": "relevant",
+      "question": {
+        "en": "Do you have pain or pressure in your lower abdomen?",
+        "hi": "क्या आपके निचले पेट में दर्द या दबाव है?",
+        "mr": "तुमच्या खालच्या पोटात दुखणे किंवा दाब आहे का?",
+        "te": "Do you have pain or pressure in your lower abdomen?",
+        "ta": "Do you have pain or pressure in your lower abdomen?",
+        "kn": "Do you have pain or pressure in your lower abdomen?",
+        "bn": "Do you have pain or pressure in your lower abdomen?",
+        "gu": "Do you have pain or pressure in your lower abdomen?"
+      }
+    },
+    {
+      "id": "ur_diabetes_history",
+      "type": "yes_no",
+      "required": false,
+      "priority": "relevant",
+      "question": {
+        "en": "Do you have diabetes or a history of kidney stones?",
+        "hi": "क्या आपको मधुमेह है या गुर्दे की पथरी का इतिहास है?",
+        "mr": "तुम्हाला मधुमेह आहे किंवा मूत्रपिंड खड्याचा इतिहास आहे का?",
+        "te": "Do you have diabetes or a history of kidney stones?",
+        "ta": "Do you have diabetes or a history of kidney stones?",
+        "kn": "Do you have diabetes or a history of kidney stones?",
+        "bn": "Do you have diabetes or a history of kidney stones?",
+        "gu": "Do you have diabetes or a history of kidney stones?"
+      }
+    },
+    {
+      "id": "ur_pregnancy_possible",
+      "type": "yes_no",
+      "required": false,
+      "priority": "optional",
+      "question": {
+        "en": "Is there any possibility of pregnancy?",
+        "hi": "क्या गर्भावस्था की कोई संभावना है?",
+        "mr": "गर्भधारणेची शक्यता आहे का?",
+        "te": "Is there any possibility of pregnancy?",
+        "ta": "Is there any possibility of pregnancy?",
+        "kn": "Is there any possibility of pregnancy?",
+        "bn": "Is there any possibility of pregnancy?",
+        "gu": "Is there any possibility of pregnancy?"
+      }
+    }
+  ]
+}

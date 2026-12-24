@@ -1,0 +1,806 @@
+{
+  "id": "pregnancy-antenatal",
+  "name": {
+    "en": "Pregnancy and antenatal care",
+    "hi": "Pregnancy and antenatal care",
+    "mr": "गर्भधारणा व प्रसूतीपूर्व काळजी",
+    "te": "Pregnancy and antenatal care",
+    "ta": "Pregnancy and antenatal care",
+    "kn": "Pregnancy and antenatal care",
+    "bn": "Pregnancy and antenatal care",
+    "gu": "Pregnancy and antenatal care"
+  },
+  "questions": [
+    {
+      "id": "common_onset",
+      "type": "single_choice",
+      "required": true,
+      "priority": "required",
+      "question": {
+        "en": "When did this start?",
+        "hi": "यह कब शुरू हुआ?",
+        "mr": "हे कधी सुरू झाले?",
+        "te": "ఇది ఎప్పుడు మొదలైంది?",
+        "ta": "இது எப்போது தொடங்கியது?",
+        "kn": "ಇದು ಯಾವಾಗ ಪ್ರಾರಂಭವಾಯಿತು?",
+        "bn": "এটি কখন শুরু হয়েছিল?",
+        "gu": "આ ક્યારે શરૂ થયું?"
+      },
+      "options": [
+        {
+          "id": "today",
+          "label": {
+            "en": "Today / Sudden onset",
+            "hi": "आज / अचानक शुरू",
+            "mr": "आज / अचानक सुरू",
+            "te": "ఈరోజు / అకస్మాత్తుగా",
+            "ta": "இன்று / திடீரென",
+            "kn": "ಇಂದು / ಇದ್ದಕ್ಕಿದ್ದಂತೆ",
+            "bn": "আজ / হঠাৎ শুরু",
+            "gu": "આજે / અચાનક શરૂ"
+          }
+        },
+        {
+          "id": "2_3_days",
+          "label": {
+            "en": "2–3 days ago",
+            "hi": "2–3 दिन पहले",
+            "mr": "2–3 दिवसांपूर्वी",
+            "te": "2–3 రోజుల క్రితం",
+            "ta": "2–3 நாட்களுக்கு முன்",
+            "kn": "2–3 ದಿನಗಳ ಹಿಂದೆ",
+            "bn": "2–3 দিন আগে",
+            "gu": "2–3 દિવસ પહેલા"
+          }
+        },
+        {
+          "id": "1_week",
+          "label": {
+            "en": "About 1 week ago",
+            "hi": "लगभग 1 सप्ताह पहले",
+            "mr": "सुमारे 1 आठवड्यापूर्वी",
+            "te": "సుమారు 1 వారం క్రితం",
+            "ta": "சுமார் 1 வாரத்திற்கு முன்",
+            "kn": "ಸುಮಾರು 1 ವಾರದ ಹಿಂದೆ",
+            "bn": "প্রায় 1 সপ্তাহ আগে",
+            "gu": "લગભગ 1 અઠવાડિયા પહેલા"
+          }
+        },
+        {
+          "id": "over_month",
+          "label": {
+            "en": "More than a month ago",
+            "hi": "एक महीने से अधिक पहले",
+            "mr": "एक महिन्यापेक्षा जास्त आधी",
+            "te": "నెల రోజుల కంటే ముందు",
+            "ta": "ஒரு மாதத்திற்கு முன்பு",
+            "kn": "ಒಂದು ತಿಂಗಳಿಗಿಂತ ಹೆಚ್ಚು ಹಿಂದೆ",
+            "bn": "এক মাসেরও বেশি আগে",
+            "gu": "એક મહિના કરતાં વધુ પહેલા"
+          }
+        }
+      ]
+    },
+    {
+      "id": "common_progression",
+      "type": "single_choice",
+      "required": false,
+      "priority": "relevant",
+      "question": {
+        "en": "Since it started, has it been getting better, worse, or staying the same?",
+        "hi": "शुरू होने के बाद से, क्या यह बेहतर हो रहा है, बिगड़ रहा है, या वैसा ही है?",
+        "mr": "सुरू झाल्यापासून, ते सुधारत आहे, बिघडत आहे, की तसेच आहे?",
+        "te": "Since it started, has it been getting better, worse, or staying the same?",
+        "ta": "Since it started, has it been getting better, worse, or staying the same?",
+        "kn": "Since it started, has it been getting better, worse, or staying the same?",
+        "bn": "Since it started, has it been getting better, worse, or staying the same?",
+        "gu": "Since it started, has it been getting better, worse, or staying the same?"
+      },
+      "options": [
+        {
+          "id": "improving",
+          "label": {
+            "en": "Improving",
+            "hi": "सुधर रहा है",
+            "mr": "सुधारत आहे",
+            "te": "Improving",
+            "ta": "Improving",
+            "kn": "Improving",
+            "bn": "Improving",
+            "gu": "Improving"
+          }
+        },
+        {
+          "id": "worsening",
+          "label": {
+            "en": "Getting worse",
+            "hi": "बिगड़ रहा है",
+            "mr": "बिघडत आहे",
+            "te": "Getting worse",
+            "ta": "Getting worse",
+            "kn": "Getting worse",
+            "bn": "Getting worse",
+            "gu": "Getting worse"
+          }
+        },
+        {
+          "id": "same",
+          "label": {
+            "en": "Staying the same",
+            "hi": "वैसा ही है",
+            "mr": "तसेच आहे",
+            "te": "Staying the same",
+            "ta": "Staying the same",
+            "kn": "Staying the same",
+            "bn": "Staying the same",
+            "gu": "Staying the same"
+          }
+        },
+        {
+          "id": "comes_and_goes",
+          "label": {
+            "en": "Comes and goes",
+            "hi": "आता-जाता है",
+            "mr": "येतो-जातो",
+            "te": "Comes and goes",
+            "ta": "Comes and goes",
+            "kn": "Comes and goes",
+            "bn": "Comes and goes",
+            "gu": "Comes and goes"
+          }
+        }
+      ]
+    },
+    {
+      "id": "common_severity",
+      "type": "scale",
+      "required": true,
+      "priority": "required",
+      "question": {
+        "en": "How severe is it right now?",
+        "hi": "अभी यह कितना गंभीर है?",
+        "mr": "सध्या हे किती तीव्र आहे?",
+        "te": "ఇప్పుడు ఇది ఎంత తీవ్రంగా ఉంది?",
+        "ta": "இப்போது இது எவ்வளவு கடுமையானது?",
+        "kn": "ಇದೀಗ ಇದು ಎಷ್ಟು ತೀವ್ರವಾಗಿದೆ?",
+        "bn": "এখন এটি কতটা গুরুতর?",
+        "gu": "અત્યારે આ કેટલું ગંભીર છે?"
+      },
+      "options": [
+        {
+          "id": "mild",
+          "label": {
+            "en": "1–3 Mild",
+            "hi": "1–3 हल्का",
+            "mr": "1–3 सौम्य",
+            "te": "1–3 తేలికపాటి",
+            "ta": "1–3 லேசானது",
+            "kn": "1–3 ಸೌಮ್ಯ",
+            "bn": "1–3 হালকা",
+            "gu": "1–3 હળવું"
+          }
+        },
+        {
+          "id": "moderate",
+          "label": {
+            "en": "4–6 Moderate",
+            "hi": "4–6 मध्यम",
+            "mr": "4–6 मध्यम",
+            "te": "4–6 మధ్యస్థం",
+            "ta": "4–6 மிதமானது",
+            "kn": "4–6 ಮಧ್ಯಮ",
+            "bn": "4–6 মাঝারি",
+            "gu": "4–6 મધ્યમ"
+          }
+        },
+        {
+          "id": "severe",
+          "label": {
+            "en": "7–10 Severe",
+            "hi": "7–10 गंभीर",
+            "mr": "7–10 तीव्र",
+            "te": "7–10 తీవ్రమైనది",
+            "ta": "7–10 கடுமையானது",
+            "kn": "7–10 ತೀವ್ರ",
+            "bn": "7–10 গুরুতর",
+            "gu": "7–10 ગંભીર"
+          }
+        }
+      ]
+    },
+    {
+      "id": "common_character",
+      "type": "single_choice",
+      "required": false,
+      "priority": "optional",
+      "question": {
+        "en": "How would you describe the feeling? (character/quality)",
+        "hi": "आप इस अनुभूति का वर्णन कैसे करेंगे?",
+        "mr": "या संवेदनेचे तुम्ही कसे वर्णन कराल?",
+        "te": "How would you describe the feeling? (character/quality)",
+        "ta": "How would you describe the feeling? (character/quality)",
+        "kn": "How would you describe the feeling? (character/quality)",
+        "bn": "How would you describe the feeling? (character/quality)",
+        "gu": "How would you describe the feeling? (character/quality)"
+      },
+      "options": [
+        {
+          "id": "sharp",
+          "label": {
+            "en": "Sharp / stabbing",
+            "hi": "तीखा / चुभने वाला",
+            "mr": "तीक्ष्ण / भोसकल्यासारखे",
+            "te": "Sharp / stabbing",
+            "ta": "Sharp / stabbing",
+            "kn": "Sharp / stabbing",
+            "bn": "Sharp / stabbing",
+            "gu": "Sharp / stabbing"
+          }
+        },
+        {
+          "id": "dull_ache",
+          "label": {
+            "en": "Dull ache",
+            "hi": "हल्का दर्द",
+            "mr": "हलकीशी वेदना",
+            "te": "Dull ache",
+            "ta": "Dull ache",
+            "kn": "Dull ache",
+            "bn": "Dull ache",
+            "gu": "Dull ache"
+          }
+        },
+        {
+          "id": "burning",
+          "label": {
+            "en": "Burning",
+            "hi": "जलन",
+            "mr": "जळजळ",
+            "te": "Burning",
+            "ta": "Burning",
+            "kn": "Burning",
+            "bn": "Burning",
+            "gu": "Burning"
+          }
+        },
+        {
+          "id": "throbbing",
+          "label": {
+            "en": "Throbbing / pulsating",
+            "hi": "धड़कने जैसा",
+            "mr": "धडधडणारे",
+            "te": "Throbbing / pulsating",
+            "ta": "Throbbing / pulsating",
+            "kn": "Throbbing / pulsating",
+            "bn": "Throbbing / pulsating",
+            "gu": "Throbbing / pulsating"
+          }
+        },
+        {
+          "id": "pressure",
+          "label": {
+            "en": "Pressure / tightness",
+            "hi": "दबाव / जकड़न",
+            "mr": "दाब / घट्टपणा",
+            "te": "Pressure / tightness",
+            "ta": "Pressure / tightness",
+            "kn": "Pressure / tightness",
+            "bn": "Pressure / tightness",
+            "gu": "Pressure / tightness"
+          }
+        },
+        {
+          "id": "other_character",
+          "label": {
+            "en": "Something else",
+            "hi": "कुछ और",
+            "mr": "इतर काही",
+            "te": "Something else",
+            "ta": "Something else",
+            "kn": "Something else",
+            "bn": "Something else",
+            "gu": "Something else"
+          }
+        }
+      ]
+    },
+    {
+      "id": "common_aggravating",
+      "type": "multi_choice",
+      "required": false,
+      "priority": "optional",
+      "question": {
+        "en": "Does anything make it worse?",
+        "hi": "क्या कुछ इसे बदतर बनाता है?",
+        "mr": "काहीही यामुळे ते बिघडते का?",
+        "te": "Does anything make it worse?",
+        "ta": "Does anything make it worse?",
+        "kn": "Does anything make it worse?",
+        "bn": "Does anything make it worse?",
+        "gu": "Does anything make it worse?"
+      },
+      "options": [
+        {
+          "id": "movement",
+          "label": {
+            "en": "Movement / activity",
+            "hi": "हिलने-डुलने / गतिविधि से",
+            "mr": "हालचाल / क्रियाकलापाने",
+            "te": "Movement / activity",
+            "ta": "Movement / activity",
+            "kn": "Movement / activity",
+            "bn": "Movement / activity",
+            "gu": "Movement / activity"
+          }
+        },
+        {
+          "id": "eating",
+          "label": {
+            "en": "Eating",
+            "hi": "खाने से",
+            "mr": "खाण्याने",
+            "te": "Eating",
+            "ta": "Eating",
+            "kn": "Eating",
+            "bn": "Eating",
+            "gu": "Eating"
+          }
+        },
+        {
+          "id": "breathing_deep",
+          "label": {
+            "en": "Deep breathing / coughing",
+            "hi": "गहरी सांस लेने / खांसने से",
+            "mr": "दीर्घ श्वास घेणे / खोकल्याने",
+            "te": "Deep breathing / coughing",
+            "ta": "Deep breathing / coughing",
+            "kn": "Deep breathing / coughing",
+            "bn": "Deep breathing / coughing",
+            "gu": "Deep breathing / coughing"
+          }
+        },
+        {
+          "id": "lying_down",
+          "label": {
+            "en": "Lying down",
+            "hi": "लेटने से",
+            "mr": "झोपल्याने",
+            "te": "Lying down",
+            "ta": "Lying down",
+            "kn": "Lying down",
+            "bn": "Lying down",
+            "gu": "Lying down"
+          }
+        },
+        {
+          "id": "none_aggravating",
+          "label": {
+            "en": "Nothing in particular",
+            "hi": "कुछ खास नहीं",
+            "mr": "विशेष काही नाही",
+            "te": "Nothing in particular",
+            "ta": "Nothing in particular",
+            "kn": "Nothing in particular",
+            "bn": "Nothing in particular",
+            "gu": "Nothing in particular"
+          },
+          "exclusive": true
+        }
+      ]
+    },
+    {
+      "id": "common_relieving",
+      "type": "multi_choice",
+      "required": false,
+      "priority": "optional",
+      "question": {
+        "en": "Does anything make it better?",
+        "hi": "क्या कुछ इससे राहत देता है?",
+        "mr": "काहीही यामुळे बरे वाटते का?",
+        "te": "Does anything make it better?",
+        "ta": "Does anything make it better?",
+        "kn": "Does anything make it better?",
+        "bn": "Does anything make it better?",
+        "gu": "Does anything make it better?"
+      },
+      "options": [
+        {
+          "id": "rest",
+          "label": {
+            "en": "Rest",
+            "hi": "आराम करने से",
+            "mr": "विश्रांतीने",
+            "te": "Rest",
+            "ta": "Rest",
+            "kn": "Rest",
+            "bn": "Rest",
+            "gu": "Rest"
+          }
+        },
+        {
+          "id": "medicine_relief",
+          "label": {
+            "en": "Taking medicine",
+            "hi": "दवा लेने से",
+            "mr": "औषध घेतल्याने",
+            "te": "Taking medicine",
+            "ta": "Taking medicine",
+            "kn": "Taking medicine",
+            "bn": "Taking medicine",
+            "gu": "Taking medicine"
+          }
+        },
+        {
+          "id": "position_change",
+          "label": {
+            "en": "Changing position",
+            "hi": "स्थिति बदलने से",
+            "mr": "स्थिती बदलल्याने",
+            "te": "Changing position",
+            "ta": "Changing position",
+            "kn": "Changing position",
+            "bn": "Changing position",
+            "gu": "Changing position"
+          }
+        },
+        {
+          "id": "none_relieving",
+          "label": {
+            "en": "Nothing helps",
+            "hi": "कुछ भी मदद नहीं करता",
+            "mr": "काहीही मदत होत नाही",
+            "te": "Nothing helps",
+            "ta": "Nothing helps",
+            "kn": "Nothing helps",
+            "bn": "Nothing helps",
+            "gu": "Nothing helps"
+          },
+          "exclusive": true
+        }
+      ]
+    },
+    {
+      "id": "common_previous_episodes",
+      "type": "yes_no",
+      "required": false,
+      "priority": "relevant",
+      "question": {
+        "en": "Have you had this same problem before?",
+        "hi": "क्या आपको पहले भी यही समस्या हुई है?",
+        "mr": "यापूर्वी तुम्हाला हीच समस्या झाली आहे का?",
+        "te": "Have you had this same problem before?",
+        "ta": "Have you had this same problem before?",
+        "kn": "Have you had this same problem before?",
+        "bn": "Have you had this same problem before?",
+        "gu": "Have you had this same problem before?"
+      }
+    },
+    {
+      "id": "common_history",
+      "type": "multi_choice",
+      "required": true,
+      "priority": "required",
+      "question": {
+        "en": "Do you have any of these past medical conditions?",
+        "hi": "क्या आपको इनमें से कोई पूर्व चिकित्सीय स्थिति है?",
+        "mr": "तुम्हाला यापैकी कोणतीही पूर्व वैद्यकीय स्थिती आहे का?",
+        "te": "మీకు ఈ గత వైద్య పరిస్థితులు ఏమైనా ఉన్నాయా?",
+        "ta": "உங்களுக்கு இந்த முந்தைய மருத்துவ நிலைமைகள் ஏதேனும் உள்ளதா?",
+        "kn": "ನಿಮಗೆ ಈ ಹಿಂದಿನ ವೈದ್ಯಕೀಯ ಸ್ಥಿತಿಗಳಲ್ಲಿ ಯಾವುದಾದರೂ ಇದೆಯೇ?",
+        "bn": "আপনার কি এই অতীত চিকিৎসা অবস্থার মধ্যে কোনোটি আছে?",
+        "gu": "શું તમને આમાંથી કોઈ ભૂતકાળની તબીબી સ્થિતિ છે?"
+      },
+      "options": [
+        {
+          "id": "hypertension",
+          "label": {
+            "en": "Hypertension / High BP",
+            "hi": "उच्च रक्तचाप",
+            "mr": "उच्च रक्तदाब",
+            "te": "Hypertension / High BP",
+            "ta": "Hypertension / High BP",
+            "kn": "Hypertension / High BP",
+            "bn": "Hypertension / High BP",
+            "gu": "Hypertension / High BP"
+          }
+        },
+        {
+          "id": "diabetes",
+          "label": {
+            "en": "Diabetes",
+            "hi": "मधुमेह",
+            "mr": "मधुमेह",
+            "te": "Diabetes",
+            "ta": "Diabetes",
+            "kn": "Diabetes",
+            "bn": "Diabetes",
+            "gu": "Diabetes"
+          }
+        },
+        {
+          "id": "asthma",
+          "label": {
+            "en": "Asthma",
+            "hi": "दमा",
+            "mr": "दमा",
+            "te": "Asthma",
+            "ta": "Asthma",
+            "kn": "Asthma",
+            "bn": "Asthma",
+            "gu": "Asthma"
+          }
+        },
+        {
+          "id": "heart_disease",
+          "label": {
+            "en": "Heart disease",
+            "hi": "हृदय रोग",
+            "mr": "हृदयरोग",
+            "te": "Heart disease",
+            "ta": "Heart disease",
+            "kn": "Heart disease",
+            "bn": "Heart disease",
+            "gu": "Heart disease"
+          }
+        },
+        {
+          "id": "none",
+          "label": {
+            "en": "None",
+            "hi": "कोई नहीं",
+            "mr": "काहीही नाही",
+            "te": "ఏదీ లేదు",
+            "ta": "எதுவுமில்லை",
+            "kn": "ಯಾವುದೂ ಇಲ್ಲ",
+            "bn": "কিছুই নয়",
+            "gu": "કંઈ નહીં"
+          },
+          "exclusive": true
+        }
+      ]
+    },
+    {
+      "id": "common_surgical_history",
+      "type": "yes_no",
+      "required": false,
+      "priority": "optional",
+      "question": {
+        "en": "Have you had any surgeries in the past?",
+        "hi": "क्या आपकी पहले कोई सर्जरी हुई है?",
+        "mr": "यापूर्वी तुमची काही शस्त्रक्रिया झाली आहे का?",
+        "te": "Have you had any surgeries in the past?",
+        "ta": "Have you had any surgeries in the past?",
+        "kn": "Have you had any surgeries in the past?",
+        "bn": "Have you had any surgeries in the past?",
+        "gu": "Have you had any surgeries in the past?"
+      }
+    },
+    {
+      "id": "common_family_history",
+      "type": "multi_choice",
+      "required": false,
+      "priority": "optional",
+      "question": {
+        "en": "Does anyone in your immediate family have these conditions?",
+        "hi": "क्या आपके परिवार में किसी को ये स्थितियां हैं?",
+        "mr": "तुमच्या कुटुंबात कोणाला या स्थिती आहेत का?",
+        "te": "Does anyone in your immediate family have these conditions?",
+        "ta": "Does anyone in your immediate family have these conditions?",
+        "kn": "Does anyone in your immediate family have these conditions?",
+        "bn": "Does anyone in your immediate family have these conditions?",
+        "gu": "Does anyone in your immediate family have these conditions?"
+      },
+      "options": [
+        {
+          "id": "fh_heart",
+          "label": {
+            "en": "Heart disease",
+            "hi": "हृदय रोग",
+            "mr": "हृदयरोग",
+            "te": "Heart disease",
+            "ta": "Heart disease",
+            "kn": "Heart disease",
+            "bn": "Heart disease",
+            "gu": "Heart disease"
+          }
+        },
+        {
+          "id": "fh_diabetes",
+          "label": {
+            "en": "Diabetes",
+            "hi": "मधुमेह",
+            "mr": "मधुमेह",
+            "te": "Diabetes",
+            "ta": "Diabetes",
+            "kn": "Diabetes",
+            "bn": "Diabetes",
+            "gu": "Diabetes"
+          }
+        },
+        {
+          "id": "fh_cancer",
+          "label": {
+            "en": "Cancer",
+            "hi": "कैंसर",
+            "mr": "कर्करोग",
+            "te": "Cancer",
+            "ta": "Cancer",
+            "kn": "Cancer",
+            "bn": "Cancer",
+            "gu": "Cancer"
+          }
+        },
+        {
+          "id": "fh_none",
+          "label": {
+            "en": "None known",
+            "hi": "कोई ज्ञात नहीं",
+            "mr": "काहीही माहीत नाही",
+            "te": "None known",
+            "ta": "None known",
+            "kn": "None known",
+            "bn": "None known",
+            "gu": "None known"
+          },
+          "exclusive": true
+        }
+      ]
+    },
+    {
+      "id": "common_lifestyle",
+      "type": "multi_choice",
+      "required": false,
+      "priority": "optional",
+      "question": {
+        "en": "Do any of these apply to you?",
+        "hi": "क्या इनमें से कोई आप पर लागू होता है?",
+        "mr": "यापैकी काही तुम्हाला लागू होते का?",
+        "te": "Do any of these apply to you?",
+        "ta": "Do any of these apply to you?",
+        "kn": "Do any of these apply to you?",
+        "bn": "Do any of these apply to you?",
+        "gu": "Do any of these apply to you?"
+      },
+      "options": [
+        {
+          "id": "smoker",
+          "label": {
+            "en": "Smoking",
+            "hi": "धूम्रपान",
+            "mr": "धूम्रपान",
+            "te": "Smoking",
+            "ta": "Smoking",
+            "kn": "Smoking",
+            "bn": "Smoking",
+            "gu": "Smoking"
+          }
+        },
+        {
+          "id": "alcohol",
+          "label": {
+            "en": "Regular alcohol use",
+            "hi": "नियमित शराब सेवन",
+            "mr": "नियमित मद्यसेवन",
+            "te": "Regular alcohol use",
+            "ta": "Regular alcohol use",
+            "kn": "Regular alcohol use",
+            "bn": "Regular alcohol use",
+            "gu": "Regular alcohol use"
+          }
+        },
+        {
+          "id": "tobacco_chew",
+          "label": {
+            "en": "Chewing tobacco/paan",
+            "hi": "तंबाकू/पान चबाना",
+            "mr": "तंबाखू/पान चघळणे",
+            "te": "Chewing tobacco/paan",
+            "ta": "Chewing tobacco/paan",
+            "kn": "Chewing tobacco/paan",
+            "bn": "Chewing tobacco/paan",
+            "gu": "Chewing tobacco/paan"
+          }
+        },
+        {
+          "id": "lifestyle_none",
+          "label": {
+            "en": "None of these",
+            "hi": "इनमें से कोई नहीं",
+            "mr": "यापैकी काहीही नाही",
+            "te": "వీటిలో ఏదీ లేదు",
+            "ta": "இவற்றில் எதுவுமில்லை",
+            "kn": "ಇವುಗಳಲ್ಲಿ ಯಾವುದೂ ಇಲ್ಲ",
+            "bn": "এর কোনোটিই নয়",
+            "gu": "આમાંથી કંઈ નહીં"
+          },
+          "exclusive": true
+        }
+      ]
+    },
+    {
+      "id": "common_medicines",
+      "type": "text",
+      "required": false,
+      "priority": "optional",
+      "question": {
+        "en": "Are you currently taking any medicines? If yes, please list them.",
+        "hi": "क्या आप वर्तमान में कोई दवा ले रहे हैं? यदि हाँ, तो कृपया सूची बनाएं।",
+        "mr": "तुम्ही सध्या कोणतीही औषधे घेत आहात का? होय असल्यास कृपया यादी द्या.",
+        "te": "మీరు ప్రస్తుతం ఏవైనా మందులు తీసుకుంటున్నారా? ఉంటే జాబితా ఇవ్వండి.",
+        "ta": "நீங்கள் தற்போது ஏதேனும் மருந்துகள் எடுத்துக்கொள்கிறீர்களா? இருந்தால் பட்டியலிடவும்.",
+        "kn": "ನೀವು ಪ್ರಸ್ತುತ ಯಾವುದೇ ಔಷಧಿಗಳನ್ನು ತೆಗೆದುಕೊಳ್ಳುತ್ತಿದ್ದೀರಾ? ಇದ್ದರೆ ಪಟ್ಟಿ ಮಾಡಿ.",
+        "bn": "আপনি কি বর্তমানে কোনো ওষুধ খাচ্ছেন? হ্যাঁ হলে তালিকা দিন।",
+        "gu": "શું તમે હાલમાં કોઈ દવાઓ લઈ રહ્યા છો? હા હોય તો યાદી આપો."
+      }
+    },
+    {
+      "id": "common_allergy",
+      "type": "single_choice",
+      "required": true,
+      "priority": "required",
+      "question": {
+        "en": "Do you have any known allergies?",
+        "hi": "क्या आपको कोई ज्ञात एलर्जी है?",
+        "mr": "तुम्हाला काही ज्ञात ॲलर्जी आहे का?",
+        "te": "మీకు తెలిసిన అలర్జీలు ఏమైనా ఉన్నాయా?",
+        "ta": "உங்களுக்கு தெரிந்த ஒவ்வாமைகள் ஏதேனும் உள்ளதா?",
+        "kn": "ನಿಮಗೆ ತಿಳಿದಿರುವ ಅಲರ್ಜಿಗಳಿವೆಯೇ?",
+        "bn": "আপনার কি কোনো জানা অ্যালার্জি আছে?",
+        "gu": "શું તમને કોઈ જાણીતી એલર્જી છે?"
+      },
+      "options": [
+        {
+          "id": "penicillin",
+          "label": {
+            "en": "Penicillin / Antibiotics",
+            "hi": "पेनिसिलिन / एंटीबायोटिक्स",
+            "mr": "पेनिसिलिन / प्रतिजैविके",
+            "te": "Penicillin / Antibiotics",
+            "ta": "Penicillin / Antibiotics",
+            "kn": "Penicillin / Antibiotics",
+            "bn": "Penicillin / Antibiotics",
+            "gu": "Penicillin / Antibiotics"
+          }
+        },
+        {
+          "id": "nsaids",
+          "label": {
+            "en": "NSAIDs / Painkillers",
+            "hi": "दर्द निवारक दवाएं",
+            "mr": "वेदनाशामक औषधे",
+            "te": "NSAIDs / Painkillers",
+            "ta": "NSAIDs / Painkillers",
+            "kn": "NSAIDs / Painkillers",
+            "bn": "NSAIDs / Painkillers",
+            "gu": "NSAIDs / Painkillers"
+          }
+        },
+        {
+          "id": "none",
+          "label": {
+            "en": "No known allergies",
+            "hi": "कोई ज्ञात एलर्जी नहीं",
+            "mr": "कोणतीही ज्ञात ॲलर्जी नाही",
+            "te": "No known allergies",
+            "ta": "No known allergies",
+            "kn": "No known allergies",
+            "bn": "No known allergies",
+            "gu": "No known allergies"
+          }
+        }
+      ]
+    }
+  ],
+  "aliases": [
+    "pregnancy antenatal",
+    "pregnancy and antenatal care",
+    "गर्भधारणा व प्रसूतीपूर्व काळजी",
+    "Pregnancy",
+    "antenatal visit",
+    "fetal movement",
+    "bleeding",
+    "pain"
+  ],
+  "icon": "🤰",
+  "clinicalNote": "Intake prompts only. Not a validated clinical protocol; clinician assessment is required."
+}

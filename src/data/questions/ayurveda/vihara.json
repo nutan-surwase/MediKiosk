@@ -1,0 +1,306 @@
+{
+  "id": "ayush_vihara",
+  "name": {
+    "en": "Vihara (Lifestyle Assessment)",
+    "hi": "विहार मूल्यांकन",
+    "mr": "विहार मूल्यांकन",
+    "te": "Vihara (Lifestyle Assessment)",
+    "ta": "Vihara (Lifestyle Assessment)",
+    "kn": "Vihara (Lifestyle Assessment)",
+    "bn": "Vihara (Lifestyle Assessment)",
+    "gu": "Vihara (Lifestyle Assessment)"
+  },
+  "icon": "🌿",
+  "questions": [
+    {
+      "id": "vh_daily_routine",
+      "type": "single_choice",
+      "required": true,
+      "priority": "required",
+      "question": {
+        "en": "How regular is your daily routine (Dinacharya)?",
+        "hi": "आपकी दैनिक दिनचर्या (दिनचर्या) कितनी नियमित है?",
+        "mr": "तुमची दैनंदिन दिनचर्या किती नियमित आहे?",
+        "te": "How regular is your daily routine (Dinacharya)?",
+        "ta": "How regular is your daily routine (Dinacharya)?",
+        "kn": "How regular is your daily routine (Dinacharya)?",
+        "bn": "How regular is your daily routine (Dinacharya)?",
+        "gu": "How regular is your daily routine (Dinacharya)?"
+      },
+      "options": [
+        {
+          "id": "routine_regular",
+          "label": {
+            "en": "Regular, consistent",
+            "hi": "नियमित, सुसंगत",
+            "mr": "नियमित, सुसंगत",
+            "te": "Regular, consistent",
+            "ta": "Regular, consistent",
+            "kn": "Regular, consistent",
+            "bn": "Regular, consistent",
+            "gu": "Regular, consistent"
+          }
+        },
+        {
+          "id": "routine_irregular",
+          "label": {
+            "en": "Irregular / shift-based",
+            "hi": "अनियमित / शिफ्ट-आधारित",
+            "mr": "अनियमित / शिफ्टवर आधारित",
+            "te": "Irregular / shift-based",
+            "ta": "Irregular / shift-based",
+            "kn": "Irregular / shift-based",
+            "bn": "Irregular / shift-based",
+            "gu": "Irregular / shift-based"
+          }
+        }
+      ]
+    },
+    {
+      "id": "vh_nidra",
+      "type": "single_choice",
+      "required": true,
+      "priority": "required",
+      "question": {
+        "en": "How is your sleep (Nidra) lately?",
+        "hi": "हाल ही में आपकी नींद (निद्रा) कैसी है?",
+        "mr": "अलीकडे तुमची झोप (निद्रा) कशी आहे?",
+        "te": "How is your sleep (Nidra) lately?",
+        "ta": "How is your sleep (Nidra) lately?",
+        "kn": "How is your sleep (Nidra) lately?",
+        "bn": "How is your sleep (Nidra) lately?",
+        "gu": "How is your sleep (Nidra) lately?"
+      },
+      "options": [
+        {
+          "id": "nidra_sound",
+          "label": {
+            "en": "Sound, restful sleep",
+            "hi": "गहरी, आरामदायक नींद",
+            "mr": "शांत, विश्रांतीदायक झोप",
+            "te": "Sound, restful sleep",
+            "ta": "Sound, restful sleep",
+            "kn": "Sound, restful sleep",
+            "bn": "Sound, restful sleep",
+            "gu": "Sound, restful sleep"
+          }
+        },
+        {
+          "id": "nidra_disturbed",
+          "label": {
+            "en": "Disturbed sleep (Anidra)",
+            "hi": "बाधित नींद (अनिद्रा)",
+            "mr": "व्यत्यय असलेली झोप (अनिद्रा)",
+            "te": "Disturbed sleep (Anidra)",
+            "ta": "Disturbed sleep (Anidra)",
+            "kn": "Disturbed sleep (Anidra)",
+            "bn": "Disturbed sleep (Anidra)",
+            "gu": "Disturbed sleep (Anidra)"
+          }
+        },
+        {
+          "id": "nidra_excessive",
+          "label": {
+            "en": "Excessive sleep (Atinidra)",
+            "hi": "अत्यधिक नींद (अतिनिद्रा)",
+            "mr": "अतिरिक्त झोप (अतिनिद्रा)",
+            "te": "Excessive sleep (Atinidra)",
+            "ta": "Excessive sleep (Atinidra)",
+            "kn": "Excessive sleep (Atinidra)",
+            "bn": "Excessive sleep (Atinidra)",
+            "gu": "Excessive sleep (Atinidra)"
+          }
+        }
+      ],
+      "branches": {
+        "nidra_disturbed": [
+          "vh_sleep_reason"
+        ]
+      }
+    },
+    {
+      "id": "vh_sleep_reason",
+      "type": "multi_choice",
+      "required": false,
+      "priority": "relevant",
+      "question": {
+        "en": "What seems to be disturbing your sleep?",
+        "hi": "आपकी नींद में क्या बाधा डाल रहा है?",
+        "mr": "तुमच्या झोपेत काय व्यत्यय आणत आहे?",
+        "te": "What seems to be disturbing your sleep?",
+        "ta": "What seems to be disturbing your sleep?",
+        "kn": "What seems to be disturbing your sleep?",
+        "bn": "What seems to be disturbing your sleep?",
+        "gu": "What seems to be disturbing your sleep?"
+      },
+      "options": [
+        {
+          "id": "sleep_stress",
+          "label": {
+            "en": "Stress / racing thoughts",
+            "hi": "तनाव / विचारों की भागदौड़",
+            "mr": "ताण / विचारांची धावपळ",
+            "te": "Stress / racing thoughts",
+            "ta": "Stress / racing thoughts",
+            "kn": "Stress / racing thoughts",
+            "bn": "Stress / racing thoughts",
+            "gu": "Stress / racing thoughts"
+          }
+        },
+        {
+          "id": "sleep_pain",
+          "label": {
+            "en": "Physical discomfort or pain",
+            "hi": "शारीरिक असुविधा या दर्द",
+            "mr": "शारीरिक अस्वस्थता किंवा वेदना",
+            "te": "Physical discomfort or pain",
+            "ta": "Physical discomfort or pain",
+            "kn": "Physical discomfort or pain",
+            "bn": "Physical discomfort or pain",
+            "gu": "Physical discomfort or pain"
+          }
+        },
+        {
+          "id": "sleep_screen",
+          "label": {
+            "en": "Screen use before bed",
+            "hi": "सोने से पहले स्क्रीन का उपयोग",
+            "mr": "झोपण्यापूर्वी स्क्रीनचा वापर",
+            "te": "Screen use before bed",
+            "ta": "Screen use before bed",
+            "kn": "Screen use before bed",
+            "bn": "Screen use before bed",
+            "gu": "Screen use before bed"
+          }
+        },
+        {
+          "id": "sleep_unknown",
+          "label": {
+            "en": "Not sure",
+            "hi": "पता नहीं",
+            "mr": "माहीत नाही",
+            "te": "Not sure",
+            "ta": "Not sure",
+            "kn": "Not sure",
+            "bn": "Not sure",
+            "gu": "Not sure"
+          }
+        }
+      ]
+    },
+    {
+      "id": "vh_activity_level",
+      "type": "single_choice",
+      "required": false,
+      "priority": "relevant",
+      "question": {
+        "en": "How physically active is your day-to-day life?",
+        "hi": "आपका दैनिक जीवन शारीरिक रूप से कितना सक्रिय है?",
+        "mr": "तुमचे दैनंदिन जीवन शारीरिकदृष्ट्या किती सक्रिय आहे?",
+        "te": "How physically active is your day-to-day life?",
+        "ta": "How physically active is your day-to-day life?",
+        "kn": "How physically active is your day-to-day life?",
+        "bn": "How physically active is your day-to-day life?",
+        "gu": "How physically active is your day-to-day life?"
+      },
+      "options": [
+        {
+          "id": "activity_active",
+          "label": {
+            "en": "Physically active",
+            "hi": "शारीरिक रूप से सक्रिय",
+            "mr": "शारीरिकदृष्ट्या सक्रिय",
+            "te": "Physically active",
+            "ta": "Physically active",
+            "kn": "Physically active",
+            "bn": "Physically active",
+            "gu": "Physically active"
+          }
+        },
+        {
+          "id": "activity_moderate",
+          "label": {
+            "en": "Moderately active",
+            "hi": "मध्यम रूप से सक्रिय",
+            "mr": "मध्यम सक्रिय",
+            "te": "Moderately active",
+            "ta": "Moderately active",
+            "kn": "Moderately active",
+            "bn": "Moderately active",
+            "gu": "Moderately active"
+          }
+        },
+        {
+          "id": "activity_sedentary",
+          "label": {
+            "en": "Mostly sedentary",
+            "hi": "अधिकतर गतिहीन",
+            "mr": "बहुतांश निष्क्रिय",
+            "te": "Mostly sedentary",
+            "ta": "Mostly sedentary",
+            "kn": "Mostly sedentary",
+            "bn": "Mostly sedentary",
+            "gu": "Mostly sedentary"
+          }
+        }
+      ]
+    },
+    {
+      "id": "vh_satva",
+      "type": "single_choice",
+      "required": false,
+      "priority": "relevant",
+      "question": {
+        "en": "How would you describe your mental/emotional state (Satva) lately?",
+        "hi": "हाल ही में आप अपनी मानसिक/भावनात्मक स्थिति (सत्व) का वर्णन कैसे करेंगे?",
+        "mr": "अलीकडे तुमची मानसिक/भावनिक स्थिती (सत्व) कशी आहे?",
+        "te": "How would you describe your mental/emotional state (Satva) lately?",
+        "ta": "How would you describe your mental/emotional state (Satva) lately?",
+        "kn": "How would you describe your mental/emotional state (Satva) lately?",
+        "bn": "How would you describe your mental/emotional state (Satva) lately?",
+        "gu": "How would you describe your mental/emotional state (Satva) lately?"
+      },
+      "options": [
+        {
+          "id": "satva_calm",
+          "label": {
+            "en": "Calm / stable",
+            "hi": "शांत / स्थिर",
+            "mr": "शांत / स्थिर",
+            "te": "Calm / stable",
+            "ta": "Calm / stable",
+            "kn": "Calm / stable",
+            "bn": "Calm / stable",
+            "gu": "Calm / stable"
+          }
+        },
+        {
+          "id": "satva_moderate",
+          "label": {
+            "en": "Moderate stress",
+            "hi": "मध्यम तनाव",
+            "mr": "मध्यम ताण",
+            "te": "Moderate stress",
+            "ta": "Moderate stress",
+            "kn": "Moderate stress",
+            "bn": "Moderate stress",
+            "gu": "Moderate stress"
+          }
+        },
+        {
+          "id": "satva_high_stress",
+          "label": {
+            "en": "High stress / anxiety",
+            "hi": "उच्च तनाव / चिंता",
+            "mr": "उच्च ताण / चिंता",
+            "te": "High stress / anxiety",
+            "ta": "High stress / anxiety",
+            "kn": "High stress / anxiety",
+            "bn": "High stress / anxiety",
+            "gu": "High stress / anxiety"
+          }
+        }
+      ]
+    }
+  ]
+}
